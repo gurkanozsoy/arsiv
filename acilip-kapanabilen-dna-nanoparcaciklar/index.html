@@ -4,40 +4,198 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Açılıp Kapanabilen DNA Nanoparçacıklar</title>
-    <meta name="description" content="">
+    <title>Açılıp kapanabilen DNA nanoparçacıklar: MechanoPores nasıl çalışır? | Yazı Arşivi</title>
+    <meta name="description" content="TU Delft ve Max Planck araştırmacılarının geliştirdiği açılıp kapanabilen DNA nanoparçacıklar, üç farklı çapta ayarlanarak büyük molekülleri taşıyor.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>Açılıp Kapanabilen DNA Nanoparçacıklar</h1>
-            <div class="meta"><time>2024-10-02</time></div>
+            <h1>Açılıp kapanabilen DNA nanoparçacıklar: MechanoPores nasıl çalışır?</h1>
+            <div class="meta">
+                <time>2024-10-02</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>TU Delft ve Max Planck Enstitüsü’nden bilim insanları, hücre zarları boyunca molekülleri taşıyabilen yeni bir yapılandırılabilir ‘mekanik’ DNA nanoparçacık sınıfı geliştirdi. Bu yenilikçi nanoparçacıklar, talep üzerine açılıp kapanabilme özelliğine sahip ve ilk kez çaplarını ayarlayabiliyor.</p><p>Bu gelişme, büyük moleküllerin kontrol edilebilir ve boyut seçici şekilde taşınmasını sağlayarak biyomedikal uygulamalar için yeni imkanlar sunuyor. Araştırma sonuçları <em>Advanced Materials</em> dergisinde yayımlandı.</p><p>Sabina Caneva’nın grubunda doktora sonrası araştırmacı olarak görev yapan Ze Yu, DNA origami nanoparçacıklarının biyofizik ve biyoteknoloji alanlarında protein şekillerini ve bileşimlerini analiz etmek için yaygın olarak kullanıldığını belirtiyor. Ancak, geleneksel nanoparçacıklar, terapötik gibi makromoleküllerin geçmesi için çok dar ve sürekli açık durumda oldukları için hedefe yönelik ilaç taşınımı için ideal değildir.</p><h3>Yapısal Olarak Uyarlanabilir Nanoparçacıklar</h3><p>Caneva ve ekibi, Max Planck Biyokimya Enstitüsü’nden Heuer-Jungmann laboratuvarıyla işbirliği içinde, geleneksel 4-5 nanometre yerine 30 nanometre genişliğinde açılımlara sahip MechanoPores nanoparçacıkları tasarladı ve geliştirdi.</p><p>Yu, “DNA, küçük ölçeklerde yapı inşa etmek için ideal bir malzemedir,” diyor. “Arzu edilen yapıyı oluşturmak için DNA iplikleri arasındaki hidrojen bağlarını kullanıyoruz.” Bu yaklaşım sayesinde, DNA origami nanoteknolojisi ile hassas ve önceden programlanmış 2D ve 3D şekiller oluşturulabiliyor.</p><p>En büyük zorluk, nanoparçacıkları talep üzerine açıp kapatabilmekti. Caneva’nın ekibi, bu esnekliğe sahip tek sarmallı DNA’nın özelliklerini kullanarak bu durumu başardı; bu, esasen uyumlu bir mekanizmaya benziyor. Nanoparçacığın içinde, her iki tarafta esnek bir tek sarmallı DNA molekülü bulunuyor.</p><p>Tamamlayıcı bir DNA ipliği eklendiğinde, daha sert bir çift sarmallı DNA molekülü oluşuyor ve nanoparçacığı açarak daha büyük biyomoleküllerin geçmesine izin veriyor. Nanoparçacığı kapatmak için dış taraftaki DNA molekülleriyle tamamlayıcı olan tek sarmallı DNA molekülleri ekleniyor, böylece nanoparçacık kapanıyor.</p><h3>Boyut Ayarlanabilirliği</h3><p>Yu’ya göre, bu, geri dönüşümlü olarak üç farklı çapta açılabilen ilk nanoparçacık ve böylece molekülleri boyutlarına göre seçebiliyor.</p><p>Araştırma, nanoparçacığın bir membranda da etkili bir şekilde hareket ettirilebildiğini gösteriyor; bu, bilim insanlarının daha önce başaramadığı bir durumdu. Bu, MechanoPore’yi biyomembran üzerinde konumlandırmak için bir biyokimyasal hile gerektiriyor ve nanoparçacık üzerinden moleküler akışı gösteren fluoresans görüntüleme ile doğrulanıyor.</p><p>Makine Mühendisliği Fakültesi’nden yardımcı doçent Sabina Caneva, “Çalışmamız, biyolojik makromoleküllerin büyük, stabil kanallar aracılığıyla kontrol altında taşınmasının kritik olduğu kontrollü ilaç taşınımı ve moleküler tanı alanında potansiyel kullanım için daha gelişmiş dinamik nanoyapılar için önemli bir adım,” diyor.</p><p>Bir sonraki adım, molekülleri yalnızca boyutlarıyla değil, aynı zamanda moleküler bileşimleriyle de seçebilmektir. Yu, “Benzer boyutlardaki farklı proteinler var. Amacımız, nanoparçacık üzerinden daha seçici taşınım için bu proteinleri moleküler bileşimlerine göre ayırt edebilmek,” diyor.</p><hr><p><strong>Daha fazla bilgi için:</strong> Ze Yu ve ark., “Uyumlu DNA Origami Nanoaktüatörler Boyut-Seçici Nanoparçacıklar Olarak,” <em>Advanced Materials</em> (2024). DOI: 10.1002/adma.202405104</p>
+            <p>Hücre zarından büyük ilaç moleküllerini tam istediğiniz anda geçirmek kolay değil. TU Delft ile Max Planck Biyokimya Enstitüsü araştırmacıları, bu engeli aşmak için talep üzerine açılıp kapanabilen DNA nanoparçacıklar geliştirdi. MechanoPores adı verilen yeni nanoyapılar, çaplarını geri dönüşümlü biçimde ayarlayarak molekülleri boyutlarına göre seçiyor.</p>
+
+<h2>Açılıp kapanabilen DNA nanoparçacıklar nedir?</h2>
+
+<p>Açılıp kapanabilen DNA nanoparçacıklar, hücre zarlarına yerleşip ortasındaki kanalı dışarıdan verilen moleküler komutlarla genişletip daraltabilen sentetik DNA origami yapılarıdır diye özetlemek mümkün olsa da bilim dünyası bu mekanizmaları daha çok nanogözenek (nanopore) ya da uyumlu nanoaktüatör olarak adlandırıyor. Çalışma, Delft Teknoloji Üniversitesi (TU Delft) Makine Mühendisliği Fakültesi öğretim üyesi Sabina Caneva'nın araştırma grubuyla Max Planck Biyokimya Enstitüsü bünyesindeki Amelie Heuer-Jungemann laboratuvarının ortak emeğiyle ortaya çıktı. Bulgular 2024 yılında <em>Advanced Materials</em> dergisinde yayımlandı.</p>
+
+<p>Biyolojik hücreler zarlarında doğal protein kanalları barındırır. Bu kanallar iyonların ya da küçük moleküllerin içeri girip çıkmasını düzenler. Ne var ki doğal kanalların çapı dardır ve çoğu zaman sabit kalır. Araştırmacılar tam bu noktada makine mühendisliğindeki uyumlu mekanizma mantığını DNA nanoteknolojisiyle birleştirdi.</p>
+
+<p>Yeni geliştirilen MechanoPores yapıları, geleneksel sentetik gözeneklerden iki temel yönüyle ayrılıyor. İlki, 30 nanometreye ulaşan geniş açıklığı. İkincisi ise tek bir boyuta kilitli kalmayıp üç farklı kararlı çap arasında geçiş yapabilmesi. Siz bu yapıyı, hücre zarına takılan mikroskobik bir fotoğraf makinesi diyaframı gibi düşünebilirsiniz.</p>
+
+<h2>DNA origami nanoteknolojisi bu yapıları nasıl oluşturur?</h2>
+
+<p>DNA origami tekniği, uzun bir DNA ipliğini kısa yardımcı ipliklerle belirli noktalardan tutturarak önceden tasarlanmış iki ya da üç boyutlu nanoyapılara katlama yöntemine dayanıyor. Bu alanda çalışan bilim insanları DNA'yı genetik bilgi taşıyıcısı olmanın ötesinde programlanabilir bir yapı malzemesi gibi kullanıyor. Sabina Caneva'nın grubunda doktora sonrası araştırmacı olarak görev yapan Ze Yu, küçük ölçeklerde hassas geometri kurmak için DNA iplikleri arasındaki hidrojen bağlarından yararlandıklarını vurguluyor.</p>
+
+<p>Biyofizik ve biyoteknoloji laboratuvarları DNA origami tabanlı nanogözenekleri uzun süredir proteinlerin şeklini ve bileşimini incelemek amacıyla kullanıyor. Yine de klasik tasarımlar ciddi sınırlamalar barındırıyor. Alışılagelmiş DNA nanogözeneklerinin iç çapı yaklaşık 4-5 nanometre aralığında kalıyor. Bu dar geçitten büyük terapötik moleküller ya da iri proteinler geçemiyor.</p>
+
+<p>İkinci büyük engel, eski tasarımların sürekli açık durması. Sürekli açık kalan bir kanaldan hangi molekülün ne zaman geçeceğini denetlemek güçleşiyor. Hedefe yönelik ilaç taşınımı gibi hassas uygulamalarda sızıntı istenmez. İlacın yalnızca doğru ortamda ve doğru miktarda salınması gerekir. Geleneksel pasif gözenekler bu kontrolü veremiyor.</p>
+
+<h2>MechanoPores nasıl açılıp kapanır ve üç farklı çapa nasıl geçer?</h2>
+
+<p>MechanoPores yapıları, iç yüzeylerine yerleştirilen esnek tek sarmallı DNA ipliklerinin dışarıdan eklenen tamamlayıcı DNA iplikleriyle sertleşip tekrar gevşemesi sayesinde açılıp kapanıyor. Araştırma ekibi burada hareketli menteşe ya da dişli kullanmak yerine malzemenin kendi esnekliğine dayanan uyumlu bir mekanizma kurguladı. Tek sarmallı DNA doğası gereği bükülgen bir yapı sergiler. Çift sarmallı DNA ise çok daha sert ve gergin durur.</p>
+
+<p>Gözenek içindeki her iki kenarda gevşek duran tek sarmallı DNA molekülleri yer alıyor. Siz ortama bu ipliklerin tamamlayıcısı olan DNA parçalarını eklediğinizde bazlar eşleşerek sert bir çift sarmal kuruyor. Sertleşen iplikler yapının duvarlarını dışa doğru iterek merkezdeki boşluğu genişletiyor. Böylece 30 nanometreye varan açıklıktan büyük biyomoleküller rahatça geçebiliyor.</p>
+
+<p>Kanalı yeniden kapatmak için ters yönde bir adım izleniyor. Dış taraftaki DNA iplikleriyle eşleşen yeni tek sarmallı DNA molekülleri ortama verildiğinde sistem ilk haline dönüp gözenek çapını daraltıyor. Bu döngü tek yönlü değil. Araştırmacılar yapıyı bozmadan defalarca açıp kapatabildiğini gösteriyor.</p>
+
+<ol>
+  <li><strong>Kapalı bekleme durumu:</strong> Gözenek içindeki tek sarmallı DNA bağları gevşek durur ve kanal büyük moleküllere geçiş vermez.</li>
+  <li><strong>Tetikleyici ekleme:</strong> Tamamlayıcı DNA iplikleri ortama eklenince hidrojen bağları kurulur ve esnek iplikler sert çift sarmala dönüşür.</li>
+  <li><strong>Kademeli genişleme:</strong> Sertleşen bağlar duvarları iterek gözeneği üç farklı kararlı çaptan istenen seviyeye getirir.</li>
+  <li><strong>Geri dönüşümlü kapanma:</strong> Dış ipliklerle tamamlayıcı yeni DNA parçaları eklenince yapı yeniden kapanır ve akış durur.</li>
+</ol>
+
+<p>Ze Yu, MechanoPores tasarımının geri dönüşümlü biçimde üç farklı çapta açılabilen ilk mekanik DNA nanogözeneği olduğunu belirtiyor. Aşağıdaki tabloda bu yeni sınıfın geleneksel DNA nanogözenekleriyle farklarını yan yana görebilirsiniz.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Özellik</th>
+      <th>Geleneksel DNA nanogözenekleri</th>
+      <th>MechanoPores (yeni tasarım)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Açıklık genişliği</td>
+      <td>Yaklaşık 4-5 nanometre</td>
+      <td>30 nanometreye kadar</td>
+    </tr>
+    <tr>
+      <td>Açılıp kapanma durumu</td>
+      <td>Sürekli açık, sabit geometri</td>
+      <td>Talep üzerine geri dönüşümlü açılıp kapanma</td>
+    </tr>
+    <tr>
+      <td>Boyut ayarı</td>
+      <td>Tek ve değişmez çap</td>
+      <td>Üç farklı kararlı çap seviyesi</td>
+    </tr>
+    <tr>
+      <td>Büyük makromolekül geçişi</td>
+      <td>Sınırlı ya da imkansız</td>
+      <td>Boyut seçici ve kontrollü geçiş</td>
+    </tr>
+    <tr>
+      <td>Taşınım kontrolü</td>
+      <td>Pasif akış</td>
+      <td>DNA tetikleyicileriyle aktif kontrol</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Hücre zarına yerleştirme ve deneysel doğrulama nasıl yapıldı?</h2>
+
+<p>Araştırmacılar bu iri DNA yapılarını ters emülsiyon temelli bir kapsülleme tekniğiyle lipit zarlara yerleştirdikten sonra üç boyutlu süper çözünürlüklü görüntüleme ve floresans akış deneyleriyle işlevselliği doğruladı. Büyük bir DNA origami yapısını sentetik bir hücre zarına oturtmak laboratuvarda sanıldığından çok daha zordur. DNA molekülleri negatif elektrik yükü taşır ve suyla etkileşmeyi sever. Hücre zarının iç katmanı ise suyu iten yağ moleküllerinden oluşur.</p>
+
+<p>Bu uyuşmazlığı aşmak için ekip özel bir biyokimyasal yaklaşım kullandı. MechanoPore birimlerini lipozom adı verilen yapay lipit zarlarına başarıyla entegre etti. Daha önceki çalışmalarda bu kadar büyük mekanik bir DNA yapısının zar içinde aktif biçimde çalıştırılması başarılamamıştı.</p>
+
+<p>Doğrulama aşamasında iki farklı ölçüm yöntemi devreye girdi. Önce 3D-DNA-PAINT adı verilen süper çözünürlüklü mikroskopi tekniğiyle nanoparçacıkların gerçekten üç ayrı kararlı çapta durduğu görüntülendi. Ardından zar üzerindeki gözeneklerden geçen moleküller floresans görüntüleme ve boya akışı deneyleriyle izlendi. Gözenek açıldığında floresans sinyali belirgin biçimde arttı. Kapandığında ise akış kesildi.</p>
+
+<h2>Kontrollü ilaç taşınımı ve moleküler tanı için ne anlama gelir?</h2>
+
+<p>Büyük biyomoleküllerin zar boyunca denetimli biçimde taşınabilmesi, gelecekte daha seçici ilaç taşıyıcıları ve hassas tanı platformları geliştirilmesinin önünü açıyor. Günümüzde pek çok modern biyolojik ilaç, küçük kimyasal bileşikler yerine büyük proteinlerden ya da nükleik asitlerden oluşuyor. Bu tür makromolekülleri hedef hücreye sızıntısız ulaştırmak biyomedikal mühendisliğinin en zorlu başlıkları arasında yer alıyor.</p>
+
+<blockquote>
+  <p>"Çalışmamız, biyolojik makromoleküllerin büyük ve kararlı kanallar aracılığıyla kontrol altında taşınmasının büyük önem taşıdığı kontrollü ilaç taşınımı ve moleküler tanı alanlarında daha gelişmiş dinamik nanoyapılar için önemli bir adım."</p>
+  <cite>Sabina Caneva, TU Delft Makine Mühendisliği Fakültesi</cite>
+</blockquote>
+
+<p>Araştırmanın ilerleyen yıllarda etkileyebileceği temel uygulama alanları şu başlıklar altında toplanıyor:</p>
+
+<ul>
+  <li><strong>Hedefe yönelik ilaç salımı:</strong> Lipozom benzeri taşıyıcı kapsüllerin zarındaki gözenekler yalnızca belirli bir biyolojik sinyal algılandığında açılarak ilacı doğrudan hedef bölgede bırakabilir.</li>
+  <li><strong>Moleküler tanı ve biyosensörler:</strong> Farklı çaplardaki biyomoleküllerin kademeli biçimde geçirilmesi, kanda ya da hücre örneklerinde belirli belirteçlerin taranmasını kolaylaştırabilir.</li>
+  <li><strong>Protein ve biyofizik analizleri:</strong> Tek tek büyük proteinlerin kanallardan geçişini izlemek, bu moleküllerin katlanma davranışlarını anlamaya yardım edebilir.</li>
+  <li><strong>Sentetik hücre araştırmaları:</strong> Yapay zarlar içinde çalışan ayarlanabilir kapılar, canlı hücrelerin madde alışverişini taklit eden deneysel sistemlerde kullanılabilir.</li>
+</ul>
+
+<p>Burada gerçekçi bir çerçeve çizmek şart. MechanoPores teknolojisi şu an temel bilim ve laboratuvar aşamasında bulunuyor. Sentetik lipozom zarlarında çalışan bir DNA yapısını insan vücuduna uyarlamak için uzun bir mühendislik süreci gerekiyor. Vücuttaki enzimlerin çıplak DNA yapılarını parçalama eğilimi, bağışıklık sisteminin verebileceği tepkiler ve yüksek ölçekli üretim maliyetleri henüz çözülmeyi bekleyen somut konular. Tıbbi tedavi ya da ilaç seçimi gibi sağlık kararlarında deneysel araştırma haberleri yerine her zaman uzman hekimlere danışmanız gerekir.</p>
+
+<h2>Sıradaki hedef: Boyut yerine moleküler bileşime göre seçim</h2>
+
+<p>Araştırma ekibi bir sonraki aşamada MechanoPores yapılarının molekülleri boyutlarının yanı sıra kimyasal ve moleküler bileşimlerine göre de ayırt etmesini hedefliyor. Şu anki tasarım bir elek gibi çalışıyor. Gözenek 15 nanometreye ayarlandığında o çaptan küçük moleküller geçiyor, büyükler dışarıda kalıyor.</p>
+
+<p>Ne var ki biyolojik sistemlerde işler çoğu zaman bu kadar basit yürümez. Ze Yu, benzer boyutlara inen pek çok farklı protein bulunduğunu hatırlatıyor. İki protein neredeyse aynı çapta olsa bile işlevleri tamamen zıt olabilir. Yalnızca boyuta bakan bir kapı bu iki molekülü birbirinden ayıramaz.</p>
+
+<p>Ekip, gözeneğin iç duvarlarına belirli molekülleri tanıyan kimyasal yakalayıcılar ya da özel DNA dizileri ekleyerek seçiciliği artırmayı planlıyor. Böyle bir yapı hem boyuta hem de moleküler kimliğe bakan akıllı bir güvenlik kapısına dönüşebilir. Bu hedef gerçekleştiğinde karmaşık biyolojik sıvıların içinden tek bir protein türünü ayıklamak çok daha kolay hale gelebilir.</p>
+
+<h2>Sonuç</h2>
+
+<p>TU Delft ve Max Planck Biyokimya Enstitüsü araştırmacılarının geliştirdiği açılıp kapanabilen DNA nanoparçacıklar, nanometre ölçeğinde mekanik mühendisliğin nereye uzanabileceğini somut biçimde gösteriyor. Geleneksel 4-5 nanometrelik sabit kanalların aksine 30 nanometreye kadar genişleyen ve üç farklı kararlı çapta çalışabilen MechanoPores, büyük biyomoleküllerin zar geçişinde yeni bir deneysel araç sunuyor. Klinik uygulamalar için daha fazla doğrulama ve güvenlik çalışması gerekse de bu tasarım, kontrollü ilaç taşınımı ile moleküler tanı araştırmalarında güçlü bir temel oluşturuyor.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Açılıp kapanabilen DNA nanoparçacıklar insanlarda kullanılıyor mu?</h3>
+<p>Hayır, bu teknoloji henüz laboratuvar ve temel araştırma aşamasında bulunuyor. Deneyler canlı dokular yerine lipozom adı verilen yapay hücre zarları üzerinde yürütüldü. Klinik kullanım öncesinde biyolojik kararlılık ve güvenlik testlerinin tamamlanması gerekiyor.</p>
+
+<h3>MechanoPores neden geleneksel DNA nanogözeneklerinden daha geniş?</h3>
+<p>Geleneksel DNA nanogözenekleri genellikle 4-5 nanometre çapında sabit kanallara indirgeniyor ve iri proteinleri geçiremiyor. MechanoPores ise uyumlu mekanizma tasarımı sayesinde 30 nanometre genişliğe ulaşabiliyor. Bu açıklık büyük terapötik moleküllerin taşınması için gerekli alanı açıyor.</p>
+
+<h3>Bu nanoparçacıkların çapı kaç farklı boyuta ayarlanabiliyor?</h3>
+<p>Araştırma sonuçlarına göre MechanoPores, geri dönüşümlü biçimde üç farklı kararlı çap durumuna geçebiliyor. Bu sayede tek bir nanoyapı farklı büyüklükteki molekülleri kademeli olarak seçebiliyor. Üç kararlı durum 3D-DNA-PAINT süper çözünürlüklü görüntüleme tekniğiyle doğrulandı.</p>
+
+<h3>DNA origami yapıları dışarıdan elektrik olmadan nasıl hareket ediyor?</h3>
+<p>Hareket mekanizması elektrik akımı yerine DNA'nın baz eşleşme fiziğine dayanıyor. İç kısımdaki esnek tek sarmallı DNA ipliklerine tamamlayıcı iplikler eklendiğinde sert çift sarmallar oluşarak yapıyı itip açıyor. Dış ipliklerle eşleşen yeni tek sarmallar eklendiğinde ise gözenek yeniden kapanıyor.</p>
+
+<h3>MechanoPores benzer boyuttaki iki farklı proteini ayırt edebilir mi?</h3>
+<p>Mevcut sürüm molekülleri yalnızca fiziksel boyutlarına göre seçiyor. Araştırmacı Ze Yu'nun belirttiğine göre ekibin bir sonraki hedefi, benzer boyuttaki farklı proteinleri moleküler bileşimlerine göre de ayırt edebilen daha seçici kapılar geliştirmek.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>Ze Yu, Anna V. Baptist, Susanne C. M. Reinhardt, Eva Bertosin, Cees Dekker, Ralf Jungmann, Amelie Heuer-Jungemann, Sabina Caneva. "Compliant DNA Origami Nanoactuators as Size-Selective Nanopores", <em>Advanced Materials</em>, 2024. DOI: 10.1002/adma.202405104</li>
+  <li>TU Delft (Delft Teknoloji Üniversitesi) Makine Mühendisliği Fakültesi, Sabina Caneva Araştırma Grubu çalışma duyurusu, 2024.</li>
+  <li>Max Planck Biyokimya Enstitüsü, Heuer-Jungemann Laboratuvarı araştırma özeti, 2024.</li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Paul W. K. Rothemund, "Folding DNA to create nanoscale shapes and patterns", <em>Nature</em>, 2006 (DNA origami yönteminin temelini anlatan klasik makale).</li>
+  <li>Stefan Howorka, "Building membrane nanopores", <em>Nature Nanotechnology</em>, 2017 (sentetik nanogözeneklerin hücre zarlarına entegrasyonu üzerine derleme).</li>
+  <li>Ralf Jungmann ve ark., DNA-PAINT süper çözünürlüklü görüntüleme yöntemleri üzerine <em>Nature Methods</em> yayınları.</li>
+</ul>
         </main>
     </article>
 </body>

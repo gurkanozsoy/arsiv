@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Görsel üretim görsel akıl yürütmeyi geliştirir mi? Ampirik bulgular ve sınırlar | Yazı Arşivi</title>
+    <meta name="description" content="Xueyang Yu ve ekibinin 13 model çiftiyle yaptığı deneysel çalışmada görsel üretimin görsel akıl yürütme doğruluğunu neden düşürdüğünü inceleyin.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>Görsel üretim görsel akıl yürütmeyi geliştirir mi? Ampirik bulgular ve sınırlar</h1>
+            <div class="meta">
+                <time>2026-11-27</time>
+                <span class="badge">Yapay Zeka</span>
+                
+            </div>
+        </header>
+        <main>
+            <p>Görsel üretim destekli görsel akıl yürütme, çok modlu bir yapay zeka modelinin karmaşık bir soruyu yanıtlarken önce yardımcı bir ara görsel tarif edip üreterek ardından hem orijinal hem de üretilen görseli birlikte değerlendirmesi esasına dayanan test zamanı hesaplama yaklaşımıdır. Xueyang Yu, Yifan Jing, Taiming Lu, Linrong Cai, Zhipeng Cai, Yunyang Xiong, Gabriel Sarch ve Zhuang Liu'nun 25 Kasım 2026 tarihinde yayımladığı <a href="https://arxiv.org/abs/2611.34935v1">Can image generation help visual reasoning? An empirical study</a> başlıklı araştırma, bu sezgisel varsayımı 13 farklı model çifti ve 10 görev üzerinde deneysel olarak sınadı. Elde edilen bulgular, ara görsel üretmenin akıl yürütme başarımını artırmak yerine ortalama doğruluğu 3,7 yüzde puan düşürdüğünü ortaya koyuyor.</p>
+
+<h2>Görsellerle düşünme hipotezi nedir ve nasıl test edildi?</h2>
+
+<p>Görsellerle düşünme (thinking in images) hipotezi, dil modellerinin kelimelerle adım adım akıl yürütmesine (Chain-of-Thought) benzer biçimde çok modlu modellerin de ara çizimler veya düzenlenmiş görseller üreterek uzamsal ve matematiksel problemleri daha doğru çözebileceğini öne süren yaklaşımdır. İnsanların geometri sorularını çözerken şeklin üzerine yardımcı doğrular çizmesi bu yaklaşımın temel ilham kaynağını oluşturur. Yu ve ekibi, modern görme-dil modellerinin (VLM) ve görsel üreticilerin bu bilişsel stratejiyi gerçek veri kümelerinde başarıyla uygulayıp uygulayamayacağını ölçmek için sistematik bir deney düzeneği kurdu.</p>
+
+<h3>İki aşamalı yardımcı görsel üretim mimarisi nasıl işler?</h3>
+
+<p>Araştırmacıların kurguladığı değerlendirme hattı, modelin doğrudan yanıt üretmesi yerine iki aşamalı bir ara üretim döngüsünden geçmesine dayanır. Birinci aşamada görme-dil modeli orijinal girdi görselini ve soruyu inceleyerek çözümü kolaylaştıracak yardımcı görselin neye benzemesi gerektiğini metin olarak tarif eder. Bu metinsel planlama ipucu, yardımcı çizgileri, yakınlaştırma bölgelerini veya nesne vurgularını tanımlayan bir üretim komutuna dönüşür.</p>
+
+<p>İkinci aşamada görsel üretici bileşen bu tarife uygun yeni bir görüntü sentezler. Model son adımda hem ham girdi görselini hem de yeni üretilen yardımcı görseli aynı bağlam penceresinde birleştirerek soruya nihai yanıtını verir. Araştırma makalesindeki <a href="https://arxiv.org/html/2611.34935v1/fig1-24a.png">Şekil 1 mimari diyagramı</a>, bu iki aşamalı bilgi akışının farklı model ailelerinde nasıl çalıştığını ayrıntılı biçimde şematize ediyor.</p>
+
+<h3>Birleşik modeller ile ayrık üretici çiftleri arasındaki fark nedir?</h3>
+
+<p>Deneylerde yalnızca harici bir görsel üreticiye bağlanan ayrık görme-dil modelleri değil, anlama ve üretme yeteneklerini tek bir omurgada birleştiren birleşik (unified) çok modlu modeller de incelendi. Ayrık kurgularda akıl yürütme modeli metin komutunu üretip piksel sentezini dışarıdaki difüzyon veya otoregresif görüntü modeline devreder. Bu yapı iki bağımsız model arasında arayüz kayıplarına yol açabilir.</p>
+
+<p>BAGEL ve Janus-Pro-7B gibi birleşik modeller ise hem görsel algıyı hem de görüntü sentezini ortak bir gizli temsil uzayında yürütür. Araştırmacılar bu tek gövdeli mimarilerin dış aktarım hatalarından kurtularak görsellerle düşünme hipotezini doğrulayabileceğini öngörüyordu. Ne var ki ampirik testler birleşik mimarilerin bile yardımcı görsel üretiminden zarar gördüğünü gösterdi.</p>
+
+<h2>Görsel üretim akıl yürütme doğruluğunu neden düşürüyor?</h2>
+
+<p>Yardımcı görsel üretiminin genel doğruluğu 3,7 yüzde puan aşağı çekmesinin temel nedeni, görüntü üreteçlerinin orijinal sahnedeki ince yapısal ayrıntıları bozması ve akıl yürütme modelini yanıltıcı görsel gürültüye maruz bırakmasıdır. Test edilen 13 model-üretici çiftinin tamamında ortalama başarım gerilerken 10 farklı değerlendirme görevinin 9'unda doğruluk kaybı kaydedildi. Birleşik mimariye sahip BAGEL ve Janus-Pro-7B modellerinin her biri de test edilen 10 görevin 8'inde taban çizgisinin altında kaldı.</p>
+
+<h3>VSTAR deneyindeki 10,47 puanlık düşüş neyi kanıtlıyor?</h3>
+
+<p>Araştırmanın en çarpıcı kontrollü deneyi, yüksek çözünürlüklü görsel arama ve ince ayrıntı tespiti gerektiren VSTAR kıyaslama testinde gerçekleştirildi. Araştırmacılar modelin ürettiği metinsel planlama ipucunu sabit tutup sisteme yalnızca üretilmiş yardımcı görseli eklediklerinde doğruluğun tam 10,47 yüzde puan düştüğünü ölçtü. Bu kontrollü ayrıştırma deneyi, kazanım varsa bile bunun sentezlenen piksellerden değil metinsel planlama adımından geldiğini kanıtlıyor.</p>
+
+<p>Aynı metin ipucu varken piksel eklemenin doğruluğu bu denli sert biçimde aşağı çekmesi, üretilen görselin modele bilgi katmak yerine mevcut bilgiyi maskelediğini gösterir. Model kendi ürettiği kusurlu görsele aşırı güvenerek orijinal görüntüdeki gerçek kanıtları göz ardı ediyor. Metin tabanlı düşünme fayda sağlarken görsel sentez aşaması sisteme doğrudan hata enjekte ediyor.</p>
+
+<h3>Görsel halüsinasyonlar ve yardımcı görsel gürültüsü nasıl oluşur?</h3>
+
+<p>Mevcut görüntü üretim modelleri estetik açıdan tutarlı sahneler çizmekte başarılı olsa da kesin geometrik ölçülere, küçük metin etiketlerine ve katı mantıksal kısıtlara sadık kalmakta zorlanır. Model bir grafik üzerine yardımcı bir çizgi çekmek veya küçük bir nesneyi yakınlaştırmak istediğinde üretici bileşen arka plandaki sayıları çarpıtabilir veya var olmayan nesneler uydurabilir. Orijinal görselle birlikte sunulan bu bozulmuş kopya, karar mekanizmasını yanlış yöne saptırır.</p>
+
+<p>Üstelik yardımcı görselin bağlam penceresine eklenmesi görsel token sayısını iki katına çıkararak dikkat (attention) mekanizmasının odaklanma kapasitesini böler. Model gerçek verilerle sentetik piksel artefaktlarını birbirinden ayıramadığı için akıl yürütme zinciri daha ilk adımda kirlenir. Düşük kaliteli bir ara çizim hiç çizim yapmamaktan daha kötü sonuç doğurur.</p>
+
+<h2>Deneysel sonuçlar ve model karşılaştırmaları neler gösteriyor?</h2>
+
+<p>Deneysel ölçümler hem harici üretici kullanan modüler sistemlerin hem de tek gövdeli birleşik mimarilerin görsel üretim eklendiğinde tutarlı biçimde doğruluk kaybettiğini belgeliyor. Yu ve çalışma arkadaşları, 13 farklı görme-dil modeli ve görsel üretici eşleşmesini aynı standart değerlendirme protokolü altında sınayarak sonuçları üretimsiz taban çizgileriyle karşılaştırdı. Tablo, çalışmada öne çıkan temel nicel bulguları özetliyor.</p>
+
+<table class='table-responsive'>
+  <thead>
+    <tr>
+      <th>Deney Kapsamı / Model Grubu</th>
+      <th>Değerlendirme Koşulu</th>
+      <th>Görev Bazlı Etki</th>
+      <th>Doğruluk Değişimi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>13 VLM ve Üretici Çifti</strong></td>
+      <td>Orijinal + Üretilen Yardımcı Görsel</td>
+      <td>10 görevin 9'unda düşüş</td>
+      <td>Ortalama -3,7 yüzde puan</td>
+    </tr>
+    <tr>
+      <td><strong>BAGEL (Birleşik Model)</strong></td>
+      <td>Dahili Görsel Üretim Desteği</td>
+      <td>10 görevin 8'inde düşüş</td>
+      <td>Taban çizgisinin altında</td>
+    </tr>
+    <tr>
+      <td><strong>Janus-Pro-7B (Birleşik Model)</strong></td>
+      <td>Dahili Görsel Üretim Desteği</td>
+      <td>10 görevin 8'inde düşüş</td>
+      <td>Taban çizgisinin altında</td>
+    </tr>
+    <tr>
+      <td><strong>VSTAR Kontrollü Deneyi</strong></td>
+      <td>Aynı Planlama İpucuna Görsel Ekleme</td>
+      <td>İnce ayrıntı ve görsel arama</td>
+      <td>-10,47 yüzde puan düşüş</td>
+    </tr>
+    <tr>
+      <td><strong>ERQA Yinelemeli Düzenleme</strong></td>
+      <td>10 Ardışık Görsel Düzenleme Adımı</td>
+      <td>Uzamsal ve ilişkisel akıl yürütme</td>
+      <td>+3,0 yüzde puan artış</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Tablodaki rakamlar, görsel üretimin mevcut mimarilerde genel amaçlı bir akıl yürütme hızlandırıcısı olarak çalışmadığını açıkça ortaya koyuyor. Tek bir yardımcı görsel üretmek bile çoğu görevde hatayı büyütürken modelin kendi çıktısını denetleme yeteneği yetersiz kalıyor. Aşağıdaki Python sözde kodu, çalışmada sınanan ve doğruluk kaybına yol açan iki aşamalı değerlendirme döngüsünün mantığını gösteriyor.</p>
+
+<pre><code># İki Aşamalı Yardımcı Görsel Üretim ve Yanıtlama Döngüsü
+def visual_reasoning_with_helper(vlm_model, image_generator, original_image, question):
+    # 1. Aşama: Modelin ihtiyaç duyduğu yardımcı görseli metin olarak planlaması
+    planning_prompt = f"Soru: {question}\nBu soruyu çözmek için hangi yardımcı görsel çizilmeli?"
+    helper_description = vlm_model.generate_text(original_image, planning_prompt)
+
+    # 2. Aşama: Tarif edilen yardımcı görselin piksel düzeyinde sentezlenmesi
+    generated_helper = image_generator.edit_or_generate(
+        base_image=original_image,
+        instruction=helper_description
+    )
+
+    # 3. Aşama: Orijinal ve üretilen görselin birlikte değerlendirilmesi
+    # Not: Üretilen görseldeki piksel bozulmaları ortalama doğruluğu 3,7 puan düşürüyor.
+    final_answer = vlm_model.answer_question(
+        images=[original_image, generated_helper],
+        question=question
+    )
+    return final_answer
+</code></pre>
+
+<p>Kod akışında görüldüğü gibi üçüncü adımda modele iki farklı görsel kaynak sunuluyor. İkinci adımdaki piksel sentezleyicinin yaptığı en küçük yapısal kaydırma, üçüncü adımdaki karar katmanının orijinal görüntüdeki doğru sinyali kaçırmasına neden oluyor.</p>
+
+<blockquote>
+Aynı metinsel planlama ipucuna üretilmiş bir yardımcı görsel eklendiğinde VSTAR doğruluğunun 10,47 puan düşmesi, mevcut görüntü üreteçlerinin akıl yürütmeye bilgi eklemekten çok görsel gürültü bulaştırdığını gösteriyor.
+</blockquote>
+
+<h2>Yinelemeli görsel düzenlemeler (iterative edits) hangi görevlerde işe yarıyor?</h2>
+
+<p>Tek seferlik görsel üretimin başarısızlığını inceleyen araştırmacılar, modellerin ara görselleri tek adımda üretmek yerine ardışık düzenlemelerle adım adım iyileştirmesinin sonucu değiştirip değiştirmeyeceğini de test etti. Yinelemeli görsel düzenleme (iterative image editing) deneyleri, görev türüne bağlı olarak birbirinden tamamen zıt sonuçlar üretti. Yapısal hassasiyet gerektiren sayısal görevler başarısız olurken uzamsal muhakeme görevleri sınırlı bir ilerleme kaydetti.</p>
+
+<h3>ChartQAPro ve MathVista neden taban çizgisinin altında kalıyor?</h3>
+
+<p>Veri grafiği okuma odaklı ChartQAPro ve görsel matematik problemleri içeren MathVista görevlerinde çok adımlı görsel düzenlemeler uygulansa dahi doğruluk oranları hiçbir görsel üretilmeyen taban çizgisinin altında kaldı. Grafiklerdeki eksen değerleri, çubuk yükseklikleri ve geometrik açılar piksel düzeyinde mutlak doğruluk gerektirir. Her yeni düzenleme adımı görüntüde birikimli bir yeniden örnekleme bozulması (generation drift) yaratarak sayısal etiketleri okunmaz hale getirir.</p>
+
+<p>Matematiksel diyagramlarda bir yardımcı çizginin birkaç piksel kayık çizilmesi tüm geometrik ilişkiyi geçersiz kılar. Yinelemeli düzenlemeler hatayı düzeltmek yerine her turda piksel kalitesini biraz daha aşındırır. Bu nedenle kesin nicel okuma gerektiren alanlarda görsel sentez yerine doğrudan kod yazarak (örneğin Python Matplotlib veya kırpma araçlarıyla) deterministik çizim yapmak çok daha güvenilir kalır.</p>
+
+<h3>ERQA görevi 10 düzenleme sonrasında nasıl 3 puan kazandı?</h3>
+
+<p>Buna karşılık somut uzamsal ilişkileri ve fiziksel etkileşimleri sorgulayan ERQA kıyaslama testinde 10 ardışık görsel düzenleme adımının sonunda üretimsiz taban çizgisine kıyasla 3 yüzde puanlık artış elde edildi. Uzamsal akıl yürütme görevlerinde nesnelerin göreceli konumlarını, olası hareket yörüngelerini veya perspektif değişimlerini kabaca görselleştirmek modelin zihinsel simülasyon yükünü hafifletiyor. Küçük piksel kaymaları uzamsal yönelim bilgisini tamamen yok etmediği için ardışık düzenlemeler adım adım işe yarar ipuçları biriktirebiliyor.</p>
+
+<p>Yine de 10 ayrı görüntü düzenleme adımının gerektirdiği yüksek hesaplama maliyeti ve çıkarım gecikmesi karşısında elde edilen 3 puanlık kazanım oldukça mütevazı kalıyor. Bu tablo, görsel üretimin yalnızca belirli uzamsal senaryolarda ve yüksek maliyet pahasına sınırlı katkı sunabildiğini gösteriyor.</p>
+
+<h2>Çok modlu yapay zeka araştırmaları için bu bulgular ne anlama geliyor?</h2>
+
+<p>Yu ve ekibinin ampirik bulguları, yapay zeka topluluğunda yaygınlaşan "her akıl yürütme problemini görsel üretime dönüştürme" eğilimine güçlü bir deneysel fren getiriyor. Mevcut görüntü üretim mimarileri görsel estetik için eğitildiğinden, analitik doğruluk gerektiren akıl yürütme görevlerinde güvenilir bir çalışma belleği (scratchpad) işlevi göremiyor. Araştırmanın sonuçları, gelecekteki çok modlu sistem tasarımları için şu somut mühendislik derslerini ortaya koyuyor:</p>
+
+<ul>
+  <li><strong>Metinsel Planlama ile Piksel Sentezini Ayırmak:</strong> Modelin problemi çözmek için oluşturduğu metinsel planlama ipuçları doğrudan kullanılmalı, bu ipuçları zorunlu olarak gürültülü piksel üretimlerine dönüştürülmemelidir.</li>
+  <li><strong>Deterministik Görsel Araçlara Yönelmek:</strong> Grafik yakınlaştırma, kırpma, cetvel çizimi veya koordinat işaretleme gibi işlemler için difüzyon tabanlı üreticiler yerine deterministik Python kod yürütücüleri tercih edilmelidir.</li>
+  <li><strong>Üretim Modellerini Doğruluk Odaklı Eğitmek:</strong> Görüntü üreteçlerinin yalnızca görsel gerçekçilik ödülleriyle değil, yapısal ve geometrik sadakat ölçütleriyle ince ayardan geçirilmesi gerekir.</li>
+  <li><strong>Görev Bazlı Seçici Yönlendirme (Routing) Kurmak:</strong> ChartQAPro ve MathVista gibi hassas veri okuma görevlerinde görsel üretim tamamen kapatılmalı, yalnızca ERQA benzeri uzamsal görevlerde koşullu olarak devreye alınmalıdır.</li>
+</ul>
+
+<p>Çalışmanın tüm deneysel tablolarına, örnek görsel üretim hatalarına ve 13 model çiftinin ayrıntılı dökümüne ulaşmak isteyen araştırmacılar <a href="https://arxiv.org/pdf/2611.34935v1.pdf">arXiv:2611.34935v1 resmi PDF dokümanını</a> inceleyebilir. Makale, çok modlu modellerde görsel düşüncenin sınırlarını çizerek daha verimli çıkarım stratejilerinin önünü açıyor.</p>
+
+<h2>Sonuç</h2>
+
+<p>Xueyang Yu ve çalışma arkadaşlarının 25 Kasım 2026 tarihli ampirik araştırması, yardımcı görsel üretmenin çok modlu modellerde akıl yürütme başarımını otomatik olarak artırmadığını kanıtlıyor. 13 farklı model-üretici çifti üzerinde ortalama doğruluğun 3,7 yüzde puan düşmesi ve VSTAR testinde aynı planlama ipucuna görsel eklenmesinin 10,47 puanlık kayba yol açması, mevcut görüntü sentezleyicilerin yapısal gürültü ürettiğini gösteriyor. Çok modlu yapay zeka sistemlerinin gerçek anlamda görsellerle düşünebilmesi için piksel üreticilerinin estetik taklit yerine geometrik sadakat ve mantıksal tutarlılık kazanması şarttır.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Yardımcı görsel üretimi neden çok modlu modellerin doğruluğunu düşürüyor?</h3>
+<p>Görüntü üretim modelleri orijinal sahnedeki ince sayıları, metin etiketlerini ve geometrik oranları tam sadakatle koruyamadığı için üretilen yardımcı görsele yapısal bozulmalar bulaştırır. Akıl yürütme modeli bu kusurlu piksellere güvendiğinde orijinal görüntüdeki doğru kanıtları kaçırarak hatalı sonuca ulaşır.</p>
+
+<h3>BAGEL ve Janus-Pro-7B gibi birleşik modeller bu deneyde başarılı oldu mu?</h3>
+<p>Hayır, anlama ve üretme yeteneklerini tek bir model mimarisinde birleştiren BAGEL ve Janus-Pro-7B modellerinin her biri de test edilen 10 görevin 8'inde doğruluk kaybı yaşadı. Birleşik mimariye sahip olmak, görsel üretim sırasında ortaya çıkan yapısal bilgi kaybını tek başına engellemeye yetmiyor.</p>
+
+<h3>VSTAR deneyindeki 10,47 puanlık düşüş nasıl ölçüldü?</h3>
+<p>Araştırmacılar modelin ürettiği metinsel planlama ipucunu sabit tutarak sisteme yalnızca sentezlenmiş yardımcı görseli ekledikleri kontrol grubunu ölçtü. Aynı metin ipucuna piksel eklemek doğruluğu 10,47 yüzde puan düşürerek sorunun metin planlamasından değil görsel üretimden kaynaklandığını gösterdi.</p>
+
+<h3>Yinelemeli görsel düzenlemeler hangi görevde olumlu sonuç verdi?</h3>
+<p>ChartQAPro ve MathVista görevleri ardışık düzenlemelere rağmen taban çizgisinin altında kalırken uzamsal akıl yürütme odaklı ERQA görevi 10 görsel düzenleme sonrasında 3 yüzde puanlık artış kaydetti. Bu durum görsel üretimin yalnızca kaba uzamsal yönelim gerektiren problemlerde sınırlı fayda sağlayabildiğini gösteriyor.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>Yu, X., Jing, Y., Lu, T., Cai, L., Cai, Z., Xiong, Y., Sarch, G., &amp; Liu, Z. (2026). <em>Can image generation help visual reasoning? An empirical study</em>. arXiv preprint <a href="https://arxiv.org/abs/2611.34935v1">arXiv:2611.34935v1</a>.</li>
+  <li>Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., Xia, F., Chi, E., Le, Q., &amp; Zhou, D. (2022). Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 35, 24824-24837.</li>
+  <li>Lu, P., Bansal, H., Xia, T., Liu, J., Li, C., Hajishirzi, H., Cheng, H., Chang, K. W., Galley, M., &amp; Gao, J. (2024). MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts. <em>International Conference on Learning Representations (ICLR)</em>.</li>
+  <li>Wu, P., &amp; Xie, S. (2024). V*: Guided Visual Search as a Core Mechanism in Multimodal LLMs. <em>Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, 13084-13094.</li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Szeliski, Richard. (2022). <em>Computer Vision: Algorithms and Applications (2nd Edition)</em>. Springer.</li>
+  <li>Prince, Simon J. D. (2023). <em>Understanding Deep Learning</em>. MIT Press.</li>
+  <li>Bishop, Christopher M. &amp; Bishop, Hugh. (2024). <em>Deep Learning: Foundations and Concepts</em>. Springer.</li>
+</ul>
+        </main>
+    </article>
+</body>
+</html>

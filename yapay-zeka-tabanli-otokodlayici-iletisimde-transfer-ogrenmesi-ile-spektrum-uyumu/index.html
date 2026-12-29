@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Yapay zeka tabanlı otokodlayıcı iletişimde transfer öğrenmesi ile spektrum uyumu | Yazı Arşivi</title>
+    <meta name="description" content="Sagduyu ve Erpek&#x27;in transfer öğrenmesiyle yapay zeka tabanlı otokodlayıcı haberleşmede düşük gecikmeli spektrum uyumu çalışmasını inceleyin.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>Yapay zeka tabanlı otokodlayıcı iletişimde transfer öğrenmesi ile spektrum uyumu</h1>
+            <div class="meta">
+                <time>2026-11-28</time>
+                <span class="badge">Yapay Zeka</span>
+                
+            </div>
+        </header>
+        <main>
+            <p>Yapay zeka tabanlı otokodlayıcı iletişimde spektrum uyumu, önceden eğitilmiş bir sinir ağı alıcı-vericisinin yalnızca seçilmiş birkaç katmanını güncelleyerek değişen kablosuz kanal koşullarına düşük gecikme ve düşük enerjiyle uyum sağlamasını mümkün kılan fiziksel katman yöntemidir. Yalin E. Sagduyu ve Tugba Erpek'in 25 Kasım 2026 tarihinde yayımladığı <a href="https://arxiv.org/abs/2611.34942v1">Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</a> başlıklı araştırma, eğitim ve test kanalları arasındaki uyumsuzluğun yol açtığı başarım kaybını nicel olarak inceliyor. Yazarlar, bütçe kısıtlı eniyileme ile belirlenen az sayıda katmana uygulanan kısmi ince ayarın hata tabanını kaldırdığını ve tam yeniden eğitime yakın bit hata oranı (BER) sunduğunu kanıtlıyor.</p>
+
+<h2>Yapay zeka tabanlı otokodlayıcı iletişim nedir ve fiziksel katmanı nasıl değiştirir?</h2>
+
+<p>Yapay zeka tabanlı otokodlayıcı (autoencoder - AE) iletişimi, geleneksel kablosuz haberleşme sistemlerindeki ayrı modülasyon, kanal kodlama ve sinyal sezme bloklarını tek bir uçtan uca eğitilen kodlayıcı-kod çözücü çiftiyle değiştiren fiziksel katman mimarisidir. Klasik haberleşme tasarımlarında her sinyal işleme adımı ayrı matematiksel modellerle tek tek optimize edilir. Uçtan uca fiziksel katman öğrenmesi ise verici ve alıcıyı aradaki kablosuz kanalı da kapsayan tek bir hesaplama grafiği üzerinde birlikte eğitir.</p>
+
+<h3>Klasik blok mimarisinden uçtan uca öğrenmeye geçiş</h3>
+
+<p>Geleneksel alıcı-verici zincirleri on yıllardır modüler parçalara bölünerek tasarlanıyor. Bir blokta kaynak kodlama yapılırken sonraki blokta kanal kodlama ve ardından sabit takımyıldız diyagramlarına dayalı modülasyon uygulanıyor. Bu ayrık yapı mühendislik analizini kolaylaştırsa da bloklar arasındaki yerel varsayımlar yüzünden küresel kanal kapasitesinin gerisinde kalabiliyor.</p>
+
+<p>Otokodlayıcı yaklaşımı bu modüler sınırları ortadan kaldırıyor. Verici tarafındaki derin sinir ağı, gelen ikili bit dizilerini doğrudan iletim kanalı koşullarına uygun karmaşık temel bant sembollerine dönüştürüyor. Alıcı tarafındaki ağ ise bozulmuş sinyali işleyip orijinal bitleri geri çıkarıyor.</p>
+
+<h3>Verici ve alıcı arasındaki ortak sinyal geometrisi</h3>
+
+<p>Ortak eğitim süreci, iki ucun birbirini tamamlayan özgün bir sinyal geometrisi geliştirmesini sağlıyor. Sinir ağı, standart QAM veya PSK şemalarına bağlı kalmadan kanalın istatistiksel yapısına dirençli sembol konumları oluşturuyor. Alıcı katmanları da bu özel sembol kümelerini ayırt eden derin karar sınırları kuruyor.</p>
+
+<p>Ancak bu yüksek verimlilik, eğitim ortamı ile sahadaki gerçek kanal koşulları örtüştüğü sürece korunabiliyor. Kablosuz spektrum değiştiğinde sabit ağırlıklarla çalışan modeller hızla kararlılığını yitiriyor. Sahada güvenilir haberleşme kurmak için modellerin yeni kanal dinamiklerine hızla uyum sağlaması gerekiyor.</p>
+
+<h2>Eğitim-test kanal uyumsuzluğu neden yüksek bit hata oranı üretir?</h2>
+
+<p>Yalnızca Toplamsal Beyaz Gauss Gürültüsü (AWGN) kanalında eğitilen otokodlayıcı modeller, pratik ön uç bozulmaları içeren çok yollu Rayleigh sönümlemesi altında çalıştırıldıklarında ağır bir bit hata oranı (BER) artışı ve aşılamayan bir hata tabanı üretir. Eğitim sırasında varsayılan kanal modeli ile test anındaki fiziksel ortam arasındaki bu sapma, eğitim-test kanal uyumsuzluğu olarak adlandırılıyor. Sagduyu ve Erpek, çalışmalarında bu uyumsuzluğun sinyal geometrisini nasıl bozduğunu ayrıntılı biçimde ölçüyor.</p>
+
+<h3>AWGN kanal varsayımı ile Rayleigh sönümlemesi arasındaki uçurum</h3>
+
+<p>AWGN kanalı, iletilen sinyale yalnızca sabit varyanslı termal gürültünün eklendiği yalın bir matematiksel modeldir. Bu ideal ortamda sinyalin genliği zayıflamaz ve taşıyıcı fazı rastgele dönmez. Model eğitim sırasında yalnızca gürültü bulutları arasındaki Öklid mesafesini büyütmeye odaklanır.</p>
+
+<p>Gerçek kablosuz ortamlarda ise radyo dalgaları binalardan ve hareketli nesnelerden yansıyarak alıcıya farklı gecikmelerle ulaşır. Çok yollu yayılımın doğurduğu Rayleigh sönümlemesi, alınan sinyalde ani genlik düşüşlerine ve rastgele faz kaymalarına yol açar. Sadece AWGN ortamını tanıyan bir alıcı, bu çarpımsal kanal etkilerini telafi edemediği için yüksek sinyal-gürültü oranlarında bile sembolleri yanlış bölgelere atar.</p>
+
+<h3>Pratik ön uç donanım bozulmalarının yarattığı sinyal karışması</h3>
+
+<p>Sahadaki telsiz donanımları ideal matematiksel modellerden sapan fiziksel kısıtlar barındırır. Güç yükselteci doğrusal olmama durumu, taşıyıcı frekans kayması, faz gürültüsü ve I/Q dengesizliği gibi ön uç (front-end) bozulmaları sinyali daha havaya çıkmadan veya sayısallaştırma aşamasında çarpıtır. Bu donanım kusurları Rayleigh sönümlemesiyle birleşince kompleks düzlemdeki sembol kümeleri birbirine karışır.</p>
+
+<p>AWGN kanalında öğrenilen keskin karar sınırları, bu doğrusal olmayan karışma karşısında işlevini kaybeder. İletim gücünü artırmak bile donanım kaynaklı bozulmaları büyüttüğü için bit hata oranı belirli bir tabanın altına inemez. Ortaya çıkan bu inatçı hata tabanı, alıcı-vericinin sahada yeniden uyarlanmasını zorunlu kılar.</p>
+
+<h2>Transfer öğrenmesi ve bütçe kısıtlı katman seçimi nasıl uygulanır?</h2>
+
+<p>Sagduyu ve Erpek'in önerdiği düşük gecikmeli transfer öğrenmesi prosedürü, AWGN kanalında önceden eğitilmiş bir sistemin çekirdek katmanlarını dondurup yalnızca seçilmiş küçük bir verici ve alıcı katman alt kümesine ince ayar uygulayarak yeni kanal koşullarına hızla uyum sağlar. Tüm ağı sıfırdan yeniden eğitmek yüksek hesaplama gücü ve uzun zaman alır. Kısmi transfer öğrenmesi ise önceden kazanılmış temel temsilleri koruyarak adaptasyon yükünü aşağı çeker.</p>
+
+<h3>Derin karar yapısını koruyarak hafif ön uçları güncellemek</h3>
+
+<p>Derin bir otokodlayıcı ağında farklı katmanlar farklı işlevler üstlenir. Ağın iç kısımlarındaki derin katmanlar, bit dizilerini ayrıştırılabilir sembol kümelerine bölen öğrenilmiş sinyal geometrisini ve derin karar yapısını taşır. Vericinin çıkışına ve alıcının girişine yakın konumlanan hafif ön uç katmanları ise sinyalin fiziksel arayüzle ve kanal bozulmalarıyla doğrudan buluştuğu noktada yer alır.</p>
+
+<p>Araştırmacılar iç katmanları dondurup yalnızca bu hafif ön uç katmanlarını güncelleyerek iki kazancı birleştiriyor. AWGN eğitiminde kurulan verimli sinyal geometrisi korunurken güncellenen uç katmanlar sönümleme ve donanım bozulmalarının yarattığı sinyal karışmasını çözüyor. Böylece iç karar katmanları, ön uçtan temizlenip gelen sinyali kendi tanıdığı standart biçimde hatasız çözebiliyor.</p>
+
+<h3>Katman seçimini bütçe kısıtlı eniyileme problemi olarak kurgulamak</h3>
+
+<p>Hangi katmanların dondurulup hangilerinin güncelleneceğine tahmini olarak karar vermek yerine yazarlar katman seçimini bütçe kısıtlı bir eniyileme problemi olarak formüle ediyor. Bu matematiksel çerçeve, adaptasyon sırasında güncellenecek parametre oranına, işlemci döngüsüne veya enerji tüketimine getirilen sıkı bir bütçe sınırı altında en yüksek bilgi katkısını sunan parametre alt kümesini belirliyor. Eniyileme modeli, her katmanın kanal uyumsuzluğunu gidermedeki etkisini kaynak maliyetiyle dengeliyor.</p>
+
+<pre><code># Bütçe Kısıtlı Transfer Öğrenmesi ile Kanal Adaptasyonu
+import torch
+import torch.nn as nn
+
+def adapt_ae_transceiver(pretrained_ae, channel_loader, selected_layers, step_budget):
+    # Öğrenilmiş sinyal geometrisini korumak için tüm ağırlıkları dondur
+    for param in pretrained_ae.parameters():
+        param.requires_grad = False
+
+    # Bütçe eniyilemesiyle seçilen ön uç katmanlarını eğitime aç
+    active_params = []
+    for layer_name, module in pretrained_ae.named_modules():
+        if layer_name in selected_layers:
+            for param in module.parameters():
+                param.requires_grad = True
+                active_params.append(param)
+
+    optimizer = torch.optim.Adam(active_params, lr=1e-3)
+    loss_fn = nn.BCEWithLogitsLoss()
+
+    pretrained_ae.train()
+    for step, (tx_bits, channel_obs) in enumerate(channel_loader):
+        if step &gt;= step_budget:
+            break
+        optimizer.zero_grad()
+        rx_logits = pretrained_ae(tx_bits, channel_obs)
+        loss = loss_fn(rx_logits, tx_bits)
+        loss.backward()
+        optimizer.step()
+
+    return pretrained_ae
+</code></pre>
+
+<p>Yukarıdaki eğitim döngüsünde geriye yayılım gradyanları yalnızca aktif bırakılan sınırlı sayıdaki parametre için hesaplanır. Dondurulan katmanlarda ağırlık güncellemesi yapılmadığı için bellek yazma trafiği ve işlem süresi büyük ölçüde düşer. Sistem, kısa adaptasyon adımlarıyla hedef spektrum koşullarına hızla yerleşir.</p>
+
+<h2>Katman bazlı inceleme ve kaynak-başarım ödünleşimleri neler gösteriyor?</h2>
+
+<p>Katman bazlı deneysel inceleme, toplam parametrelerin yalnızca küçük bir kesrini güncellemenin uyumsuzluk kaynaklı hata tabanını ortadan kaldırdığını ve tam yeniden eğitilmiş modellerin bit hata oranına yaklaştığını gösteriyor. Sagduyu ve Erpek, verici ve alıcıdaki her katmanın adaptasyon başarımına katkısını ayrı ayrı ölçerek donanım kaynakları ile iletişim kalitesi arasındaki ödünleşimleri nicel olarak ortaya koyuyor. Ölçümler, ölçülü bir adaptasyonun eğitim süresini, çarpma-toplama (MAC) işlemlerini ve enerji tüketimini belirgin biçimde düşürdüğünü kanıtlıyor.</p>
+
+<table class='table-responsive'>
+  <thead>
+    <tr>
+      <th>Uyarlama Yaklaşımı</th>
+      <th>Güncellenen Parametre Payı</th>
+      <th>Rayleigh ve Bozulma Altında BER</th>
+      <th>Eğitim Süresi ve MAC Yükü</th>
+      <th>Enerji Tüketimi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Uyarlanmamış AWGN Modeli</strong></td>
+      <td>%0 (Tümü sabit)</td>
+      <td>Yüksek hata ve belirgin hata tabanı</td>
+      <td>Sıfır uyarlama işlemi</td>
+      <td>Yüksek tekrar iletim kaybı</td>
+    </tr>
+    <tr>
+      <td><strong>Bütçe Kısıtlı Kısmi İnce Ayar</strong></td>
+      <td>Küçük parametre alt kümesi</td>
+      <td>Hata tabanı kalkar, tam eğitime yakın</td>
+      <td>Çok kısa süre ve düşük MAC sayısı</td>
+      <td>Düşük ve kaynak verimli</td>
+    </tr>
+    <tr>
+      <td><strong>Tam Yeniden Eğitim</strong></td>
+      <td>%100 (Tüm verici ve alıcı)</td>
+      <td>En düşük referans hata sınırı</td>
+      <td>Uzun eğitim süresi ve tam MAC yükü</td>
+      <td>Yüksek hesaplama enerjisi</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Çarpma-toplama (MAC) operasyonlarının sayısı, sinyal işleme yongalarında ve yapay zeka hızlandırıcılarında doğrudan güç tüketimini belirleyen temel ölçüttür. Kısmi ince ayar sırasında dondurulan derin katmanlar için geriye yayılım çarpımları yapılmadığından toplam MAC operasyonları ciddi oranda azalır. Bu kazanım, pil ömrü kısıtlı kablosuz düğümlerde ısınma yaratmadan yerinde adaptasyon yapılmasını sağlar.</p>
+
+<blockquote>
+Öğrenilmiş sinyal geometrisini ve derin karar yapısını koruyup yalnızca hafif ön uçları sönümleme ve donanım bozulmalarına uyarlamak, tam yeniden eğitimin ağır enerji faturasını ödemeden hata tabanını ortadan kaldırır.
+</blockquote>
+
+<h2>Dinamik spektrum paylaşımı ve gelecek nesil ağlar için pratik kazanımlar nelerdir?</h2>
+
+<p>Düşük gecikmeli transfer öğrenmesi, spektrum koşullarının sürekli değiştiği dinamik frekans paylaşımı ağlarında ve enerji kısıtlı uç cihazlarda yapay zeka tabanlı fiziksel katmanların sahada çalışabilmesini uygulanabilir kılar. Gelecek nesil kablosuz iletişim sistemlerinde cihazlar sabit frekans bantları yerine anlık boşalan spektrum dilimlerine geçiş yapacaktır. Her frekans değişiminde veya kanal sönümlemesi dalgalanmasında alıcı-vericinin milisaniyeler içinde kendini kalibre etmesi gerekir.</p>
+
+<p>Sagduyu ve Erpek'in sunduğu bütçe kısıtlı adaptasyon çerçevesi, laboratuvar simülasyonları ile gerçek donanım kısıtları arasındaki boşluğu kapatıyor. Yöntemin kablosuz sistem tasarımlarına getirdiği somut mühendislik kazanımları şöyle sıralanabilir:</p>
+
+<ul>
+  <li>Batarya ile çalışan Nesnelerin İnterneti (IoT) düğümleri ve mobil terminaller, tüm sinir ağını yeniden eğitmek yerine küçük bir parametre alt kümesini güncelleyerek enerji tüketimini düşürür.</li>
+  <li>Geriye yayılım adımlarının ve MAC operasyonlarının azalması, kanal değişimi algılandığı anda iletişim kopmadan hızlı spektrum geçişi yapılmasını sağlar.</li>
+  <li>Sıcaklık değişimi veya bileşen yaşlanması yüzünden zamanla kayan radyo frekansı ön uç bozulmaları sahada otonom biçimde telafi edilir.</li>
+  <li>Az sayıda parametre güncellendiği için sistem kısa pilot dizilerle aşırı uyuma düşmeden yeni kanal istatistiklerine genelleme yapar.</li>
+</ul>
+
+<p>Deneysel eğrilerin tamamına ve katman bazlı matematiksel analizlere erişmek isteyen araştırmacılar <a href="https://arxiv.org/pdf/2611.34942v1.pdf">arXiv:2611.34942v1 resmi PDF dokümanını</a> inceleyebilir. Çalışma, kaynak kısıtlı donanımlarda uyarlanabilir fiziksel katman mimarilerinin standartlaşması için sağlam bir temel oluşturuyor.</p>
+
+<h2>Sonuç</h2>
+
+<p>Yalin E. Sagduyu ve Tugba Erpek'in 25 Kasım 2026 tarihli araştırması, yapay zeka tabanlı otokodlayıcı iletişim sistemlerinin kanal uyumsuzluğu karşısındaki kırılganlığını düşük gecikmeli transfer öğrenmesiyle çözüyor. AWGN kanalında öğrenilen sinyal geometrisini ve derin karar yapısını koruyup bütçe kısıtlı eniyilemeyle seçilen hafif ön uç katmanlarını güncellemek, Rayleigh sönümlemesi ile donanım bozulmalarının yarattığı hata tabanını ortadan kaldırıyor. Eğitim süresini, çarpma-toplama operasyonlarını ve enerji tüketimini düşüren bu yöntem, gelecek nesil kablosuz ağlarda kaynak verimli spektrum uyumunun önünü açıyor.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>AWGN kanalında eğitilen bir otokodlayıcı model Rayleigh sönümlemesinde neden hata tabanı üretir?</h3>
+<p>AWGN kanalı yalnızca sabit varyanslı toplamsal gürültü içerirken Rayleigh sönümlemesi sinyalde rastgele genlik zayıflaması ve faz kayması oluşturur. Buna ön uç donanım bozulmaları da eklendiğinde sembol kümeleri birbirine karışır ve AWGN ortamına göre öğrenilmiş karar sınırları sinyali doğru ayırt edemez.</p>
+
+<h3>Transfer öğrenmesi sırasında neden tüm katmanlar yerine yalnızca belirli katmanlar güncellenir?</h3>
+<p>Ağın derin iç katmanları temel sinyal geometrisini ve karar yapısını kodlarken verici ve alıcı uçlarındaki hafif katmanlar kanal ve donanım bozulmalarıyla doğrudan karşılaşır. İç katmanları dondurup yalnızca seçili ön uç katmanlarını güncellemek öğrenilmiş yapıyı bozmadan adaptasyon maliyetini düşürür.</p>
+
+<h3>Bütçe kısıtlı katman seçimi enerji ve işlemci maliyetini nasıl azaltır?</h3>
+<p>Eniyileme formülasyonu, güncellenecek parametre oranını ve hesaplama bütçesini belirli bir sınır içinde tutarak en bilgilendirici katman alt kümesini seçer. Dondurulan katmanlar için gradyan ve çarpma-toplama (MAC) işlemleri yürütülmediğinden eğitim süresi ve enerji tüketimi azalır.</p>
+
+<h3>Kısmi ince ayar yönteminin bit hata oranı tam yeniden eğitime ne kadar yakındır?</h3>
+<p>Sagduyu ve Erpek'in katman bazlı deneyleri, doğru seçilen küçük bir katman alt kümesine uygulanan ince ayarın kanal uyumsuzluğundan doğan hata tabanını tamamen kaldırdığını gösteriyor. Elde edilen bit hata oranı başarımı, tüm ağın sıfırdan yeniden eğitildiği modellerin seviyesine yaklaşıyor.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>Sagduyu, Y. E., &amp; Erpek, T. (2026). <em>Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning</em>. arXiv preprint <a href="https://arxiv.org/abs/2611.34942v1">arXiv:2611.34942v1</a>.</li>
+  <li>O'Shea, T., &amp; Hoydis, J. (2017). An Introduction to Deep Learning for the Physical Layer. <em>IEEE Transactions on Cognitive Communications and Networking</em>, 3(4), 563-575.</li>
+  <li>Dörner, S., Cammerer, S., Hoydis, J., &amp; ten Brink, S. (2018). Deep Learning Based Communication Over the Air. <em>IEEE Journal of Selected Topics in Signal Processing</em>, 12(1), 132-143.</li>
+  <li>Erpek, T., O'Shea, T. J., Sagduyu, Y. E., Shi, Y., &amp; Clancy, T. C. (2020). Deep Learning for Wireless Communications. <em>Development and Analysis of Deep Learning Architectures</em>, Springer, 223-266.</li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Tse, David &amp; Viswanath, Pramod. (2005). <em>Fundamentals of Wireless Communication</em>. Cambridge University Press.</li>
+  <li>Simeone, Osvaldo. (2022). <em>Machine Learning for Engineers</em>. Cambridge University Press.</li>
+  <li>Goodfellow, Ian, Bengio, Yoshua, &amp; Courville, Aaron. (2016). <em>Deep Learning</em>. MIT Press.</li>
+</ul>
+        </main>
+    </article>
+</body>
+</html>

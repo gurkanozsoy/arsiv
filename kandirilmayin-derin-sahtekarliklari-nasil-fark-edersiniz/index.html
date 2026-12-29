@@ -4,57 +4,194 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Kandırılmayın: Derin sahtekarlıkları nasıl fark edersiniz?</title>
-    <meta name="description" content="">
+    <title>Kandırılmayın: Derin sahtekarlıkları nasıl fark edersiniz? | Yazı Arşivi</title>
+    <meta name="description" content="Yapay zeka ile üretilen sahte video ve sesleri ayırt etmenin pratik yollarını, V.S. Subrahmanian&#x27;ın beş önerisi ve GODDS sistemi ışığında öğrenin.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
             <h1>Kandırılmayın: Derin sahtekarlıkları nasıl fark edersiniz?</h1>
-            <div class="meta"><time>2024-10-25</time></div>
+            <div class="meta">
+                <time>2024-10-25</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Tüm deepfake’ler kötü değildir. Yapay zeka (AI) yazılımı kullanılarak oluşturulan veya değiştirilen fotoğraf, video ve ses gibi dijital eserler olan deepfake’ler genellikle gerçek gibi görünür ve ses çıkarır. Deepfake içerikler, izleyicileri kandırmak, sahte haberleri yaymak, dezenformasyon tohumları ekmek ve internet genelinde aldatmacaları sürdürmek için kullanılmıştır. Deepfake’lerin arkasındaki teknolojinin iyilik için de kullanılabileceği daha az anlaşılmıştır. Örneğin, kaybedilen sevilen birinin sesini yeniden üretmek ya da potansiyel teröristleri uzaklaştırmak için sahte haritalar ya da iletişimler yerleştirmek için kullanılabilir. Aynı zamanda, örneğin, bir kişinin tuhaf sakallarla ya da komik bir şapka takarak nasıl görüneceğini simüle ederek eğlendirebilir.</p><p><img loading="lazy" decoding="async" class="aligncenter" src="https://scx1.b-cdn.net/csz/news/800a/2024/dont-be-duped-heres-ho.jpg" alt="Kandırılmayın: Derin sahtekarlıkları nasıl fark edersiniz?" width="800" height="530"></p><p>Northwestern Mühendislik’te Bilgisayar Bilimleri Profesörü ve Northwestern Buffett Küresel İlişkiler Enstitüsü’nde öğretim üyesi olan Walter P. Murphy Subrahmanian, “Deepfakes’in pek çok olumlu uygulaması var, ancak bunlar olumsuz uygulamalar kadar basına yansımadı” dedi. Yine de, asıl fark edilmesi gereken olumsuz ya da tehlikeli uygulamalardır.</p><div class="custom-alert alert-info"><i class="fas fa-info-circle icon"></i><span class="alert-type">Bilgi</span>
-<hr class="divider">
-<p class="message">
-</p><ul>
-<li><strong>Deepfake Nedir?</strong>: Yapay zeka ile üretilen sahte video, ses ve fotoğraflardır. Gerçek gibi görünebilir, aldatıcı olabilir.</li>
-<li><strong>Olumlu Kullanım</strong>: Kayıp birinin sesini yeniden yaratmak, tehditleri önlemek, eğlence amaçlı içerik üretmek.</li>
-<li><strong>Tehlikeleri</strong>: Sahte haber yaymak, önyargıları güçlendirmek, sahte seslerle dolandırıcılık yapmak.</li>
-<li><strong>Subrahmanian’ın Önerileri</strong>:
+            <p>Yapay zeka (AI) yazılımlarıyla üretilen ya da değiştirilen fotoğraf, video ve ses kayıtları artık gerçeğinden güçlükle ayrılıyor. Deepfake adı verilen bu sentetik içerikler internet kullanıcılarını yanıltmak, dezenformasyon yaymak ve maddi dolandırıcılık yürütmek amacıyla sıkça kullanılıyor. Bu rehberde derin sahtekarlıkların çalışma mantığını, profesyonel tespit sistemlerini ve günlük hayatta kendinizi korumanızı kolaylaştıran beş temel yöntemi öğreneceksiniz.</p>
+
+<p><img loading="lazy" decoding="async" class="aligncenter" src="https://scx1.b-cdn.net/csz/news/800a/2024/dont-be-duped-heres-ho.jpg" alt="Kandırılmayın: Derin sahtekarlıkları nasıl fark edersiniz?" width="800" height="530"></p>
+
+<h2>Deepfake nedir ve yalnızca zararlı amaçlarla mı kullanılır?</h2>
+
+<p>Deepfake, derin öğrenme modellerinin mevcut görüntü ya da ses verilerini işleyerek gerçeğe çok yakın sentetik medya üretmesiyle ortaya çıkar ve her zaman kötü niyetle kullanılmaz. Her gün milyonlarca kullanıcı bu teknolojinin eğlence odaklı sürümlerini farkında bile olmadan dener. Bir kişinin komik bir şapkayla ya da tuhaf sakal modelleriyle nasıl görüneceğini canlandıran uygulamalar aynı teknik temele dayanır.</p>
+
+<p>Teknolojinin toplumsal fayda ve güvenlik alanında da dikkate değer kullanım biçimleri bulunuyor. Kaybedilen sevilen birinin sesini anı amacıyla yeniden üretmek bu örnekler arasında yer alır. Güvenlik stratejilerinde potansiyel teröristleri belirli bölgelerden uzaklaştırmak için sahte haritalar ya da yanıltıcı iletişim kayıtları yerleştirmek de aynı altyapıyla mümkün olur.</p>
+
+<p>Northwestern Mühendislik'te Walter P. Murphy Bilgisayar Bilimleri Profesörü ve Northwestern Buffett Küresel İlişkiler Enstitüsü öğretim üyesi V.S. Subrahmanian, deepfake teknolojisinin pek çok olumlu uygulaması olduğunu ancak bunların olumsuz örnekler kadar basına yansımadığını vurguluyor. Yine de internet kullanıcılarının asıl tanıması gereken taraf, aldatma ve zarar verme amacı taşıyan sahte içerikler. Çünkü sahte haber kampanyaları ve hedefli ses dolandırıcılıkları doğrudan bireysel güvenliği tehdit ediyor.</p>
+
+<h2>GODDS sistemi deepfake tespitini nasıl yapar?</h2>
+
+<p>Küresel Çevrimiçi Deepfake Tespit Sistemi (Global Online Deepfake Detection System, GODDS), makine öğrenimi tabanlı modeller kullanarak dijital medyadaki tutarsızlıkları analiz edip sahte içerikleri saptayan bir doğrulama platformu. Yapay zeka ile güvenlik konularının kesişimine odaklanan V.S. Subrahmanian, verileri inceleyip davranışsal örüntüler öğrenen ve olası eylemleri tahmin eden modeller geliştiriyor. Bu yaklaşım, insan gözünün kaçırdığı ince pikselleri ve ses spektrumu sapmalarını yakalamayı hedefler.</p>
+
+<p>Northwestern Güvenlik ve Yapay Zeka Laboratuvarı'nın kurucu direktörü Subrahmanian, 2024 yılının ortalarında GODDS platformunu kullanıma açtı. Sistem ilk aşamada sınırlı sayıda doğrulanmış gazetecinin erişimine sunuldu. Haber odaları, kamuoyunu etkileme gücü yüksek şüpheli video ve ses kayıtlarını yayınlamadan önce bu tür araçlarla tarıyor.</p>
+
+<p>Üretken yapay zeka modelleri hızla ilerlediği için tespit yazılımları da sürekli güncelleniyor. Subrahmanian, uzun vadede yazılım programlarının deepfake içerikleri insanlardan çok daha isabetli biçimde yakalayacağını öngörüyor. Güncel sürüm ve erişim koşulları dönemsel olarak değiştiği için platformun durumu hakkında Northwestern Güvenlik ve Yapay Zeka Laboratuvarı'nın resmî duyurularını izlemek en doğru yaklaşım olur.</p>
+
+<h2>Derin sahtekarlıkları kendi başınıza nasıl fark edersiniz?</h2>
+
+<p>GODDS gibi uzman sistemlere erişiminiz olmasa bile eleştirel sorgulama alışkanlığı ve görsel kontrol adımlarıyla sahte içeriklerin büyük bölümünü eleyebilirsiniz. İnternet bağlantısı bulunan herkes birkaç dakika içinde sahte görüntü ya da ses üretebiliyor. Bu durum, internette gezinen herkesin potansiyel bir hedef haline geldiğini gösterir. Northwestern Now yayınının Subrahmanian'dan derlediği beş pratik öneri, gündelik dijital okuryazarlık için sağlam bir çerçeve sunar:</p>
+
+<ol>
+<li><strong>Gördüğünüzü ve duyduğunuzu hemen sorgulayın:</strong> Bir içeriğin teknik açıdan deepfake olup olmadığını çözmeye uğraşmadan önce bağlamı tartın. Subrahmanian, temel sorgulamanın çoğu zaman doğru sonuca ulaştırdığını belirtiyor. Olağan dışı bir iddia ya da beklenmedik bir açıklama görürseniz kaynağı kontrol etmeden paylaşmayın.</li>
+<li><strong>Anatomik ve fiziksel tutarsızlıkları arayın:</strong> Yapay zeka modelleri insan vücudunun temel oranlarında hâlâ hata yapabiliyor. Görsellerde ya da videolarda fazladan parmak, doğal olmayan açılarla bükülen uzuvlar ve bozulan eklem hatları sık rastlanan ipuçları arasında. Işık fiziği de üretken araçların zorlandığı bir başka alan. Gözlük camlarında, aynalarda ya da parlak yüzeylerde beklediğinizle uyuşmayan bir yansıma görürseniz temkinli olun.</li>
+<li><strong>Ön yargılarınızdan ve filtre balonlarından çıkın:</strong> İnsanlar genellikle mevcut fikirlerini doğrulayan haberleri okumaya eğilimli olur. Dolandırıcılar bu psikolojik eğilimi bilerek önceden yerleşmiş inançları onaylayan sahte içerikler üretir. Bir iddia inançlarınızla örtüştüğünde beyninizin mantıksal süzgeci zayıflar ve kandırılma ihtimaliniz artar. Subrahmanian, yalnızca aynı görüşü yansıtan kanallardan beslenenlerin sıkıştığı bu döngüyü filtre balonu olarak tanımlıyor ve farklı haber kaynaklarını izlemenin şart olduğunu hatırlatıyor.</li>
+<li><strong>Sevdiklerinizle kişisel doğrulama yöntemi kurun:</strong> Yakınlarınızın sesini taklit eden aramalara karşı önceden belirlenmiş sorular ya da gizli kelimeler belirleyin. Bu adım özellikle maddi kayıpları önlemede doğrudan sonuç verir.</li>
+<li><strong>Güvenilir doğrulama platformlarını kontrol edin:</strong> Sosyal medyada hızla yayılan bir video ya da ses kaydı konusunda şüpheye düştüğünüzde PolitiFact gibi bağımsız teyit sitelerine başvurun. Uzman teyitçiler içeriğin kaynağını, yayın tarihini ve olası montaj izlerini kamuya açık raporlarla belgeler.</li>
+</ol>
+
+<h2>Ses klonlama ve telefon dolandırıcılığına karşı ne yapmalısınız?</h2>
+
+<p>Yakınınız gibi konuşup acil para isteyen bir telefon aldığınızda, standart güvenlik soruları yerine yalnızca ikinizin bilebileceği somut bir anıyı sorarak karşınızdakinin gerçek kimliğini doğrulamalısınız. Yapay zeka destekli ses taklitleri artık yalnızca kamusal alanda değil, doğrudan kişisel telefon hatlarında da karşımıza çıkıyor. Siyasi adayların sesini kopyalayıp otomatik aramalarda (robocall) kışkırtıcı ifadeler söyleten kampanyalar, bu teknolojinin seçmenleri yanıltmak için nasıl kullanıldığını şimdiden gösterdi.</p>
+
+<p>Aynı yöntem kişisel dolandırıcılığa dönüştüğünde çok daha ağır sonuçlar doğurur. Sesi yakın bir arkadaşınıza ya da akrabanıza tıpatıp benzeyen biri sizi arayıp başının dertte olduğunu söyleyerek acil para isteyebilir. Panik duygusu mantıklı düşünmeyi bastırdığı için bu tür aramalar yüksek başarı oranına ulaşır.</p>
+
+<blockquote>
+<p><strong>Güvenlik uyarısı:</strong> Doğrulama için ilk evcil hayvanınızın adı ya da ilk arabanızın modeli gibi klasik güvenlik sorularını kullanmayın. Sosyal medya profilleri, eski veri sızıntıları ve kamuya açık paylaşımlar bu bilgileri dolandırıcıların eline kolayca verir. Şüpheli bir acil para talebinde görüşmeyi sonlandırıp yakınınızı rehberinizdeki kayıtlı numarasından bizzat arayın.</p>
+</blockquote>
+
+<p>Subrahmanian, üretken yapay zeka kullanan bir dolandırıcının yanıtlayamayacağı kadar özgün sorular seçmenizi öneriyor. Yakın zamanda birlikte öğle yemeğine gittiğiniz lokanta ya da geçmişte futbol oynadığınız park bu iş için iyi örnekler. Dilerseniz yalnızca aile üyelerinin bildiği kısa bir şifreli kelime üzerinde anlaşıp acil durumlarda bu parolayı sorabilirsiniz. Gerçek bir kişinin cevabı kolayca hatırlayacağı, yapay zeka destekli bir saldırganın ise tahmin edemeyeceği her detay güçlü bir kalkan işlevi görür.</p>
+
+<h2>Görsel ve teknik doğrulama yöntemlerinin karşılaştırması</h2>
+
+<p>Tek bir doğrulama yöntemi her deepfake türünü yakalamaya yetmez; insan gözlemi, dosya üst verisi incelemesi, bağımsız teyit kuruluşları ve yapay zeka destekli analiz araçları farklı durumlarda öne çıkar. Hangi aracın hangi aşamada işe yaradığını bilmek, şüpheli bir dosyayı incelerken zaman kazanmanızı kolaylaştırır.</p>
+
+<table>
+<thead>
+<tr>
+<th>Doğrulama yöntemi</th>
+<th>Kimler için uygun</th>
+<th>Güçlü yönü</th>
+<th>Temel sınırı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>İnsan gözlemi ve bağlam sorgulama</td>
+<td>Tüm internet kullanıcıları</td>
+<td>Anında uygulanır ve ek yazılım gerektirmez</td>
+<td>Yüksek kaliteli yeni nesil deepfake'lerde yanılma payı yükselir</td>
+</tr>
+<tr>
+<td>Üst veri (EXIF/kapsayıcı) incelemesi</td>
+<td>Teknik kullanıcılar ve editörler</td>
+<td>Dosyanın oluşturulma aracını ve düzenleme izlerini gösterebilir</td>
+<td>Sosyal medya platformları yükleme sırasında üst verilerin çoğunu siler</td>
+</tr>
+<tr>
+<td>Bağımsız teyit siteleri (ör. PolitiFact)</td>
+<td>Haber okurları ve araştırmacılar</td>
+<td>Kamusal iddiaları belgeleyip kaynak geçmişini ortaya çıkarır</td>
+<td>Kişisel hedefli özel ses kayıtlarını ya da anlık mesajları kapsamaz</td>
+</tr>
+<tr>
+<td>Makine öğrenimi platformları (ör. GODDS)</td>
+<td>Doğrulanmış gazeteciler ve analistler</td>
+<td>Piksel ve ses düzeyindeki gizli anormallikleri yüksek hızda tarar</td>
+<td>Genel kamuya açık erişimi sınırlı kalabilir</td>
+</tr>
+</tbody>
+</table>
+
+<p>Şüpheli bir fotoğraf ya da video dosyası doğrudan elinize ulaştıysa, yerel bilgisayarınızda Değiştirilebilir Görüntü Dosyası Biçimi (Exchangeable Image File Format, EXIF) ve kapsayıcı üst verilerini inceleyebilirsiniz. Komut satırında <code>exiftool</code> ya da <code>ffprobe</code> araçlarını çalıştırarak dosyanın hangi yazılım tarafından kodlandığına, tarih damgalarına ve İçerik Kökeni ve Özgünlük Koalisyonu (Coalition for Content Provenance and Authenticity, C2PA) gibi imza alanlarına bakabilirsiniz:</p>
+
+<pre><code class="language-bash"># Görsel dosyasındaki EXIF, XMP ve olası yapay zeka üretim izlerini listeleme
+exiftool supheli-gorsel.jpg
+
+# Video dosyasının akış, kodlayıcı (encoder) ve kapsayıcı üst verilerini inceleme
+ffprobe -v quiet -print_format json -show_format -show_streams supheli-video.mp4
+</code></pre>
+
+<p>Çıktıda <code>Software</code>, <code>CreatorTool</code> ya da <code>encoder</code> alanlarında bir düzenleme yazılımı veya yapay zeka üreticisi görmek önemli bir ipucu verir. Ne var ki sosyal medya ağları bant genişliğini korumak ve gizliliği artırmak adına yüklenen dosyaları yeniden sıkıştırıp üst verileri temizler. Dolayısıyla üst veri alanlarının boş çıkması dosyanın kesinlikle sahte ya da kesinlikle gerçek olduğunu kanıtlamaz; yalnızca ek doğrulama ihtiyacını işaret eder.</p>
+
+<h2>Doğrulama sürecinde yapılan yaygın hatalar ve çözümleri</h2>
+
+<p>Deepfake avında en sık düşülen tuzak, kişisel görüşlerimizle örtüşen bir görüntüyü ya da ses kaydını hiç sorgulamadan doğru kabul etmektir. Teknik ipuçları kadar zihinsel alışkanlıklar da kandırılma riskini belirler. Günlük kullanımda karşılaşılan başlıca hatalar ve pratik çözümleri şöyle özetlenebilir:</p>
+
 <ul>
-<li><strong>GODDS</strong>: Deepfake tespiti için geliştirilen bir platform.</li>
-<li><strong>Kimlik Doğrulama</strong>: Sadece sevdiklerinizin bileceği sorular sorun.</li>
-<li><strong>Yapay Zeka Hataları</strong>: Fazladan uzuv veya ışık hatalarını fark edin.</li>
-<li><strong>Bilgi Çeşitliliği</strong>: Filtre balonlarından kaçınmak için farklı kaynaklara bakın.</li>
+<li><strong>Tek yönlü bilgi akışına kapılmak:</strong> Yalnızca aynı bakış açısını tekrarlayan hesapları izlemek filtre balonunu kalınlaştırır. Çözüm olarak gündemdeki iddiaları farklı yayın çizgilerindeki güvenilir kaynaklardan çapraz kontrol edin.</li>
+<li><strong>Sosyal medya platformlarının tüm sahteleri sileceğini sanmak:</strong> Bazı platformlar deepfake içerikleri kaldırmak için yoğun çaba harcar ancak bu müdahaleler ifade özgürlüğünü kısıtlama tartışmalarını da beraberinde getirir. Çözüm olarak platform moderasyonuna tek başına güvenmeyin ve şüpheli paylaşımları bağımsız doğrulama sitelerinden araştırın.</li>
+<li><strong>Yalnızca ilk izlenime bakıp karar vermek:</strong> Kısa ve düşük çözünürlüklü bir videoda yüz ifadeleri doğal görünebilir. Çözüm olarak videoyu durdurup el parmaklarını, kulak kenarlarını, arka plan geometrisini ve ışık yansımalarını ayrı ayrı inceleyin.</li>
+<li><strong>Acil durum aramalarında panikle hareket etmek:</strong> Dolandırıcılar zaman baskısı kurarak sizi düşünmeden işlem yapmaya zorlar. Çözüm olarak aile içi parola sistemini önceden konuşup her acil talepte ikinci bir iletişim kanalından teyit alın.</li>
 </ul>
-</li>
-<li><strong>Sosyal Medya</strong>: Platformlar sahte içeriklerle mücadele ediyor, ancak ifade özgürlüğü endişeleri var. PolitiFact gibi sitelerden doğrulama yapın.</li>
+
+<h2>Sonuç</h2>
+
+<p>Yapay zeka destekli sentetik medya hem yaratıcı uygulamalar hem de ciddi aldatma riskleri barındırıyor. GODDS gibi makine öğrenimi sistemleri gazetecilere güçlü bir analiz desteği sunarken, bireysel kullanıcıların ilk savunma hattı eleştirel düşünce alışkanlığı olmaya devam ediyor. Gördüğünüzü sorgulayıp ışık ve anatomi tutarsızlıklarına dikkat ederek, filtre balonlarından çıkarak ve yakınlarınızla kişisel doğrulama yöntemleri kurarak derin sahtekarlıklara karşı kendinizi koruyabilirsiniz.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Her deepfake içeriği yasa dışı ya da zararlı mıdır?</h3>
+<p>Hayır, deepfake teknolojisi yalnızca dolandırıcılık ya da dezenformasyon amacıyla kullanılmaz. Kaybedilen bir yakının sesini anı için yeniden oluşturmak, eğlence amaçlı filtreler geliştirmek ya da güvenlik operasyonlarında yanıltıcı haritalar hazırlamak gibi olumlu kullanım alanları da bulunur. Risk, teknolojinin kendisinden değil, izleyicileri kandırma niyetinden doğar.</p>
+
+<h3>GODDS sistemini herkes kullanabilir mi?</h3>
+<p>2024 yılının ortalarında Northwestern Üniversitesi bünyesinde başlatılan GODDS, ilk aşamada sınırlı sayıda doğrulanmış gazetecinin kullanımına açıldı. Genel kullanıcılar için doğrudan açık bir erişim sunulmadığından bireylerin görsel ipuçlarına, eleştirel sorgulamaya ve bağımsız teyit platformlarına yönelmesi gerekir. Erişim politikasındaki olası değişiklikler için Northwestern Güvenlik ve Yapay Zeka Laboratuvarı'nın güncel duyurularını izleyebilirsiniz.</p>
+
+<h3>Bir telefon görüşmesinin yapay zeka ile üretilmiş sahte ses olduğunu nasıl anlarsınız?</h3>
+<p>Arayan kişi yakınınız gibi konuşup acil para ya da hassas bilgi istiyorsa paniklemeden durun. Kamuya açık profillerden bulunamayacak, yalnızca ikinizin bildiği güncel bir anıyı ya da önceden belirlediğiniz gizli bir kelimeyi sorun. Şüpheniz sürüyorsa telefonu kapatıp yakınınızı kayıtlı numarasından kendiniz arayarak durumu doğrulayın.</p>
+
+<h3>Sosyal medya platformları tüm derin sahtekarlıkları neden engellemiyor?</h3>
+<p>Birçok platform sahte video ve görüntüleri kaldırmak için gelişmiş tespit araçları kullanıyor ancak her içeriği otomatik biçimde bastırmak ifade özgürlüğü sınırlarını zorlayabiliyor. Hiciv, sanat ya da eğlence amaçlı sentetik içeriklerle kötü niyetli dezenformasyonu anlık olarak ayırmak teknik ve hukuki açıdan güçlük yaratır. Bu yüzden şüpheli gönderileri PolitiFact gibi bağımsız doğrulama kaynaklarından teyit etmek önem taşır.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+<li>Northwestern Now (Northwestern Üniversitesi Resmî Haber Portalı) - V.S. Subrahmanian ile derin sahtekarlıkları fark etme rehberi ve GODDS duyurusu (news.northwestern.edu)</li>
+<li>Northwestern Security and AI Lab (NSAIL) - Global Online Deepfake Detection System (GODDS) araştırma çalışmaları</li>
+<li>PolitiFact - Bağımsız doğrulama ve dezenformasyon inceleme platformu (politifact.com)</li>
 </ul>
-</div><p>Yapay zeka ve güvenlik konularının kesişimine odaklanan Subrahmanian, verileri analiz etmek, verilerden davranışsal modeller öğrenmek, eylemleri tahmin etmek ve sonuçları etkilemek için makine öğrenimi tabanlı modeller geliştirmektedir. 2024 yılının ortalarında, deepfake’leri tespit etmek için yeni bir platform olan ve şu anda sınırlı sayıda doğrulanmış gazetecinin kullanımına açık olan Global Online Deepfake Detection System’i (GODDS) başlattı.</p><p>GODDS’ye erişimi olmayanlar için Northwestern Now, Subrahmanian’dan deepfake’ler tarafından kandırılmaktan kaçınmanıza yardımcı olacak beş tavsiye topladı.</p><p>İnternet erişimi olan herkes sahte ürün yaratabilir. Bu da internet erişimi olan herkesin deepfake’lerin hedefi haline gelebileceği anlamına geliyor.</p><p>Northwestern Güvenlik ve Yapay Zeka Laboratuvarı’nın kurucu direktörü Subrahmanian, “Bir şeyin deepfake olup olmadığını tespit etmeye çalışmak yerine, temel sorgulama doğru sonuca ulaşmaya yardımcı olabilir” dedi.</p><p>İyi ya da kötü, deepfake teknolojisi ve yapay zeka hızla gelişmeye devam ediyor. Subrahmanian, nihayetinde yazılım programlarının deepfake’leri insanlardan daha iyi tespit edebileceğini öngörüyor.</p><p>Şimdilik, deepfake teknolojisinde insanların tespit edebileceği bazı eksiklikler var. Yapay zeka hala insan vücudunun temelleri ile mücadele ediyor, bazen fazladan bir rakam ekliyor veya parçaları doğal olmayan veya imkansız şekillerde büküyor. Işık fiziği de yapay zeka jeneratörlerinin tökezlemesine neden olabiliyor.</p><p>“Beklediğimizle tutarlı veya uyumlu görünen bir yansıma görmüyorsanız, dikkatli olmalısınız” dedi.</p><p>Fikirlerimize ve önyargılarımıza o kadar derinlemesine kök salmışızdır ki bunları gerçek olarak kabul etmeye başlarız. Aslında, insanlar genellikle kendi fikirlerini doğrulayan kaynaklar ararlar ve dolandırıcılar kendi hedeflerine ulaşmak için önceden sahip olunan inançları güçlendiren ve onaylayan derin sahtekarlıklar yaratırlar.</p><p>Subrahmanian, algılanan bir gerçek inançlarıyla örtüştüğü için insanların beyinlerinin mantıksal kısmını devre dışı bıraktıklarında, sahtekarlıklara kanma olasılıklarının daha yüksek olduğu konusunda uyarıyor.</p><p>“Filtre balonu denen bir şey görüyoruz, insanlar haberleri sadece zaten düşündükleri şeyleri yansıtan ve sahip oldukları önyargıları güçlendiren kanallardan okuyorlar” dedi. “Bazı insanların önyargılarını doğrulayan sosyal medya bilgilerini tüketme olasılığı daha yüksektir. İnsanlar daha çeşitli bilgi kaynakları bulmaya çalışmadıkça bu filtre balonu olgusunun daha da şiddetleneceğinden şüpheleniyorum.”</p><p>Dolandırıcılar tarafından, adayın sesini robocall’larda kışkırtıcı bir şey söylerken taklit ederek insanları belirli siyasi adaylara oy vermemeleri için kandırmaya çalışmak için kullanılan ses taklitlerinin örnekleri zaten ortaya çıktı. Ancak bu hile çok daha kişisel bir hal alabilir. Ses taklitleri insanları paralarını dolandırmak için de kullanılabilir. Sesi yakın bir arkadaş ya da akraba gibi çıkan biri arar ve bir sıkıntıdan kurtulmak için acilen paraya ihtiyacı olduğunu söylerse, bu bir deepfake olabilir. Subrahmanian, bu oyuna düşmemek için sevdiklerinizle kimlik doğrulama yöntemleri oluşturmanızı öneriyor. Bu, onlara ilk evcil hayvanlarının ya da ilk arabalarının adı gibi güvenlik soruları sormak anlamına gelmiyor. Bunun yerine, sadece o kişinin bilebileceği, yakın zamanda öğle yemeğine nereye gittikleri veya bir zamanlar futbol oynadıkları park gibi belirli sorular sorun. Hatta sadece akrabaların bildiği şifreli bir kelime bile olabilir. Subrahmanian, “Gerçek bir kişinin cevabı bilme olasılığının çok daha yüksek olduğu ve üretken yapay zeka kullanarak dolandırıcılık yapmak isteyen bir kişinin bilemeyeceği herhangi bir soru uydurabilirsiniz” dedi.</p><p>Sosyal medya insanların birbirleriyle iletişim kurma şeklini değiştirdi. Sadece birkaç tuşa basarak güncellemeleri paylaşabiliyor ve iletişim halinde kalabiliyorlar, ancak akışları sahte video ve görüntülerle de dolabiliyor.</p><p>Subrahmanian, bazı sosyal medya platformlarının deepfake’leri ortadan kaldırmak için olağanüstü çaba sarf ettiğini söyledi. Ne yazık ki, deepfake’leri bastırmak potansiyel olarak ifade özgürlüğünü bastırma eylemi olabilir. Subrahmanian, bir dijital eserin deepfake olup olmadığı konusunda daha fazla bilgi edinmek için PolitiFact gibi web sitelerinin kontrol edilmesini öneriyor.</p>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+<li>Coalition for Content Provenance and Authenticity (C2PA) - Dijital içerik kökeni ve özgünlük standartları teknik belirtimleri (c2pa.org)</li>
+<li>National Institute of Standards and Technology (NIST) - Yapay zeka risk yönetimi ve sentetik medya değerlendirme yayınları (nist.gov)</li>
+<li>ExifTool Resmî Dokümantasyonu - Medya dosyalarında üst veri okuma ve inceleme rehberi (exiftool.org)</li>
+</ul>
         </main>
     </article>
 </body>

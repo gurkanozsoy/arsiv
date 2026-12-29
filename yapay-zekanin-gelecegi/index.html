@@ -4,40 +4,241 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Yapay Zekanın Geleceği</title>
-    <meta name="description" content="">
+    <title>Yapay Zekanın Geleceği | Yazı Arşivi</title>
+    <meta name="description" content="Yapay zeka hangi meslekleri dönüştürüyor, yazılımcıların yerini alır mı? Sektörel etkiler, akademik bulgular ve etik riskler.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
             <h1>Yapay Zekanın Geleceği</h1>
-            <div class="meta"><time>2024-03-04</time></div>
+            <div class="meta">
+                <time>2024-03-04</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p><strong>Yapay zeka</strong>, son yıllarda teknoloji dünyasında en çok konuşulan ve üzerinde çalışılan konuların başında geliyor. Bu alandaki gelişmeler, birçok sektörde devrim yaratma potansiyeline sahip. Peki, <strong>yapay zeka işsizliğe neden olur mu?</strong> <strong>Yapay zeka insan yerine geçebilir mi?</strong></p><p>En sonda söyleyeceğimi en başta söyleyeyim: Bana kalırsa <strong>yapay zekanın geleceği</strong> parlak görünse de, her iş alanında insan yerine istihdamı mümkün olmayacaktır. Çünkü öyle meslekler var ki, o meslekleri yapay zekanın yapabilmesi teoride mümkün görünse de pratikte çok zor. Mesela öğretmenliği ele alalım. İnsan yetiştirmek bir makinenin öğrenip yerine getirebileceğinden çok daha karmaşık bir süreçtir. Üstün zekalı çocuklarla normal zekalı çocukların, hatta engelli çocukların eğitilmesi birbirinden farklıdır. Üstün zekalı çocuklarla normal zekalı çocukları aynı düzeyde, aynı koşullarda eğitemeyiz. Öğrencinin niteliğine göre müfredatın, eğitim yönteminin, kullanılacak araç, gereç ve kitapların birbirinden farklı olması gerekir. Mesele sadece bunları ayarlayıp yerine getirmekle bitmiyor. İşin içinde sevgi olmalı, özveri olmalı, karşılıklı güven olmalı. Öğretmen dediğimiz kişi, yeri geldiğinde öğrencinin kişisel sorun ve sıkıntılarıyla ilgilenebilmeli, onları çözebilmeli. Ha işin teknik boyutunda, yani az önce saydığım üzere; eğitim araç-gereçlerinin, kitaplarının vs. hazırlanmasında ve şekillendirilmesinde yapay zeka büyük bir kolaylık ve zamandan tasarruf sağlayabilir. Ama bire bir eğitimin içine girildiğinde yapay zekanın yapabileceği çok fazla şey yok. Yapay zeka bu noktada, sadece, istenen bilgileri derleyip toparlayıp öğrenciye sunabilir.</p><p><img loading="lazy" decoding="async" src="https://gurkanozsoy.github.io/arsiv/yapay-zekanin-gelecegi/wp-content/uploads/2024/02/yz.jpg" alt="yapay zeka ve istihdam" width="1366" height="768" class="aligncenter"></p><h3>Yapay Zeka ve İş Dünyası</h3><p>Yine de kesin konuşmak elbette zor. Zira teknolojinin büyülü dünyasının sınırları yok. Bu bağlamda <strong>yapay zekanın geleceği</strong>, her alanda olmasa da, sınırsız potansiyel taşıyor gibi görünüyor. Sağlık sektöründen bazı hizmetlere, ulaşımdan enerji sektörüne kadar birçok alanda yapay zeka uygulamalarının daha da gelişeceğini ve yaygınlaşacağını öngörebiliriz. Örneğin, yapay zeka destekli teşhis sistemleri, doktorların hastalıkları daha erken ve doğru bir şekilde teşhis etmelerine yardımcı olabilir. Bu, tedavi süreçlerinin daha etkili ve hızlı olmasını sağlayarak sağlık hizmetlerinin kalitesini artırabilir.</p><p>Ulaşım sektöründe ise otonom araçlar, yapay zekanın geleceğinin parlak olduğunu gösteren bir başka örnek. Otonom araçlar, trafik kazalarını azaltma, trafik yoğunluğunu düşürme ve ulaşım maliyetlerini optimize etme gibi konularda büyük faydalar sağlayabilir. Ayrıca, yapay zeka destekli ulaşım çözümleri, kentsel planlama ve akıllı şehir projelerinde de önemli bir rol oynayabilir.</p><p>Enerji sektöründe, yapay zeka tabanlı sistemlerin, enerji üretimi ve tüketimini daha verimli hale getirerek çevresel sürdürülebilirliğe katkıda bulunması bekleniyor. Bu sistemler, enerji tüketimini optimize ederek kaynakların daha verimli kullanılmasını sağlayabilir.</p><p>Bunlar bazı varsayımlar. Ancak <strong>yapay zekanın geleceği</strong>, sağlayacağı olumlu kolaylıklardan ve zaman tasarrufundan ibaret değil. Bu teknolojinin getirebileceği zorluklar ve etik sorunlar da ayrı bir tartışma konusu ve bu alanlarda da çalışmalar sürüyor. Yapay zekanın beraberinde getirebileceği en belirgin sorunların başında etik ile iş gücü piyasasında yapay zekanın yaygınlaşması, akabinde bazı mesleklerin yok olması ve bunun sonucunda da işsizlik oranlarında artışa neden olması geliyor. Bu sorunlar, toplumsal eşitsizlikleri derinleştirebilir. Ayrıca, yapay zeka sistemlerinin karar alma süreçlerinde şeffaflık ve hesap verilebilirlik konuları, etik üzerine tartışmalara neden oluyor.</p><p>Yapay zekanın geleceği hakkında kesin öngörülerde bulunmak zor olsa da, bu teknolojinin hayatımızın birçok alanında devrim yaratma potansiyeline sahip olduğu bir gerçek. Ancak, yapay zekanın sunduğu fırsatlardan faydalanırken karşılaşabileceğimiz zorlukları ve etik sorunları yok sayamayız. Bu nedenle, yapay zeka teknolojilerinin geliştirilmesi ve uygulanması sürecinde, tüm paydaşların katılımıyla dengeli ve kapsayıcı bir yaklaşım benimsemek büyük önem taşıyor.</p><p><strong>Araştırmalar, yapay zekanın (AI) çeşitli mesleklerde insan işlerini nasıl etkileyebileceğine dair farklı perspektifler sunuyor. İşte bazı önemli bulgular:</strong></p><p><strong>1. Yapay Zeka ve Hizmet Sektörü:</strong> Yapay zeka, mekanik, analitik, sezgisel ve empatik olmak üzere dört zeka türü gerektiren hizmet görevlerini yerine getirerek önemli bir yenilik kaynağı haline gelmiş, ancak insan işlerini tehdit etmiştir. Yapay zekanın iş yerine geçmesi, görev düzeyinde gerçekleşmektedir ve öncelikle daha “düşük” zeka görevlerinden başlamaktadır. Analitik becerilerin öneminin azalmasıyla, sezgisel ve empatik beceriler daha da önem kazanmaktadır <a rel="nofollow" href="https://consensus.app/papers/intelligence-service-huang/07d6e564e1ce50219c4658c7059db6f6/" target="_blank"><strong>Huang & Rust, 2018</strong></a>.</p><p><strong>2. Yapay Zeka ve İşgücü Piyasası:</strong> Yapay zekanın gelişimi, insan işlerini olumsuz bir şekilde etkilemeyebilir. Aslında, yapay zeka heterojen yetenekli işçiler içeren bir ekonomide, yetenekli işgücü piyasası üzerinde olumsuz etkilere sahip olurken, yeteneksiz işgücü piyasası üzerinde olumlu etkilere sahip olabilir. Genel işsizlik oranı, yapay zeka geliştikçe düşebilir <a rel="nofollow" href="https://consensus.app/papers/artificial-intelligence-human-jobs-lu/e938283c66dc53208951d49805d63a8e/" target="_blank"><strong>Lu, 2020</strong></a>.</p><p><strong>3. Yapay Zeka ve Organizasyonel Karar Alma:</strong> Yapay zeka, organizasyonel süreçlerde giderek daha fazla yer almakta, ancak bu, akıllı makinelerin kısa sürede birçok insanı karar alma süreçlerinde yerinden edeceği anlamına gelmez. İnsanlar ve yapay zeka, belirsizlik, karmaşıklık ve çok anlamlılık ile karakterize edilen organizasyonel karar alma süreçlerinde kendi güçlü yönlerini getirebilir. Bu, yapay zekanın insan katkılarını artırmayı amaçlaması gerektiğini gösterir <a rel="nofollow" href="https://consensus.app/papers/intelligence-work-humanai-symbiosis-decision-making-jarrahi/77c0518cdd7c54218d4b6ae30bb898ba/" target="_blank"><strong>Jarrahi, 2018</strong></a>.</p><p><strong>4. Yapay Zeka ve İnsan İşleri:</strong> Yapay zekanın hızla artan teknolojik değişiklikleri, birçok insan işini üstlenmesine ve insanlardan daha etkili ve verimli sonuçlar vermesine rağmen, yapay zekanın insan zekasını tamamen aşması beklenmemektedir. Yapay zeka ve insan zekası arasındaki bu etkileşim, yeni ve yenilikçi insan-makine entegrasyon yollarını mümkün kılar <a rel="nofollow" href="https://consensus.app/papers/intelligence-surpassing-human-intelligence-factual-hoax-khanam/821b4c7650255b6092d7833135f9ca16/" target="_blank"><strong>Khanam, Tanweer, & Khalid, 2020</strong></a>.</p><p>Bu bulgular, yapay zekanın insan işlerine olan etkisinin karmaşık ve çok boyutlu olduğunu göstermektedir. Yapay zeka, belirli görevleri yerine getirirken insan işgücünü tamamen yerine geçirmekten ziyade, genellikle insanlarla tamamlayıcı bir rol oynar ve yeni iş fırsatları yaratabilir.</p>
+            <p><strong>Yapay zeka</strong> (AI, Artificial Intelligence), son yıllarda teknoloji dünyasında en çok konuşulan ve üzerine en fazla yatırım yapılan alanların başında geliyor. Bir yandan pek çok sektörde iş yapış biçimlerini kökten değiştirirken, diğer yandan çalışanların aklına kaçınılmaz iki soru düşüyor: <strong>Yapay zeka işsizliğe neden olur mu</strong> ve makineler gerçekten insanın yerini alabilir mi? En sonda söylenecek sözü en başta söyleyelim: Yapay zekanın geleceği oldukça parlak görünse de her meslekte insanı tamamen devreden çıkarması pratikte mümkün görünmüyor.</p>
+
+<h2>Yapay zeka neden her meslekte insanın yerini alamaz?</h2>
+
+<p>Yapay zeka, belirli kurallar çerçevesinde veri işleyen, örüntü tanıyan ve tahmin üreten algoritmik bir sistem olduğu için insan ilişkisine, empatiye ve bağlamsal sezgiye dayanan mesleklerde insanın yerini tam anlamıyla dolduramaz. Teoride pek çok işin otomasyona devredilebileceği öne sürülse de gerçek hayatın karmaşıklığı bu hesabı bozar. Bunun en somut örneği öğretmenliktir.</p>
+
+<p>İnsan yetiştirmek, bir makinenin veri setlerinden öğrenip uygulayabileceğinden çok daha katmanlı bir süreç. Üstün yetenekli bir çocukla tipik gelişim gösteren bir çocuğun ya da özel gereksinimli bir öğrencinin eğitim ihtiyacı birbirinden tamamen farklıdır. Aynı müfredatı, aynı anlatım yöntemini ve aynı materyalleri herkese standart biçimde uygulayamazsınız.</p>
+
+<p>Üstelik mesele yalnızca doğru ders kitabını veya çalışma kağıdını seçmekle bitmiyor. İşin içinde sevgi, özveri ve karşılıklı güven bağı var. Bir öğretmen yeri geldiğinde öğrencisinin yüzündeki durgunluğu fark eder, ailevi veya kişisel sıkıntılarıyla ilgilenir ve ona yol gösterir. Ders materyali hazırlama, test oluşturma veya ödevleri tasnif etme gibi teknik işlerde yapay zeka ciddi bir zaman kazancı sağlar. Ama sınıfta bire bir eğitim başladığında makinenin yapabileceği şey, istenen bilgiyi derleyip öğrencinin önüne koymaktan öteye geçmez.</p>
+
+<h2>Yapay zeka iş dünyasını ve sektörleri nasıl dönüştürüyor?</h2>
+
+<p>Teknolojinin sınırları hızla genişlediği için yapay zekanın iş dünyasındaki etkisini yalnızca mevcut araçlarla ölçmek eksik kalır. Sağlık, ulaşım ve enerji gibi yüksek veri üreten sektörlerde yapay zeka uygulamaları şimdiden karar destek mekanizmalarının merkezine yerleşti. Bu dönüşüm meslekleri doğrudan yok etmekten çok, uzmanların çalışma biçimini yeniden tanımlıyor.</p>
+
+<ul>
+  <li><strong>Sağlık sektörü:</strong> Yapay zeka destekli görüntüleme ve teşhis sistemleri, radyoloji taramalarındaki ince ayrıntıları saniyeler içinde analiz edip doktorların hastalıkları daha erken fark etmesine yardım ediyor. Nihai tanı ve tedavi sorumluluğu hekimde kalırken süreç hızlanıyor.</li>
+  <li><strong>Ulaşım ve akıllı şehirler:</strong> Otonom sürüş teknolojileri insan hatasından kaynaklanan trafik kazalarını azaltmayı, yakıt ve zaman maliyetlerini düşürmeyi hedefliyor. Trafik akışını anlık yöneten algoritmalar kentsel planlamada yoğunluğu dengelemek için kullanılıyor.</li>
+  <li><strong>Enerji yönetimi:</strong> Akıllı şebeke sistemleri, üretim ve tüketim verilerini gerçek zamanlı okuyup enerji kayıplarını azaltıyor. Yenilenebilir kaynakların şebekeye dengeli dağıtılmasında bu tahmin modelleri çevresel sürdürülebilirliği destekliyor.</li>
+</ul>
+
+<h3>Otomasyon meslekleri mi yoksa görevleri mi hedef alıyor?</h3>
+
+<p>İş dünyasında sık yapılan bir hata, yapay zekayı bütün bir mesleği tek hamlede ortadan kaldıran bir güç gibi görmektir. Oysa dönüşüm meslek düzeyinde değil, görev düzeyinde işliyor. Bir avukatın, mühendisin ya da doktorun günlük iş akışındaki tekrarlayan veri tarama ve raporlama adımları hızla yazılımlara devrediliyor. Buna karşılık strateji kurma, müzakere etme ve sorumluluk alma gibi üst düzey görevler insanın elinde kalıyor.</p>
+
+<h2>Yapay zeka yazılım geliştirme ve bilişim sektörünü nasıl dönüştürüyor?</h2>
+
+<p>Yapay zeka araçları yazılım geliştirme süreçlerinde kod yazma hızını belirgin biçimde artırıyor ama yazılımcıların yerini almak yerine rolünü kod üreticiliğinden sistem mimarlığına ve denetçiliğe kaydırıyor. Büyük Dil Modelleri (LLM, Large Language Model) tabanlı kod asistanları, geliştiricilerin saatler harcadığı tekrarlayan şablon kodları (<em>boilerplate</em>), veri dönüşüm fonksiyonlarını ve temel birim testlerini saniyeler içinde üretebiliyor. Bu değişim, bilişim sektöründe işsizlik yaratmaktan çok, "iyi yazılımcı" tanımını baştan yazıyor.</p>
+
+<p>Yazılım mühendisliği yalnızca ekrana geçerli sözdizimiyle kod yazmaktan ibaret değil. Bir projenin asıl yükünü; iş gereksinimlerini doğru anlamak, karmaşık sistemleri birbirine uyumlu biçimde tasarlamak, mevcut kod tabanındaki yan etkileri öngörmek ve üretim ortamında (<em>production</em>) çıkan beklenmedik arızaları çözmek oluşturuyor. Yapay zeka yerel bir fonksiyonu kusursuz yazabilir ama o fonksiyonun altı ay sonra tüm sistemi kilitleyip kilitlemeyeceğini hâlâ insan mühendisler öngörüyor.</p>
+
+<h3>Hangi bilişim görevleri otomasyona devrediliyor, hangileri insanda kalıyor?</h3>
+
+<p>Bilişim dünyasındaki iş bölümü hızla netleşiyor. Kuralı belli, tekrarı yüksek işler otonom araçlara geçerken bağlam ve sorumluluk isteyen kararlar mühendislerin elinde kalıyor:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Görev alanı</th>
+      <th>Yapay zekanın üstlendiği kısım</th>
+      <th>Yazılımcının kritik rolü</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Kod üretimi ve prototipleme</td>
+      <td>Şablon kodlar, <code>CRUD</code> işlemleri, hızlı arayüz taslakları</td>
+      <td>İş mantığını kurgulama, bağımlılıkları azaltma ve okunabilirliği koruma</td>
+    </tr>
+    <tr>
+      <td>Test ve hata ayıklama</td>
+      <td>Birim testi (<em>unit test</em>) taslakları ve log kayıtlarında örüntü arama</td>
+      <td>Uç durumları (<em>edge case</em>) belirleme ve kök neden analizi yapma</td>
+    </tr>
+    <tr>
+      <td>Sistem mimarisi ve güvenlik</td>
+      <td>Mevcut kodda bilinen güvenlik açıklarını ve zayıf kalıpları tarama</td>
+      <td>Ölçeklenebilir mimari seçimi, yetki tasarımı ve veri gizliliği sorumluluğu</td>
+    </tr>
+    <tr>
+      <td>DevOps ve altyapı</td>
+      <td><code>CI/CD</code> yapılandırma dosyaları ve rutin izleme kuralları oluşturma</td>
+      <td>Kesinti anında kriz yönetimi, maliyet optimizasyonu ve felaket kurtarma</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Kıdemli ve yeni başlayan yazılımcılar bu dönüşümden nasıl etkileniyor?</h3>
+
+<p>Bu otomasyon dalgası sektördeki herkesi aynı biçimde etkilemiyor. Deneyimli bir mühendis, yapay zeka asistanının ürettiği koddaki gizli performans darboğazını veya güvenlik açığını ilk bakışta yakalayabiliyor. Böylece kıdemli geliştiriciler, yapay zekayı kendi üretim kapasitelerini katlayan bir yardımcı gibi kullanıyor.</p>
+
+<p>Sektöre yeni adım atan geliştiriciler için ise tablo daha zorlu. Eskiden yeni başlayanlara verilen basit hata düzeltme, arayüz giydirme veya temel test yazma işlerini artık yapay zeka araçları saniyeler içinde çözüyor. Bu durum, şirketlerin deneyimsiz aday alımında daha seçici davranmasına yol açıyor. Yeni mezunların ve kariyerinin başındaki yazılımcıların yalnızca kod yazmayı değil, üretilen kodu eleştirel gözle okumayı, <code>code review</code> (kod inceleme) yapmayı ve sistemin bütününü kavramayı çok daha erken öğrenmesi gerekiyor.</p>
+
+<h3>Yapay zeka ile kod yazarken dikkat edilmesi gereken riskler</h3>
+
+<p>Otomasyonun getirdiği hız, kontrolsüz kullanıldığında teknik borcu ve güvenlik risklerini hızla büyütür. Geliştirme ekiplerinin özellikle şu dört noktada dikkatli olması gerekir:</p>
+
+<ul>
+  <li><strong>Var olmayan paket önerileri:</strong> Dil modelleri zaman zaman gerçekte var olmayan kütüphane adları uydurur. Kötü niyetli kişiler bu adlarla sahte paketler yayımlayıp geliştiricilerin sistemlerine zararlı kod sızdırabilir; bu nedenle önerilen her bağımlılığı kurmadan önce doğrulayın.</li>
+  <li><strong>Güvensiz kod kalıpları:</strong> Modeller internet üzerindeki eski veya hatalı örneklerle eğitildiği için girdi doğrulaması eksik, SQL enjeksiyonuna açık ya da güncel olmayan şifreleme yöntemleri içeren kodlar üretebilir.</li>
+  <li><strong>Kaynak kod sızıntısı:</strong> Kurumsal gizlilik sözleşmesi bulunmayan genel yapay zeka arayüzlerine şirkete ait özel algoritmaları, <code>API</code> anahtarlarını veya müşteri veritabanı şemalarını yapıştırmak ağır veri ihlallerine yol açar.</li>
+  <li><strong>Anlaşılmadan eklenen kod yığını:</strong> Geliştiricinin satır satır anlamadan projeye kopyaladığı yapay zeka çıktıları, ilk büyük arızada kimsenin müdahale edemediği kırılgan sistemler doğurur.</li>
+</ul>
+
+<h2>Akademik araştırmalar yapay zeka ve istihdam hakkında ne söylüyor?</h2>
+
+<p>Bilimsel literatür, yapay zekanın istihdam üzerindeki etkisinin tek yönlü bir "kitlesel işsizlik" senaryosundan çok daha karmaşık olduğunu ortaya koyuyor. Son yıllarda yayımlanan hakemli çalışmalar, teknolojinin hangi becerileri zayıflattığını ve hangilerini daha değerli kıldığını net biçimde ayırıyor.</p>
+
+<p>Ming-Hui Huang ve Roland Rust 2018 yılında yayımladıkları çalışmada, hizmet sektöründeki işleri mekanik, analitik, sezgisel ve empatik olmak üzere dört zeka katmanına ayırdı. Araştırmaya göre yapay zeka önce mekanik ve analitik görevleri devralıyor. Analitik işlemler ucuzlayıp otomatikleştikçe insan çalışanlar için sezgisel ve empatik becerilerin değeri belirgin biçimde yükseliyor.</p>
+
+<p>Chang-Tai Lu'nun 2020 tarihli ekonomi analizi ise alışıldık beklentileri tersine çeviren bir tabloya dikkat çekiyor. Farklı yetenek düzeylerindeki çalışanların bir arada bulunduğu bir ekonomide yapay zeka, belirli orta-üst düzey rutin bilişsel işlerde baskı yaratırken bazı düşük nitelikli hizmet alanlarında istihdamı destekleyebiliyor. Çalışma, teknolojik ilerleme hızlandıkça genel işsizlik oranının sanılanın aksine düşebileceğini öne sürüyor.</p>
+
+<p>Mohammad Hossein Jarrahi 2018'de kurumsal karar alma süreçlerini incelediği araştırmasında "insan-yapay zeka ortakyaşamı" (symbiosis) kavramını öne çıkardı. Kurumların karşılaştığı belirsiz, çok anlamlı ve karmaşık sorunlarda makineler büyük veriyi hızla işlerken, insanlar sağduyu ve yaratıcı yargı gücüyle dengeyi kuruyor. Benzer biçimde Suraiya Khanam, Safdar Tanweer ve Syed Sibtain Khalid de 2020'deki çalışmalarında yapay zekanın birçok görevde insandan daha verimli sonuç ürettiğini, ancak insan zekasını bütünüyle aşmasının beklenmediğini ve asıl potansiyelin insan-makine iş birliğinde yattığını vurguluyor.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Görev / Zeka türü</th>
+      <th>Yapay zekanın gücü</th>
+      <th>İnsanın üstünlüğü</th>
+      <th>Örnek kullanım alanı</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mekanik görevler</td>
+      <td>Yüksek hız, sıfır yorgunluk ve standart tekrar</td>
+      <td>Beklenmedik fiziksel engellere anlık uyum</td>
+      <td>Depo otomasyonu, veri girişi, çağrı yönlendirme</td>
+    </tr>
+    <tr>
+      <td>Analitik görevler</td>
+      <td>Milyonlarca satır veride örüntü ve anomali bulma</td>
+      <td>Verideki bağlamı ve istisnaları sorgulama</td>
+      <td>Tıbbi görüntü analizi, finansal risk modelleme</td>
+    </tr>
+    <tr>
+      <td>Sezgisel görevler</td>
+      <td>Geçmiş verilere dayalı olasılık üretme</td>
+      <td>Belirsizlik altında yaratıcı ve özgün karar alma</td>
+      <td>Kurumsal strateji, kriz yönetimi, yazılım mimarisi</td>
+    </tr>
+    <tr>
+      <td>Empatik görevler</td>
+      <td>Duygu tonunu metin veya sesten sınıflandırma</td>
+      <td>Gerçek güven, şefkat, etik sorumluluk ve insani bağ</td>
+      <td>Öğretmenlik, psikolojik danışmanlık, liderlik</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Yapay zeka kullanımında etik riskler ve güvenlik sorunları neler?</h2>
+
+<p>Yapay zekanın yaygınlaşması yalnızca verimlilik ve zaman kazancı getirmiyor; beraberinde ciddi etik, hukuki ve toplumsal sorunlar da taşıyor. Bazı iş kollarının hızla daralması ve yeni becerilere uyum sağlayamayan çalışanların sistem dışında kalması, gelir eşitsizliğini derinleştirme riski barındırıyor. Bu geçiş sürecinde eğitim politikaları ve yeniden beceri kazandırma programları devreye girmezse toplumsal gerilim artabilir.</p>
+
+<p>Karar alma süreçlerindeki şeffaflık eksikliği bir başka kritik sorun. Bir yapay zeka modeli bir kredi başvurusunu reddettiğinde veya bir iş adayını elediğinde, o karara hangi ağırlıklarla ulaştığını açıklayamıyorsa hesap verebilirlik ortadan kalkar. Eğitim verisindeki tarihsel ön yargılar algoritmalara sızdığında ayrımcılık otomatik ve ölçeklenebilir bir hale gelir.</p>
+
+<blockquote>
+  <p>Uyarı: Kurumsal iş akışlarında yapay zeka araçlarına müşteri verisi, sağlık kaydı veya gizli finansal tablolar yüklemeden önce KVKK (Kişisel Verilerin Korunması Kanunu) ve GDPR (Genel Veri Koruma Tüzüğü) uyumluluğunu mutlaka denetleyin. Yetkisiz üçüncü taraf bulut modellerine aktarılan veriler geri dönülmez gizlilik ihlallerine yol açabilir.</p>
+</blockquote>
+
+<h2>İş dünyasında yapay zeka geçişinde yapılan yaygın hatalar</h2>
+
+<p>Şirketler ve bireysel çalışanlar yapay zeka araçlarını süreçlerine dahil ederken sıkça benzer tuzaklara düşüyor. Bu hataları baştan bilmek hem bütçe kaybını hem de itibar zedelenmesini önler:</p>
+
+<ol>
+  <li><strong>İnsan denetimini tamamen kaldırmak:</strong> Üretken yapay zeka modelleri ikna edici görünen ama yanlış bilgiler (halüsinasyon) üretebilir. Çıktıları bir uzmanın onayından geçirmeden doğrudan müşteriye veya yayına sunmak ciddi hatalara yol açar.</li>
+  <li><strong>Sorunu tanımlamadan araç seçmek:</strong> Sırf gündemde olduğu için her departmana yapay zeka aboneliği almak verimlilik getirmez. Önce gerçekten zaman kaybettiren tekrarlayan darboğazları tespit edip ona uygun çözümü kurgulamak gerekir.</li>
+  <li><strong>Çalışan eğitimini ihmal etmek:</strong> Yeni bir teknolojiyi ekibe yalnızca "kullanın" diyerek vermek direnç yaratır. Çalışanlara bu araçların kendi işlerini nasıl kolaylaştıracağını uygulamalı göstermek adaptasyonu hızlandırır.</li>
+  <li><strong>Veri güvenliğini ikinci plana atmak:</strong> Şirket içi kaynak kodlarını veya kişisel verileri kurumsal gizlilik sözleşmesi olmayan ücretsiz araçlara yapıştırmak büyük bir güvenlik açığı doğurur.</li>
+</ol>
+
+<h2>İnsan-makine iş birliği geleceği nasıl şekillendirecek?</h2>
+
+<p>Yapay zekanın geleceği hakkında kesin tarihler vermek veya abartılı kehanetlerde bulunmak gerçekçi değil. Ancak eldeki teknolojik gelişmeler ve akademik bulgular ortak bir noktada buluşuyor: Yapay zeka insan işgücünü toptan silmekten çok, işlerin yapılış biçimini dönüştürüyor. Mekanik ve analitik yükü makineler devraldıkça, insanın değer ürettiği alan empati, yaratıcılık, etik muhakeme ve karmaşık karar alma becerilerine doğru kayıyor.</p>
+
+<p>Bu dönüşümden zarar görmeden çıkmak, teknolojiyi reddetmekle ya da ona körü körüne teslim olmakla mümkün değil. Kurumların şeffaf ve kapsayıcı kurallar koyması, çalışanların ise yapay zekayı bir rakip yerine güçlü bir yardımcı olarak kullanmayı öğrenmesi gerekiyor. Kontrolü ve etik sorumluluğu elinde tutan insan, bu yeni dönemin de merkezinde kalmaya devam edecek.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Yapay zeka gelecekte tüm meslekleri bitirecek mi?</h3>
+<p>Hayır, araştırmalar yapay zekanın mesleklerin tamamını değil, ağırlıklı olarak tekrarlayan ve kural tabanlı görevleri devraldığını gösteriyor. Öğretmenlik, sağlık bakımı, liderlik ve yaratıcı problem çözme gibi yüksek empati ve bağlamsal sezgi gerektiren alanlarda insan unsuru vazgeçilmezliğini koruyor.</p>
+
+<h3>Yapay zeka en çok hangi iş kollarını etkiliyor?</h3>
+<p>Veri girişi, standart müşteri desteği, rutin finansal raporlama, temel çeviri ve şablon içerik üretimi gibi öngörülebilir kalıplara dayanan işler otomasyondan en hızlı etkilenen alanlar arasında yer alıyor. Bu alanlardaki roller tamamen yok olmasa bile daha az kişiyle ve yapay zeka denetimi odaklı olarak yeniden tanımlanıyor.</p>
+
+<h3>Çalışanlar yapay zeka çağına nasıl hazırlanmalı?</h3>
+<p>Kendi uzmanlık alanınızdaki yapay zeka araçlarını etkin biçimde kullanmayı öğrenmek ilk ve en pratik adımdır. Bunun yanında makinelerin kolayca taklit edemediği eleştirel düşünme, iletişim, ekip yönetimi ve disiplinlerarası problem çözme becerilerinizi güçlendirmek uzun vadede en sağlam güvenceyi sunar.</p>
+
+<h3>Yapay zekanın karar alma süreçlerindeki en büyük etik risk nedir?</h3>
+<p>En büyük risk, algoritmaların şeffaf olmayan biçimde çalışması ve eğitim verilerindeki mevcut toplumsal ön yargıları büyüterek işe alım, kredi veya hukuk gibi hassas alanlarda adaletsiz kararlar üretmesidir. Bu nedenle kritik kararlarda son sözün her zaman hesap verebilir bir insanda olması gerekir.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>Huang, M.-H., &amp; Rust, R. T. (2018). <em>Artificial Intelligence in Service</em>. Journal of Service Research, 21(2), 155-172. <a rel="nofollow" href="https://consensus.app/papers/intelligence-service-huang/07d6e564e1ce50219c4658c7059db6f6/" target="_blank">Consensus makale özeti</a></li>
+  <li>Lu, C.-H. (2020). <em>The impact of artificial intelligence on economic growth and welfare</em> / <em>Artificial Intelligence and Human Jobs</em>. <a rel="nofollow" href="https://consensus.app/papers/artificial-intelligence-human-jobs-lu/e938283c66dc53208951d49805d63a8e/" target="_blank">Consensus makale özeti</a></li>
+  <li>Jarrahi, M. H. (2018). <em>Artificial intelligence and the future of work: Human-AI symbiosis in organizational decision making</em>. Business Horizons, 61(4), 577-586. <a rel="nofollow" href="https://consensus.app/papers/intelligence-work-humanai-symbiosis-decision-making-jarrahi/77c0518cdd7c54218d4b6ae30bb898ba/" target="_blank">Consensus makale özeti</a></li>
+  <li>Khanam, S., Tanweer, S., &amp; Khalid, S. S. (2020). <em>Artificial Intelligence Surpassing Human Intelligence: Factual or Hoax</em>. The Computer Journal. <a rel="nofollow" href="https://consensus.app/papers/intelligence-surpassing-human-intelligence-factual-hoax-khanam/821b4c7650255b6092d7833135f9ca16/" target="_blank">Consensus makale özeti</a></li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Erik Brynjolfsson &amp; Andrew McAfee, <em>İkinci Makine Çağı</em> — Dijital teknolojilerin ve otomasyonun işgücü piyasası ile ekonomi üzerindeki etkilerini inceleyen kapsamlı çalışma.</li>
+  <li>Stuart Russell, <em>İnsan Uyumlu: Yapay Zeka ve Kontrol Sorunu</em> — Yapay zeka sistemlerinin insan değerleriyle uyumlu ve güvenli biçimde nasıl tasarlanabileceğini anlatan kitap.</li>
+  <li>Daron Acemoğlu &amp; Simon Johnson, <em>İktidar ve Teknoloji</em> — Teknolojik dönüşümlerin tarih boyunca istihdamı ve gelir dağılımını nasıl şekillendirdiğini ele alan araştırma.</li>
+</ul>
         </main>
     </article>
 </body>

@@ -4,40 +4,215 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Google’ın Mart 2024 Güncellemesi</title>
-    <meta name="description" content="">
+    <title>Google&#x27;ın Mart 2024 güncellemesi: Yapay zekâ ve spam kuralları | Yazı Arşivi</title>
+    <meta name="description" content="Google&#x27;ın Mart 2024 çekirdek ve spam güncellemesi yapay zekâ içeriklerini nasıl etkiledi? Yeni spam politikalarını ve kurtarma adımlarını inceleyin.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>Google’ın Mart 2024 Güncellemesi</h1>
-            <div class="meta"><time>2024-03-15</time></div>
+            <h1>Google&#x27;ın Mart 2024 güncellemesi: Yapay zekâ ve spam kuralları</h1>
+            <div class="meta">
+                <time>2024-03-15</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Nihayet beklenen oldu ve yapay zeka kullanımının suyunun çıkması sebebiyle Google, içeriği tamamen yapay zekadan oluşan siteleri cezalandırdı. Daha evvel <a href="https://gurkanozsoy.github.io/arsiv/gunluk/yapay-zeka-dedektorleri/">Yapay Zeka Dedektörleri</a> konusunda Google’ı referans göstererek önemli olanın içerik kalitesi olduğunu yazmıştım. Google bu sebepten ötürü, artan yapay zeka içeriğinin kalitesizliğini de dikkate alarak yapay zeka ile yazılmış içerikleri dışlamaya başladı. Çünkü bu içerikler kalitesiz. Önüne gelen yapay zekadan içerik yazdırıp site açınca, Google da buna dur demek mecburiyeti hissetmiş olmalı. Demek ki bir şeyin suyunu çıkarmamak gerekiyor. </p><p>Tamamen yapay zeka içeriğiyle oluşturulmuş sitelere geçmiş olsun. Yapay zekadan yararlanmak güzel ama bundan sonraki süreçte insan faktörü dikkate alınmaya devam edecek; en azından yapay zeka, kusursuz biçimde insan gibi düşünüp yazmaya ve gerçek bilgileri %100 kullanmaya ve öğrenmeye başlayana kadar…</p><p>Aslında konu yapay zeka değil. Yani yapay zekayı doğru ve etkin kullanan siteler bundan etkilendi demek doğru olmaz. Bu güncellemenin sonucu daha çok sitenin içeriğiyle ilgili. Diyelim ki müzik üzerine açılmış bir site veya blog var. Ama burada müzik dışında başka türden de içerikler bulunuyor. Google bunu istemiyor ve bu tür siteleri cezalandırma yoluna gidiyor.</p>
+            <p>Yapay zekâ araçlarıyla seri içerik üretiminin kontrolden çıkması üzerine Google, arama sonuçlarını düşük kaliteli sayfalardan arındıran kapsamlı bir algoritma ve politika değişikliğine gitti. Daha önce <a href="https://gurkanozsoy.com/gunluk/yapay-zeka-dedektorleri/">Yapay Zeka Dedektörleri</a> yazısında Google'ı referans göstererek asıl ölçütün içerik kalitesi olduğunu vurgulamıştım. Mart 2024 itibarıyla yürürlüğe giren yeni kurallar, otomasyonla doldurulmuş ve kullanıcıya gerçek değer sunmayan siteleri doğrudan arama dizininden dışlıyor.</p>
+
+<h2>Google Mart 2024 güncellemesi nedir ve hangi sorunu çözer?</h2>
+
+<p>Google Mart 2024 güncellemesi, arama sonuçlarındaki özgün olmayan ve yalnızca tıklama toplamak için üretilen sayfaları yaklaşık %40 oranında azaltmayı amaçlayan çift aşamalı bir sistem değişikliğidir. Google bu paketi 5 Mart 2024 tarihinde hem çekirdek sıralama algoritması hem de güncellenmiş spam politikaları şeklinde duyurdu. Web sitesi sahipleri, içerik üreticileri ve Arama Motoru Optimizasyonu (SEO) uzmanları bu değişimden doğrudan etkileniyor.</p>
+
+<p>Üretken yapay zekâ araçlarının yaygınlaşmasıyla birlikte, birkaç dakika içinde yüzlerce makale basıp yayınlayan siteler arama sonuçlarını doldurmaya başladı. Kullanıcılar gerçek deneyim ve doğrulanmış bilgi ararken birbirinin kopyası olan yüzeysel metinlerle karşılaştı. Google bu tıkanıklığı aşmak için sıralama mekanizmasını baştan kurguladı.</p>
+
+<p>Güncelleme iki ayrı takvimde yayına alındı. Mart 2024 Spam Güncellemesi 5-19 Mart 2024 tarihleri arasında 14 günde tamamlandı. Mart 2024 Çekirdek Güncellemesi ise birden fazla temel sıralama sistemini aynı anda yenilediği için 5 Mart-19 Nisan 2024 arasında 45 güne yayıldı.</p>
+
+<p>Bu süreçte yapısal bir değişiklik daha yaşandı. Google, daha önce bağımsız çalışan Yardımcı İçerik Sistemini (Helpful Content System) doğrudan çekirdek sıralama sistemlerine entegre etti. Artık tek bir sinyale bağlı ayrı güncellemeler yerine, sitenin genel yararlılığını sürekli ölçen çok katmanlı sistemler çalışıyor.</p>
+
+<h2>Yeni spam politikaları hangi uygulamaları hedefliyor?</h2>
+
+<p>Mart 2024 spam politikaları, arama sonuçlarını manipüle eden üç temel kötüye kullanım yöntemini açık biçimde yasaklıyor. Eski kuralların boşluklarından yararlanan yayıncılar artık hem algoritmik filtrelerle hem de manuel işlemlerle karşılaşıyor. Yeni politika kapsamı şu üç başlıkta toplanıyor:</p>
+
+<ul>
+<li><strong>Ölçekli içerik kötüye kullanımı (Scaled Content Abuse):</strong> Kullanılan yöntem yapay zekâ, otomasyon betiği ya da insan emeği olsun fark etmiyor. Kullanıcıya yarar üretmek yerine arama sıralamasını manipüle etmek amacıyla toplu biçimde özgün olmayan sayfa yayınlamak doğrudan ihlal sayılıyor.</li>
+<li><strong>Site itibarı kötüye kullanımı (Site Reputation Abuse):</strong> Yüksek otoriteye ulaşmış bir sitenin, kendi yayın denetimi olmadan üçüncü taraf içerikleri yayınlayarak sıralama gücünü ödünç vermesi hedefleniyor. Sektörde "Parazit SEO" olarak bilinen bu pratik için yayıncılara 5 Mayıs 2024 tarihine kadar uyum süresi tanındı.</li>
+<li><strong>Süresi dolmuş alan adı kötüye kullanımı (Expired Domain Abuse):</strong> Kullanımı sona ermiş eski bir alan adını satın alıp geçmiş bağlantı profilinden yararlanarak ilgisiz ve düşük kaliteli içerik basmak artık spam kapsamına giriyor.</li>
+</ul>
+
+<p>Üç yeni politikanın kapsamını, yürürlük tarihlerini ve yaptırım biçimlerini aşağıdaki tabloda karşılaştırabilirsiniz.</p>
+
+<table>
+<thead>
+<tr>
+<th>Politika adı</th>
+<th>Hedeflenen davranış</th>
+<th>Yürürlük tarihi</th>
+<th>Uygulanan yaptırım</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ölçekli içerik kötüye kullanımı</td>
+<td>Sıralama amacıyla toplu ve yüzeysel sayfa üretimi</td>
+<td>5 Mart 2024</td>
+<td>Algoritmik düşüş veya manuel dizin dışı bırakma</td>
+</tr>
+<tr>
+<td>Site itibarı kötüye kullanımı</td>
+<td>Güvenilir alan adında gözetimsiz üçüncü taraf sayfalar</td>
+<td>5 Mayıs 2024</td>
+<td>Manuel işlem ve ilgili dizinin sıralama kaybı</td>
+</tr>
+<tr>
+<td>Süresi dolmuş alan adı kötüye kullanımı</td>
+<td>Eski alan adının otoritesini ilgisiz içerikle sömürme</td>
+<td>5 Mart 2024</td>
+<td>Site genelinde sıralama kaybı veya dizinden silme</td>
+</tr>
+</tbody>
+</table>
+
+<p>Özellikle ilk günlerde devreye giren manuel işlemler, tamamen yapay zekâyla doldurulmuş pek çok sitenin tek gecede dizinden düşmesine yol açtı. Dizin dışı kalan siteler arama trafiğinin tamamını kaybetti.</p>
+
+<h2>Yapay zekâ ile üretilen içerikler tamamen yasaklandı mı?</h2>
+
+<p>Hayır, Google yapay zekâ araçlarının içerik üretiminde kullanılmasını tek başına yasaklamıyor. Yaptırımın odağında içeriği hangi aracın yazdığı değil, ortaya çıkan metnin kullanıcıya ne kadar fayda ürettiği bulunuyor. Yapay zekâyı doğru ve etkin kullanan siteler bu güncellemeden zarar görmüyor.</p>
+
+<p>Sorun, kontrolsüz otomasyonla ortaya çıkan bilgi kirliliğinde düğümleniyor. Önüne gelenin birkaç komutla yüzlerce makale yazdırıp sıfırdan site açması, arama ekosistemini verimsizleştirdi. Çoğu yapay zekâ çıktısı güncel verileri doğrulamadan tekrar ediyor, hatalı bilgiler üretiyor ve gerçek kullanıcı deneyimini yansıtmıyor.</p>
+
+<p>Google içerikleri değerlendirirken Deneyim, Uzmanlık, Yetkinlik ve Güvenilirlik (E-E-A-T) çerçevesini esas alıyor. Bir metnin kim tarafından hazırlandığı, nasıl üretildiği ve neden yayınlandığı sorularına açık yanıt verebilmeniz gerekiyor. İnsan editörlüğü, ilk elden deneyim ve doğrulanmış kaynak kullanımı bu yüzden önemini koruyor.</p>
+
+<p>Yapay zekâdan taslak oluşturma, araştırma özetleme ya da teknik yapı kurma aşamalarında yararlanabilirsiniz. Yayın öncesinde olguları doğrulayıp kendi deneyiminizi eklediğinizde ortaya özgün bir kaynak çıkar. İnsan faktörü, yapay zekâ gerçek bilgileri hatasız doğrulayıp deneyim aktarabilen bir düzeye gelene kadar belirleyici kalacak.</p>
+
+<h2>Tematik bütünlük ve site itibarı neden öne çıktı?</h2>
+
+<p>Mart 2024 güncellemesi, yalnızca tekil makalelerin kalitesine değil sitenin genel konu tutarlılığına da odaklanıyor. Bir alan adının yıllar içinde kazandığı güveni alakasız kategorilere yaymak artık sıralama avantajı getirmiyor. Aksine bu dağınıklık tüm sitenin güvenilirliğini zedeliyor.</p>
+
+<p>Bunu somut bir örnekle düşünebilirsiniz. Müzik üzerine kurulmuş, yıllardır albüm incelemeleri ve enstrüman rehberleri yayınlayan bir blog yönettiğinizi varsayın. Bu sitenin içine aniden kredi karşılaştırmaları, indirim kuponları ya da teknoloji ürün tanıtımları eklediğinizde tematik bütünlük bozulur.</p>
+
+<p>Google bu tür alakasız sayfaları iki açıdan riskli görüyor. İçerikler üçüncü bir tarafça hazırlanıp editoryal denetim olmadan yayınlandıysa doğrudan site itibarı kötüye kullanımı politikasını ihlal ediyor. İçerikleri kendiniz yazsanız bile uzmanlık alanınız dışındaki yüzeysel metinler, sitenin ana konusundaki yetkinlik sinyallerini zayıflatıyor.</p>
+
+<p>Büyük haber portalları ve köklü bloglar, 5 Mayıs 2024 tarihine kadar bu yapıdaki alt dizinleri temizlemek zorunda kaldı. Kendi sitenizde de ana uzmanlık alanınızın dışına taşan, yalnızca arama hacmi yüksek olduğu için açılmış sayfaları gözden geçirmeniz gerekiyor.</p>
+
+<h2>Sitenizi güncellemeye uyumlu hale getirmek için teknik adımlar</h2>
+
+<p>Güncelleme sonrasında trafik kaybı yaşadıysanız ya da sitenizi yeni kurallara göre güvenceye almak istiyorsanız, sistematik bir teknik denetim yürütmeniz gerekir. Önce durum tespiti yapıp ardından temizlik ve yapılandırma adımlarına geçmelisiniz.</p>
+
+<blockquote>
+<p><strong>Uyarı:</strong> İçerik temizliği yaparken organik trafik getiren veya dış bağlantı alan sayfaları kontrol etmeden topluca silmek ciddi sıralama ve veri kaybına yol açabilir. Herhangi bir silme veya engelleme işleminden önce veritabanı yedeği alın ve Google Search Console (GSC) performans verilerini en az 12 aylık dönem için dışa aktarın.</p>
+</blockquote>
+
+<p>Sitenizi teknik olarak denetlemek için aşağıdaki sırayı izleyebilirsiniz:</p>
+
+<ol>
+<li><strong>Manuel işlem kontrolü yapın:</strong> GSC paneline girip sol menüdeki <code>Güvenlik ve Manuel İşlemler &gt; Manuel İşlemler</code> sekmesini açın. Burada "Saf spam" veya "Site itibarı kötüye kullanımı" uyarısı varsa algoritmik değil doğrudan manuel yaptırım uygulanmış demektir.</li>
+<li><strong>Düşük kaliteli ve alakasız sayfaları listeleyin:</strong> Son 12 ayda sıfır tıklama alan, ince içerikli, yapay zekâyla denetimsiz üretilmiş ya da sitenizin ana konusuyla ilgisiz Tekdüzen Kaynak Bulucu (URL) adreslerini çıkarın.</li>
+<li><strong>Kurtarılabilir içerikleri zenginleştirin:</strong> Konunuzla uyumlu ama yüzeysel kalmış yazıları güncel veriler, gerçek kullanım örnekleri ve yazar bilgisi ekleyerek baştan düzenleyin.</li>
+<li><strong>Gereksiz sayfaları dizinden çıkarın:</strong> Sitenin ana odağıyla ilgisiz olan ve kullanıcıya değer sunmayan sayfaları <code>410 Gone</code> durum koduyla kaldırın ya da geçici olarak <code>noindex</code> etiketiyle arama sonuçlarından gizleyin.</li>
+<li><strong>Yeniden değerlendirme isteği gönderin:</strong> Yalnızca GSC üzerinde manuel işlem uyarısı aldıysanız, temizlik bittikten sonra yaptığınız düzenlemeleri açıkça anlatıp yeniden değerlendirme talebi oluşturun. Algoritmik düşüşlerde talep gönderilmez; sistem sonraki taramalarda iyileşmeyi kendisi algılar.</li>
+</ol>
+
+<p>Üçüncü taraf veya konu dışı bir sayfanın arama dizinine girmesini engellemek için ilgili sayfanın <code>&lt;head&gt;</code> bölümüne şu meta etiketini ekleyebilirsiniz:</p>
+
+<pre><code class="language-html">&lt;meta name="robots" content="noindex, nofollow"&gt;
+</code></pre>
+
+<p>Belirli bir klasörü tarama bütçesinden tamamen çıkarmak isterseniz <code>robots.txt</code> dosyasında aşağıdaki gibi bir kural tanımlayabilirsiniz. Ancak <code>noindex</code> etiketi koyduğunuz bir sayfayı <code>robots.txt</code> ile engellememelisiniz.</p>
+
+<pre><code class="language-text">User-agent: *
+Disallow: /sponsorlu-icerikler/
+Disallow: /gecici-arsiv/
+</code></pre>
+
+<p>Kaldırdığınız eski sayfaların başka bir adrese anlamsız biçimde <code>301</code> yönlendirmesiyle bağlanması yerine, içerik gerçekten kalıcı olarak silindiyse <code>410</code> yanıtı dönmek tarayıcılara daha net bir sinyal verir. İçerik yönetim sisteminizdeki site haritası (<code>sitemap.xml</code>) dosyasını da temizlik sonrası mutlaka yenileyin.</p>
+
+<h2>Yaygın hatalar ve çözüm yolları</h2>
+
+<p>Güncelleme dönemlerinde yapılan aceleci müdahaleler, çoğu zaman algoritmanın yarattığı etkiden daha büyük zarar verir. Trafik grafiğindeki ilk düşüşte teknik dayanağı olmayan adımlar atmak toparlanma sürecini aylarca geciktirir.</p>
+
+<p>Yayıncıların en sık düştüğü hataları ve doğru çözümlerini aşağıda görebilirsiniz:</p>
+
+<ul>
+<li><strong>Yapay zekâ dedektörlerine güvenerek içerik silmek:</strong> Üçüncü parti yapay zekâ tespit araçları yüksek oranda yanlış pozitif sonuç üretir. Google bu araçları kullanmadığını açıkça belirtir. Çözüm olarak bir metni dedektör puanına göre değil, okura sunduğu doğruluk ve özgünlük değerine göre değerlendirin.</li>
+<li><strong><code>noindex</code> ve <code>robots.txt</code> kurallarını çakıştırmak:</strong> Bir sayfaya <code>noindex</code> etiketi ekleyip aynı anda <code>robots.txt</code> üzerinden taramayı engellerseniz, Googlebot sayfayı okuyamaz ve etiketi göremez. Sayfa dizinde kalmaya devam eder. Önce <code>noindex</code> ile dizinden düşmesini bekleyin, gerekirse sonra taramayı kısıtlayın.</li>
+<li><strong>Tüm eski içerikleri tek seferde ana sayfaya yönlendirmek:</strong> Silinen alakasız makaleleri topluca ana sayfaya <code>301</code> ile yönlendirmek Google tarafından yumuşak 404 (Soft 404) hatası olarak algılanır. İçeriğin gerçek bir karşılığı yoksa <code>404</code> ya da <code>410</code> durum kodu kullanın.</li>
+<li><strong>Yalnızca kelime sayısını artırmaya çalışmak:</strong> Kısa bir yazıyı dolgu cümlelerle uzatmak kaliteyi yükseltmez. Az kelimeyle bile soruya doğrudan ve doğru yanıt veren sayfalar, gereksiz yere uzatılmış metinlerden daha iyi performans gösterir.</li>
+</ul>
+
+<p>Sitenizde bu hatalardan biri varsa düzeltmelerin arama sonuçlarına yansıması zaman alır. Çekirdek algoritma güncellemelerinde toparlanma genellikle bir sonraki büyük çekirdek güncellemesiyle birlikte belirginleşir.</p>
+
+<h2>Sonuç</h2>
+
+<p>Google'ın Mart 2024 çekirdek ve spam güncellemeleri, düşük kaliteli otomasyon içeriğiyle hızlı trafik kazanma dönemini kapattı. Yapay zekâ araçları üretim sürecinde güçlü bir yardımcı olmayı sürdürüyor, ancak insan denetimi ve gerçek uzmanlık olmadan yayınlanan sayfalar artık kalıcı olamıyor. Kendi sitenizde tematik bütünlüğü koruyup kullanıcıya gerçek yanıtlar ürettiğinizde, algoritma değişikliklerinden endişe etmeden sürdürülebilir bir görünürlük kurabilirsiniz.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Google Mart 2024 güncellemesi ne zaman başladı ve bitti?</h3>
+<p>Google güncellemeyi 5 Mart 2024 tarihinde duyurdu. Mart 2024 Spam Güncellemesi 19 Mart 2024 tarihinde tamamlanırken, Mart 2024 Çekirdek Güncellemesi 19 Nisan 2024 tarihinde sona erdi. Site itibarı kötüye kullanımı politikasının uygulaması ise 5 Mayıs 2024 tarihinde başladı.</p>
+
+<h3>Yapay zekâ ile yazdığım yazıları sitemden tamamen silmeli miyim?</h3>
+<p>Hayır, yapay zekâ desteğiyle hazırlanmış her yazıyı silmeniz gerekmiyor. Yazı doğru bilgiler içeriyor, okurun sorununu çözüyor ve editoryal denetimden geçmişse yayında kalabilir. Yalnızca özgün olmayan, yüzeysel veya tamamen sıralama amacıyla toplu basılmış sayfaları temizlemelisiniz.</p>
+
+<h3>Sitemin manuel işlem alıp almadığını nasıl anlarım?</h3>
+<p>Google Search Console hesabınıza giriş yapıp sol menüdeki Güvenlik ve Manuel İşlemler bölümüne bakın. Manuel İşlemler altında herhangi bir uyarı yoksa sitenizdeki düşüş manuel cezadan değil algoritmik değerlendirmeden kaynaklanıyor demektir.</p>
+
+<h3>Müzik blogumda farklı konularda yazılar paylaşmam ceza sebebi mi?</h3>
+<p>Kendi yazdığınız birkaç farklı kategori yazısı tek başına manuel spam cezası getirmez. Ancak sitenizin ana konusuyla ilgisiz, düşük kaliteli veya üçüncü taraflarca hazırlanmış ticari sayfaları barındırmak hem site itibarı politikasını ihlal edebilir hem de genel yetkinlik sinyallerinizi zayıflatır.</p>
+
+<h3>Güncellemeden etkilenen bir site ne kadar sürede toparlanır?</h3>
+<p>Manuel işlem uygulanan siteler, ihlali giderip yeniden değerlendirme onayı aldıktan birkaç gün ya da hafta içinde dizine dönebilir. Çekirdek güncelleme kaynaklı algoritmik düşüşlerde ise yapılan iyileştirmelerin tam etkisini görmek genellikle birkaç ayı ve bir sonraki çekirdek güncellemesini bulur.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+<li>Google Search Central Blog - <a href="https://developers.google.com/search/blog/2024/03/core-update-spam-policies" rel="noopener noreferrer" target="_blank">March 2024 core update and new spam policies</a></li>
+<li>Google Search Central - <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener noreferrer" target="_blank">Google Web Araması için Spam Politikaları</a></li>
+<li>Google Search Central - <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener noreferrer" target="_blank">Faydalı, güvenilir ve kullanıcı odaklı içerik oluşturma</a></li>
+<li>Google Search Status Dashboard - <a href="https://status.search.google.com/" rel="noopener noreferrer" target="_blank">Arama sıralama güncellemeleri durum geçmişi</a></li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+<li><a href="https://gurkanozsoy.com/gunluk/yapay-zeka-dedektorleri/">Yapay Zeka Dedektörleri</a> - Yapay zekâ tespit araçlarının sınırları ve içerik kalitesi üzerine önceki değerlendirme.</li>
+<li>Google Search Central - Arama Temelleri (Search Essentials) teknik gereksinimler dokümantasyonu.</li>
+<li>Google Search Central - Manuel İşlemler raporu ve yeniden değerlendirme isteği kılavuzu.</li>
+</ul>
         </main>
     </article>
 </body>

@@ -4,40 +4,211 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>İpucu: Deepfake görüntüler nasıl tespit edilir?</title>
-    <meta name="description" content="">
+    <title>Deepfake görüntüler nasıl tespit edilir? Pratik doğrulama rehberi | Yazı Arşivi</title>
+    <meta name="description" content="Üretken yapay zekayla yapılan deepfake görsel ve videoları ışık, doku, üst veri ve C2PA doğrulama adımlarıyla nasıl ayırt edeceğinizi öğrenin.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>İpucu: Deepfake görüntüler nasıl tespit edilir?</h1>
-            <div class="meta"><time>2024-03-28</time></div>
+            <h1>Deepfake görüntüler nasıl tespit edilir? Pratik doğrulama rehberi</h1>
+            <div class="meta">
+                <time>2024-03-28</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Yapay zeka sahtekarlığı hızla internette karşımıza çıkan en büyük sorunlardan biri haline geliyor. Üretken yapay zeka araçlarının yükselişi ve kötüye kullanımının bir sonucu olarak aldatıcı resimler, videolar ve sesler çoğalıyor.</p><p>Neredeyse her gün Taylor Swift ‘ten Donald Trump’a kadar herkesi tasvir eden yapay zeka <strong>deepfake</strong>‘leri ortaya çıkarken, neyin gerçek neyin gerçek olmadığını ayırt etmek giderek zorlaşıyor. DALL-E, Midjourney ve OpenAI’nin Sora ‘sı gibi video ve görüntü oluşturucular, herhangi bir teknik beceriye sahip olmayan kişilerin deepfake oluşturmasını kolaylaştırıyor – sadece bir istek yazın ve sistem onu ortaya çıkarsın.</p><p><img loading="lazy" decoding="async" src="https://gurkanozsoy.github.io/arsiv/ipucu-deepfake-goruntuler-nasil-tespit-edilir/wp-content/uploads/2024/03/apai.webp" alt="Bir Teknik İpucu: Yapay zeka tarafından oluşturulan deepfake görüntüler nasıl tespit edilir?" width="980" height="653" class="aligncenter"></p><p>Bu sahte görüntüler zararsız görünebilir. Ancak dolandırıcılık ve kimlik hırsızlığı yapmak ya da propaganda ve seçim manipülasyonu için kullanılabilirler.</p><p>İşte deepfake’ler tarafından kandırılmaktan nasıl kaçınılacağı:</p><h3>DEEPFAKE NASIL ANLAŞILIR?</h3><p>Deepfake’lerin ilk günlerinde, teknoloji mükemmel olmaktan uzaktı ve çoğu zaman manipülasyonun açık işaretlerini bırakıyordu. Doğruluk kontrolörleri, altı parmaklı eller ya da farklı şekilli camlara sahip gözlükler gibi bariz hatalar içeren görüntülere dikkat çekti.</p><p>Ancak yapay zeka geliştikçe, bu çok daha zor hale geldi. Danışmanlık firması Latent Space Advisory’nin kurucusu ve üretken yapay zeka konusunda önde gelen uzmanlardan biri olan Henry Ajder, yaygın olarak paylaşılan bazı tavsiyelerin (deepfake videolarda insanlar arasında doğal olmayan göz kırpma kalıpları aramak gibi) artık geçerli olmadığını söyledi. Yine de bakılması gereken bazı şeyler var, dedi. Ajder, özellikle insanların yapay zeka deepfake fotoğraflarının çoğunun elektronik bir parlaklığa sahip olduğunu, cildin “inanılmaz derecede cilalı görünmesini” sağlayan “estetik bir tür yumuşatma etkisi” olduğunu söyledi. Bununla birlikte, yaratıcı yönlendirmenin bazen bu ve diğer birçok yapay zeka manipülasyonu belirtisini ortadan kaldırabileceği konusunda uyardı.</p><p>Gölgelerin ve ışığın tutarlılığını kontrol edin. Genellikle özne net bir şekilde odaklanır ve inandırıcı bir şekilde gerçekçi görünür, ancak arka plandaki öğeler o kadar gerçekçi veya cilalı olmayabilir.</p><hr><p><strong>Kaynak:</strong> AP- Londra</p>
+            <p>Üretken yapay zeka araçlarının hızla yayılmasıyla internette karşınıza çıkan görsel, video ve ses kayıtlarının gerçekliğini doğrulamak her zamankinden daha zor. Bu rehber, sosyal medyada karşılaştığı şüpheli içerikleri ayıklamak isteyen okurlar, gazeteciler ve kurumsal ekipler için hazırlandı. Görsel inceleme tekniklerinden komut satırı tabanlı üst veri analizine kadar işe yarayan doğrulama adımlarını aşağıda bir arada bulabilirsiniz.</p>
+
+<p><img loading="lazy" decoding="async" src="https://gurkanozsoy.com/wp-content/uploads/2024/03/apai.webp" alt="Yapay zeka ile üretilen deepfake görüntülerin tespiti" width="980" height="653" class="aligncenter"></p>
+
+<h2>Deepfake nedir ve üretken yapay zeka bu görüntüleri nasıl üretir?</h2>
+
+<p>Deepfake, yapay zeka (AI - Artificial Intelligence) modelleriyle bir kişinin yüzünü, sesini ya da hareketlerini taklit ederek gerçeğe yakın sahte medya üretme yöntemidir. İlk örnekler derin öğrenme temelli Üretken Çekişmeli Ağlar (GAN - Generative Adversarial Networks) ile hazırlanıyordu. Son yıllarda difüzyon modelleri ve çok modlu video mimarileri bu alanı bambaşka bir düzeye taşıdı.</p>
+
+<p>Eskiden ikna edici bir sahte görsel üretmek için güçlü donanım, teknik bilgi ve saatler süren kurgu gerekirdi. Bugün DALL-E, Midjourney ve OpenAI'nin Sora'sı gibi görüntü ve video üreticileri bu engeli neredeyse tamamen kaldırdı. Teknik becerisi olmayan biri bile kısa bir metin istemi (prompt) yazarak saniyeler içinde gerçekçi sahneler oluşturabiliyor.</p>
+
+<p>Bu erişilebilirlik eğlence ya da mizah amaçlı içeriklerin önünü açtığı gibi ciddi güvenlik sorunlarını da büyütüyor. Taylor Swift'ten Donald Trump'a kadar kamuya mal olmuş isimleri hedef alan sahte görseller neredeyse her gün sosyal ağlarda dolaşıma giriyor. Zararsız görünen bir paylaşım bile dolandırıcılık, kimlik hırsızlığı, propaganda ya da seçim manipülasyonu için güçlü bir araca dönüşebilir.</p>
+
+<h2>Deepfake görüntüler çıplak gözle nasıl tespit edilir?</h2>
+
+<p>Yeni nesil modeller bariz anatomik kusurları büyük ölçüde giderdiğinden gözle incelemede artık tek bir hataya değil ışık, doku ve bağlam tutarlılığına bakmanız gerekir. Deepfake teknolojisinin ilk yıllarında doğrulama uzmanları altı parmaklı elleri ya da farklı şekilli camları olan gözlükleri kolayca yakalayabiliyordu. Güncel modeller bu tür belirgin aksaklıkları çok daha seyrek üretiyor.</p>
+
+<p>Danışmanlık firması Latent Space Advisory'nin kurucusu ve üretken yapay zeka uzmanı Henry Ajder, yıllarca tekrarlanan bazı tavsiyelerin artık geçerliliğini yitirdiğini vurguluyor. Ajder'e göre deepfake videolarda doğal olmayan göz kırpma kalıpları aramak eski sistemlerde işe yarasa da yeni üretimleri ayırmak için yeterli değil. Yine de dikkatli bir gözün yakalayabileceği belirgin ipuçları var.</p>
+
+<p>Ajder, yapay zekayla üretilen insan fotoğraflarının çoğunda belirgin bir elektronik parlaklık bulunduğuna dikkat çekiyor. Cildin aşırı cilalı görünmesine yol açan estetik bir yumuşatma etkisi, özellikle portrelerde kendini ele veriyor. Ne var ki doğru kurgulanmış yaratıcı yönlendirmeler bu parlaklığı ve diğer pek çok yapay zeka izini gizleyebiliyor.</p>
+
+<p>Bu yüzden yalnızca yüze odaklanmak yerine sahnenin bütününe bakın. Işık kaynağının yönünü kontrol edip gölgelerin aynı açıdan düşüp düşmediğini inceleyin. Yapay zeka üretimlerinde ön plandaki özne son derece keskin ve inandırıcı görünürken arka plandaki nesneler, tabelalardaki yazılar ya da cam yansımaları çoğu zaman bulanık, yamuk ya da tutarsız kalır.</p>
+
+<h2>Adım adım deepfake doğrulama süreci nasıl işler?</h2>
+
+<p>Şüpheli bir fotoğraf ya da videoyla karşılaştığınızda önce kaynağa, sonra görsel ayrıntılara, en sonunda teknik dosya verilerine bakarak sistemli bir kontrol yürütebilirsiniz. Anlık bir sezgiden ziyade düzenli adımlar izlemek yanılma payınızı ciddi biçimde düşürür. Aşağıdaki beş adımı her şüpheli içerikte uygulayabilirsiniz:</p>
+
+<ol>
+<li><strong>Kaynağı ve paylaşım geçmişini sorgulayın:</strong> Görüntüyü ilk kimin paylaştığına bakın. Hesabın yeni açılıp açılmadığını, güvenilir haber ajanslarının aynı olayı doğrulayıp doğrulamadığını kontrol edin.</li>
+<li><strong>Tersine görsel arama yapın:</strong> Görseli arama motorlarının tersine görsel arama araçlarına yükleyip daha önce farklı bir bağlamda yayımlanıp yayımlanmadığını inceleyin. Bazen görsel yapay zeka ürünü değildir, yalnızca eski bir olaydan alınıp yeni gibi sunulmuştur.</li>
+<li><strong>Işık, gölge ve arka planı yakınlaştırın:</strong> Kulak kenarlarını, saç tellerini, takıları, gözlük çerçevelerini ve arka plandaki metinleri büyüterek inceleyin. Cilt dokusunda aşırı pürüzsüz bir parlaklık ya da nesne sınırlarında erime olup olmadığına bakın.</li>
+<li><strong>Dosya üst verilerini ve içerik kimliğini kontrol edin:</strong> Elinizde orijinal dosya varsa EXIF (Değiştirilebilir Görüntü Dosyası Biçimi) bilgilerini ve C2PA (İçerik Kökeni ve Özgünlük Koalisyonu) imzalarını okuyun. Sosyal medyadan indirilmiş kopyalarda bu verilerin silinmiş olabileceğini aklınızda tutun.</li>
+<li><strong>Birden fazla sinyali birlikte değerlendirin:</strong> Tek bir kusura ya da tek bir otomatik tespit skoruna bakarak kesin hüküm vermeyin. Kaynak, bağlam ve teknik bulguları yan yana koyup karar verin.</li>
+</ol>
+
+<h2>Teknik doğrulama: Üst veri, C2PA ve komut satırı araçları</h2>
+
+<p>Gözle incelemenin yetersiz kaldığı durumlarda dosya üst verileri (metadata) ve kriptografik içerik imzaları size somut teknik kanıtlar sunar. Bir fotoğraf makinesi ya da telefonla çekilen ham dosyalar genellikle cihaz modeli, çekim tarihi, odak uzaklığı ve yazılım bilgisi gibi EXIF alanlarını taşır. Yapay zeka araçlarıyla üretilen dosyalarda bu alanlar ya boştur ya da doğrudan üretici yazılımın adını içerir.</p>
+
+<blockquote><p><strong>Gizlilik uyarısı:</strong> Şüpheli bir görseli test etmek için üçüncü taraf çevrimiçi deepfake tespit sitelerine kişisel fotoğraf, kimlik belgesi ya da gizli kurumsal belge yüklemeyin. Bu platformlar yüklediğiniz dosyaları model eğitimi için saklayabilir. Mümkün olduğunca incelemeyi kendi bilgisayarınızda yerel komut satırı araçlarıyla yürütün.</p></blockquote>
+
+<p>Son dönemde öne çıkan en önemli teknik standartlardan biri C2PA ve bu standardı kullanan Content Credentials (İçerik Kimlik Bilgileri) yapısıdır. C2PA destekli kameralar ve üretken yapay zeka platformları, dosyanın nasıl üretildiğini ve hangi düzenlemelerden geçtiğini kriptografik bir bildirim (manifest) olarak dosyaya gömer. Destekleyen araçlarla bu imzanın bozulup bozulmadığını doğrulayabilirsiniz.</p>
+
+<p>Yerel bilgisayarınızda hızlı bir inceleme yapmak için açık kaynaklı <code>exiftool</code> ve <code>ffprobe</code> komut satırı arayüzü (CLI - Command-Line Interface) araçlarını kullanabilirsiniz. Kurulum yönergeleri ve güncel sürüm notları için ilgili projelerin resmî belgelerine başvurmanız en doğru yoldur. Bir görseldeki üst verileri ve varsa yazılım/C2PA izlerini görmek için terminalde şu komutu çalıştırabilirsiniz:</p>
+
+<pre><code class="language-bash">exiftool -a -u -g1 supheli_gorsel.jpg</code></pre>
+
+<p>Komut çıktısındaki <code>Software</code>, <code>CreatorTool</code>, <code>DigitalSourceType</code> ve <code>JUMBF</code> (C2PA kapsayıcısı) alanlarını inceleyin. Video dosyalarında ise akış bilgilerini, kodlayıcı adını ve gömülü etiketleri okumak için FFmpeg paketindeki <code>ffprobe</code> aracından yararlanabilirsiniz:</p>
+
+<pre><code class="language-bash">ffprobe -v quiet -print_format json -show_format -show_streams supheli_video.mp4</code></pre>
+
+<p>Çıktıdaki <code>encoder</code> ve <code>tags</code> bölümleri videonun hangi araçla yeniden işlendiğine dair önemli ipuçları verir. Unutmayın, sosyal medya ağları dosyayı yeniden sıkıştırırken üst verilerin büyük bölümünü temizler. Bu nedenle boş bir üst veri bloğu tek başına görüntünün sahte olduğunu kanıtlamaz, yalnızca dosyanın işlendiğini gösterir.</p>
+
+<h2>Deepfake tespit yöntemlerinin karşılaştırması</h2>
+
+<p>Hiçbir doğrulama yöntemi tek başına yüzde yüz kesinlik sunmadığından her tekniğin güçlü ve zayıf yönlerini bilerek birlikte kullanmanız gerekir. Aşağıdaki tablo günlük kullanımda ve teknik incelemelerde başvurabileceğiniz başlıca yöntemleri özetler:</p>
+
+<table>
+<thead>
+<tr>
+<th>Yöntem</th>
+<th>Ne işe yarar?</th>
+<th>Güçlü yönü</th>
+<th>Sınırlaması</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gözle görsel inceleme</td>
+<td>Işık, gölge, cilt dokusu ve arka plan tutarsızlıklarını yakalar</td>
+<td>Ek araç gerektirmez, her platformda anında uygulanır</td>
+<td>Yeni nesil modeller ve yaratıcı istemler görsel izleri azaltır</td>
+</tr>
+<tr>
+<td>Tersine görsel arama</td>
+<td>Görselin ilk kaynağını ve eski sürümlerini bulur</td>
+<td>Bağlamdan koparılmış gerçek fotoğrafları hızla ortaya çıkarır</td>
+<td>İlk kez üretilip paylaşılan özgün deepfake'lerde sonuç vermez</td>
+</tr>
+<tr>
+<td>EXIF ve üst veri analizi</td>
+<td>Cihaz, yazılım ve dosya geçmişi bilgisini okur</td>
+<td>Yerel araçlarla gizliliği koruyarak somut ipucu verir</td>
+<td>Sosyal medya platformları yükleme sırasında üst veriyi siler</td>
+</tr>
+<tr>
+<td>C2PA / Content Credentials</td>
+<td>İçeriğin kökenini kriptografik imza ile doğrular</td>
+<td>Üretim ve düzenleme zincirini güvenilir biçimde belgeler</td>
+<td>Henüz tüm kamera, yazılım ve platformlarda zorunlu değil</td>
+</tr>
+<tr>
+<td>Otomatik AI tespit araçları</td>
+<td>Piksel ve frekans örüntüleriyle olasılık skoru üretir</td>
+<td>Büyük ölçekli içerik taramasında hız kazandırır</td>
+<td>Yanlış pozitif ve yanlış negatif oranları yüksek olabilir</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Yaygın hatalar ve gizlilik riskleri</h2>
+
+<p>Deepfake şüphesiyle hareket ederken en sık yapılan hata, yalnızca tek bir görsel kusura ya da otomatik bir tespit skoruna bakarak kesin hüküm vermektir. Yanlış bir doğrulama kararı gerçek bir haberi karalamanıza ya da sahte bir içeriği gerçek sanmanıza yol açabilir. İnceleme sırasında şu tuzaklardan kaçınmanız gerekir:</p>
+
+<ul>
+<li><strong>Sıkıştırma bozulmalarını yapay zeka sanmak:</strong> Mesajlaşma uygulamalarında defalarca iletilen fotoğraflar ve düşük bit hızlı videolar bulanıklaşır, kenarlarda bloklanma oluşur. Bu teknik izler her zaman deepfake anlamına gelmez.</li>
+<li><strong>Eski kontrol listelerine saplanıp kalmak:</strong> Yalnızca altı parmak ya da göz kırpma kontrolü yapmak artık güvenilir değil. Güncel modeller bu kusurları büyük ölçüde aştığı için bağlam ve kaynak doğrulamasını ihmal etmeyin.</li>
+<li><strong>Üst verisi olmayan her dosyayı sahte saymak:</strong> X, Instagram, WhatsApp ve benzeri servisler gizlilik ve depolama gerekçesiyle EXIF alanlarını otomatik olarak temizler. Boş üst veri tek başına kanıt sayılmaz.</li>
+<li><strong>Hassas dosyaları çevrimiçi tarayıcılara yüklemek:</strong> Kimlik, aile fotoğrafı ya da kurum içi ekran görüntüsünü ücretsiz web araçlarına yüklemek ciddi veri sızıntısı riski doğurur. Mümkünse yerel araçları tercih edin.</li>
+<li><strong>Gerçek kayıtları kolayca reddetmek:</strong> Uzmanların "yalancının temettüsü" olarak adlandırdığı etki nedeniyle sahte içerik korkusu gerçek kanıtların da inandırıcılığını zedeler. Şüpheci olun ancak kanıt olmadan gerçek bir görüntüyü de sahte ilan etmeyin.</li>
+</ul>
+
+<h2>Sonuç</h2>
+
+<p>Üretken yapay zeka modelleri geliştikçe sahte görsellerle gerçekleri ayırmak tek bir ipucuna sığmayacak kadar karmaşıklaştı. Henry Ajder'in de işaret ettiği gibi eski belirtiler yerini daha ince ışık, doku ve arka plan ayrıntılarına bıraktı. Bu yüzden gözle incelemeyi kaynak kontrolü, tersine görsel arama ve yerel üst veri analiziyle desteklemek en sağlıklı yaklaşımdır.</p>
+
+<p>Önünüzdeki görsel sizde güçlü bir öfke, şaşkınlık ya da aciliyet duygusu uyandırıyorsa paylaşmadan önce birkaç saniye durun. Kaynağı kontrol edip basit doğrulama adımlarını uygulamak hem kendi güvenliğinizi hem de çevrenizdeki bilgi ortamını korumanıza yardım eder.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Deepfake görselleri yüzde yüz doğrulukla anlayan bir program var mı?</h3>
+
+<p>Hayır, bugün hiçbir yazılım tüm yapay zeka modellerinin ürettiği görsel ve videoları yüzde yüz doğrulukla ayırt edemez. Otomatik tespit araçları gerçek fotoğrafları sahte, sahte görselleri ise gerçek olarak işaretleyebilir. Bu nedenle tespit skorlarını kesin hüküm değil, yalnızca yardımcı bir sinyal olarak değerlendirmelisiniz.</p>
+
+<h3>Sosyal medyada paylaşılan bir fotoğrafın EXIF verisi neden boş görünür?</h3>
+
+<p>Çoğu sosyal medya ve mesajlaşma platformu, kullanıcı gizliliğini korumak ve dosya boyutunu küçültmek için yüklenen görselleri yeniden işleyip EXIF alanlarını siler. Dolayısıyla sosyal medyadan indirdiğiniz bir dosyanın üst verisinin boş çıkması normaldir. Kesin üst veri analizi için dosyanın işlenmemiş orijinal kopyasına ihtiyacınız vardır.</p>
+
+<h3>C2PA ve Content Credentials etiketi olmayan her görsel sahte midir?</h3>
+
+<p>Hayır, C2PA standardı henüz tüm kamera üreticileri, düzenleme yazılımları ve sosyal ağlar tarafından eksiksiz biçimde desteklenmiyor. Ayrıca bir görselin ekran görüntüsünü almak ya da desteklemeyen bir sitede paylaşmak bu imzayı kaldırabilir. Etiketin bulunmaması görüntünün yapay zeka ürünü olduğunu kanıtlamaz.</p>
+
+<h3>Deepfake videolarda ses ve dudak senkronizasyonu hâlâ güvenilir bir ipucu mu?</h3>
+
+<p>Düşük kaliteli ya da acele hazırlanmış videolarda dudak hareketleriyle ses arasındaki kaymalar hâlâ fark edilebilir. Ne var ki güncel video üretim modelleri senkronizasyon konusunda çok daha başarılı sonuçlar veriyor. Bu yüzden yalnızca dudak uyumuna değil, nefes aralıklarına, oda akustiğine ve baş hareketlerinin doğallığına da dikkat etmelisiniz.</p>
+
+<h3>Kendi fotoğrafım izinsiz deepfake içeriğe dönüştürülürse ilk ne yapmalıyım?</h3>
+
+<p>Öncelikle içeriğin yayınlandığı sayfanın bağlantısını, ekran görüntüsünü ve tarih bilgisini kaydederek kanıt toplayın. Ardından ilgili platformun ihlal ve kimlik taklidi bildirim kanallarından kaldırma talebi oluşturun. Olay dolandırıcılık, şantaj ya da kişilik haklarına saldırı içeriyorsa vakit kaybetmeden hukuki destek alıp yetkili mercilere başvurun.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+<li>Associated Press (AP) - Londra, "AI deepfake görüntüleri nasıl tespit edilir?" haber dosyası (2024)</li>
+<li>Coalition for Content Provenance and Authenticity (C2PA) resmî teknik belirtimleri: <a href="https://c2pa.org/" rel="noopener noreferrer" target="_blank">https://c2pa.org/</a></li>
+<li>Content Credentials doğrulama rehberi: <a href="https://contentcredentials.org/" rel="noopener noreferrer" target="_blank">https://contentcredentials.org/</a></li>
+<li>ExifTool resmî dokümantasyonu: <a href="https://exiftool.org/" rel="noopener noreferrer" target="_blank">https://exiftool.org/</a></li>
+<li>FFmpeg ve ffprobe resmî dokümantasyonu: <a href="https://www.ffmpeg.org/" rel="noopener noreferrer" target="_blank">https://www.ffmpeg.org/</a></li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+<li>C2PA Teknik Özellikleri ve İçerik Kimlik Doğrulama Mimarisi (<a href="https://c2pa.org/" rel="noopener noreferrer" target="_blank">c2pa.org</a>)</li>
+<li>Content Credentials Verify aracıyla medya kökeni inceleme (<a href="https://contentcredentials.org/" rel="noopener noreferrer" target="_blank">contentcredentials.org</a>)</li>
+<li>ExifTool ile JPEG, PNG ve MP4 dosyalarında üst veri ve JUMBF etiketleri okuma (<a href="https://exiftool.org/" rel="noopener noreferrer" target="_blank">exiftool.org</a>)</li>
+<li>Associated Press yapay zeka ve medya okuryazarlığı haber arşivi (<a href="https://apnews.com/" rel="noopener noreferrer" target="_blank">apnews.com</a>)</li>
+</ul>
         </main>
     </article>
 </body>

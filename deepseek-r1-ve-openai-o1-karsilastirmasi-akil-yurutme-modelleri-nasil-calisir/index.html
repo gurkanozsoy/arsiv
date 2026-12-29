@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>DeepSeek R1 ve OpenAI o1 Karşılaştırması: Akıl Yürütme Modelleri Nasıl Çalışır? | Yazı Arşivi</title>
+    <meta name="description" content="DeepSeek R1 ve OpenAI o1 akıl yürütme modellerini karşılaştırın: Test-Time Compute mimarisi, saf pekiştirmeli öğrenme ve maliyet farklarını öğrenin.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>DeepSeek R1 ve OpenAI o1 Karşılaştırması: Akıl Yürütme Modelleri Nasıl Çalışır?</h1>
+            <div class="meta">
+                <time>2026-09-15</time>
+                <span class="badge">Yapay Zeka</span>
+                
+            </div>
+        </header>
+        <main>
+            <p>Yapay zeka ekosisteminde standart büyük dil modelleri (LLM), bir sonraki kelimeyi (token) istatistiksel olasılıklarla tahmin etme prensibiyle çalışır. Ancak karmaşık matematik problemleri, algoritmik yazılım mimarileri ve çok adımlı mantık bulmacaları söz konusu olduğunda bu yaklaşım sıklıkla yetersiz kalmakta ve "halüsinasyon" üretmektedir. Bu darboğazı aşmak için geliştirilen <strong>akıl yürütme modelleri (reasoning models)</strong>, yapay zekanın yanıt vermeden önce tıpkı bir insan gibi durup düşünmesini sağlayan yeni bir dönemi başlatmıştır.</p>
+
+<p>Bu alandaki iki büyük güç olan OpenAI'ın kapalı kaynaklı <strong>o1</strong> modeli ile Çin merkezli DeepSeek'in açık ağırlıklı (open-weights) olarak sunduğu <strong>DeepSeek R1</strong>, akıl yürütme kabiliyetlerini bambaşka mühendislik ve maliyet paradigmalarıyla çözmektedir. Bu makalede; akıl yürütme modellerinin arka planındaki çalışma mekanizmasını, Test-Time Compute (test zamanı hesaplama) mantığını ve <strong>DeepSeek R1 vs OpenAI o1</strong> kıyaslamasını tüm teknik detaylarıyla inceliyoruz.</p>
+
+<hr />
+
+<h3>Akıl Yürütme Modelleri Nasıl Çalışır? Standart LLM'lerden Farkı Nedir?</h3>
+
+<p>Geleneksel dil modelleri (GPT-4o, Claude 3.5 Sonnet vb.), bir istem (prompt) aldıklarında yanıtı doğrudan ve tek seferde üretmeye başlar. Bu durum, insan bilişinde Daniel Kahneman'ın tanımladığı <strong>"Sistem 1" (hızlı, sezgisel, otomatik düşünme)</strong> refleksine benzer.</p>
+
+<p>Buna karşılık <strong>akıl yürütme modelleri (Reasoning Models)</strong>, <strong>"Sistem 2" (yavaş, bilinçli, analitik ve adımlı düşünme)</strong> mantığını taklit eder. Bu modellerin temel çalışma prensipleri şu üç sacayağına dayanır:</p>
+
+<ul>
+  <li><strong>Gizli Düşünce Zinciri (Hidden Chain of Thought - CoT):</strong> Model, kullanıcıya son yanıtı sunmadan önce arka planda binlerce token'lık bir iç monolog yürütür. Problemi parçalara böler, her adımı ayrı ayrı çözer ve vardığı ara sonuçları test eder.</li>
+  <li><strong>Kendi Kendini Doğrulama ve Geri Adım Atma (Self-Correction & Backtracking):</strong> Model düşündüğü yolun bir çıkmaza veya mantık hatasına girdiğini fark ederse, o adımı iptal eder; başa dönerek alternatif bir mantık rotası çizer.</li>
+  <li><strong>Test-Time Compute (Test Zamanı Hesaplama):</strong> Modelin yanıt kalitesi yalnızca önceden eğitildiği veri miktarına bağlı değildir. Bir soru ne kadar zorsa, model çıkarım anında (inference time) o kadar fazla süre ve hesaplama gücü harcayarak doğru yanıta ulaşır.</li>
+</ul>
+
+<hr />
+
+<h3>Hızlı Bakış: DeepSeek R1 ve OpenAI o1 Karşılaştırma Tablosu</h3>
+
+<table class='table-responsive'>
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th>Teknik Parametre / Kriter</th>
+      <th>OpenAI o1</th>
+      <th>DeepSeek R1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Geliştirici</strong></td>
+      <td>OpenAI</td>
+      <td>DeepSeek (Hangzhou DeepSeek AI)</td>
+    </tr>
+    <tr>
+      <td><strong>Model Mimarisi ve Erişim</strong></td>
+      <td>Kapalı kaynak (Proprietary / API & Arayüz)</td>
+      <td>Açık ağırlıklı (Open-Weights / MIT Lisansı)</td>
+    </tr>
+    <tr>
+      <td><strong>Eğitim Metodolojisi</strong></td>
+      <td>RLHF + Geniş Ölçekli Denetimli İnce Ayar (SFT) + Özel RL</td>
+      <td>Saf Pekiştirmeli Öğrenme (Pure RL / GRPO) + Çok Aşamalı Soğurma (Distillation)</td>
+    </tr>
+    <tr>
+      <td><strong>Çıkarım (Inference) ve Token Maliyeti</strong></td>
+      <td>Yüksek (Milyon token başına $15 - $60 bandı)</td>
+      <td>Çok Düşük (Milyon token başına $0.55 - $2.19 bandı / %90+ daha ucuz)</td>
+    </tr>
+    <tr>
+      <td><strong>Yerel Sunucuda Çalıştırma (Self-Hosted)</strong></td>
+      <td>İmkansız (Sadece OpenAI bulutunda)</td>
+      <td>Mümkün (671B tam model veya 1.5B - 70B damıtılmış Qwen/Llama sürümleri)</td>
+    </tr>
+    <tr>
+      <td><strong>Düşünce Zinciri Şeffaflığı</strong></td>
+      <td>Gizli (Kullanıcıya sadece özet gösterilir, ham CoT sansürlenir)</td>
+      <td>Tamamen Şeffaf (&lt;think&gt; etiketleri içinde ham iç monolog okunabilir)</td>
+    </tr>
+    <tr>
+      <td><strong>AHR / Matematik ve Kodlama Başarısı</strong></td>
+      <td>AIME ve Codeforces testlerinde en üst seviye</td>
+      <td>o1 ile başa baş skorlar (AIME 2024: %79.8 pass@1)</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h3>Eğitim Mimarisi: RLHF mi, Saf Pekiştirmeli Öğrenme (Pure RL) mi?</h3>
+
+<p>İki model arasındaki en çarpıcı ayrım, akıl yürütme yeteneğini nasıl kazandıklarında yatar:</p>
+
+<h4>1. OpenAI o1'in Yaklaşımı: Geniş İnsan Geri Bildirimi ve Özel Süreç Ödüllendirmesi</h4>
+<p>OpenAI, o1'in tam eğitim detaylarını gizli tutmakla birlikte; sistemin büyük ölçüde insan eliyle etiketlenmiş mantık adımları (Process-based Reward Models - PRM) ve devasa denetimli veri kümeleriyle yönlendirildiği bilinmektedir. OpenAI, düşünce zincirini kullanıcı arayüzünde sansürler; zira bu ham düşünce süreçlerinin rakipler tarafından model kopyalama (distillation) amacıyla kullanılmasını engellemek ister.</p>
+
+<h4>2. DeepSeek R1'in Devrimi: GRPO ve İnsan Etiketsiz Akıl Yürütme (R1-Zero)</h4>
+<p>DeepSeek araştırmacıları, yapay zekaya düşünmeyi öğretmek için insan onayına ihtiyaç duymayan radikal bir yöntem izlemiştir. İlk olarak geliştirilen <strong>DeepSeek-R1-Zero</strong>, hiçbir ön insan düzeltmesi (SFT) olmadan, doğrudan <strong>GRPO (Group Relative Policy Optimization)</strong> adlı özel bir pekiştirmeli öğrenme algoritmasıyla eğitilmiştir:</p>
+
+<ul>
+  <li>Modele bir matematik sorusu verilmiş ve doğru sonuca ulaştığında ödül, yanlış sonuca ulaştığında ceza tanımlanmıştır.</li>
+  <li>Model kendi kendine binlerce deneme yaparak zamanla kendi iç dilini geliştirmiş, "Dur bir dakika, burada hata yaptım, baştan deneyeyim" şeklinde kendi kendini düzelten düşünce kalıplarını tamamen otonom olarak keşfetmiştir (Aha Moment).</li>
+  <li>R1 sürümünde ise bu saf mantık, az miktarda soğuk başlangıç (cold-start) verisiyle birleştirilerek dil okunabilirliği artırılmış ve açık kaynak topluluğuna sunulmuştur.</li>
+</ul>
+
+<hr />
+
+<h3>Fiyat, Erişilebilirlik ve Açık Kaynak Gücü</h3>
+
+<p>DeepSeek R1'in teknoloji dünyasında yarattığı asıl sarsıntı, OpenAI o1 ile benzer matematiksel başarıyı <strong>yaklaşık 20-30 kat daha düşük maliyetle</strong> sunabilmesidir:</p>
+
+<ul>
+  <li><strong>Maliyet Avantajı:</strong> DeepSeek API kullanarak büyük bir veri setini akıl yürütme süzgecinden geçirmek, OpenAI o1 kullanmaya kıyasla işletmelere yüzde 90'ın üzerinde tasarruf sağlar.</li>
+  <li><strong>Damıtılmış Modeller (Distillation):</strong> DeepSeek, R1'in akıl yürütme verilerini kullanarak 1.5B, 7B, 14B, 32B ve 70B boyutunda daha küçük açık kaynak modeller (Qwen ve Llama tabanlı) üretmiştir. Bu modeller, tek bir tüketici ekran kartında (RTX 4090 vb.) veya yerel bir Mac bilgisayarda dahi yüksek düzeyde mantıksal akıl yürütme yapabilmektedir.</li>
+  <li><strong>Gizlilik ve Veri Güvenliği:</strong> OpenAI o1 kullanırken verileriniz zorunlu olarak OpenAI sunucularına iletilir. DeepSeek R1'in açık modelleri ise şirket içi yerel ağlarda (air-gapped/on-premise) internete çıkmadan güvenle çalıştırılabilir.</li>
+</ul>
+
+<hr />
+
+<h3>Hangi Model Ne Zaman Tercih Edilmeli?</h3>
+
+<p>Projelerinizde iki model arasında karar verirken aşağıdaki kullanım senaryolarını referans alabilirsiniz:</p>
+
+<ol>
+  <li><strong>Yüksek Bütçeli Kurumsal Sistemler ve OpenAI Ekosistemi:</strong> Halihazırda GPT-4o altyapısına bağlıysanız, karmaşık sistem mimarisi tasarlıyor ve düşünce süreçlerinin şeffaflığıyla ilgilenmiyorsanız <strong>OpenAI o1</strong> güvenilir ve olgun bir çözümdür.</li>
+  <li><strong>Maliyet Duyarlı Büyük Ölçekli Otomasyonlar:</strong> Binlerce sayfalık teknik dokümanı adımlı akıl yürütmeyle denetleyecek veya binlerce kod parçasını analiz edecekseniz, düşük token fiyatıyla <strong>DeepSeek R1 API</strong> tartışmasız en ekonomik seçenektir.</li>
+  <li><strong>Yerel (Local) Çalıştırma ve Gizli Veriler:</strong> Finansal tablolar, tescilli algoritmalar veya hasta kayıtları gibi dışarı sızmaması gereken veriler üzerinde akıl yürütme yapacaksanız, <strong>DeepSeek R1 (veya damıtılmış sürümleri)</strong> tek alternatiftir.</li>
+  <li><strong>Düşünce Adımlarını Denetleme İhtiyacı:</strong> Modelin sonuca ulaşırken hangi ara yollardan geçtiğini (&lt;think&gt; adımları) kelimesi kelimesine görmek ve audit etmek istiyorsanız, sansürsüz iç monolog sunan <strong>DeepSeek R1</strong> tercih edilmelidir.</li>
+</ol>
+
+<hr />
+
+<h3>Sıkça Sorulan Sorular (SSS)</h3>
+
+<h4>1. Akıl yürütme modelleri normal LLM'lerden neden daha yavaş yanıt verir?</h4>
+<p>Çünkü bu modeller yanıt üretmeye başlamadan önce arka planda yüzlerce ila binlerce "gizli düşünce token'ı" üretir. Problem üzerinde hipotezler kurar, ara sonuçları hesaplar ve adımlarını test eder. Çıktının gecikmesi bir sistem hatası değil, modelin "düşünme süresi"nin (Test-Time Compute) doğal bir sonucudur.</p>
+
+<h4>2. DeepSeek R1 gerçekten OpenAI o1 kadar başarılı mı?</h4>
+<p>Uluslararası kabul görmüş matematik (AIME 2024, MATH-500) ve rekabetçi programlama (Codeforces) kıyaslamalarında DeepSeek R1, OpenAI o1 ile neredeyse aynı puanları almaktadır. Bazı genel kültür ve yaratıcı yazarlık görevlerinde o1'in dilsel rafineliği öne çıksa da ham mantık ve hesaplama alanında iki model tamamen denk kabul edilmektedir.</p>
+
+<h4>3. DeepSeek R1'i kendi bilgisayarımda ücretsiz çalıştırabilir miyim?</h4>
+<p>Evet. Tam 671 milyar parametrelik ana model devasa sunucu kümeleri gerektirse de DeepSeek'in R1 verileriyle eğittiği 1.5B, 8B veya 14B gibi damıtılmış (distilled) küçük versiyonları Ollama veya LM Studio gibi araçlarla kişisel bilgisayarınızda tamamen ücretsiz ve internetsiz olarak çalıştırabilirsiniz.</p>
+        </main>
+    </article>
+</body>
+</html>

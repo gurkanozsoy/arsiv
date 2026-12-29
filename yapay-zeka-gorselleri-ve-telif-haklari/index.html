@@ -4,40 +4,196 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Yapay Zeka Görselleri ve Telif Hakları</title>
-    <meta name="description" content="">
+    <title>Yapay Zeka Görselleri ve Telif Hakları | Yazı Arşivi</title>
+    <meta name="description" content="Yapay zeka ile üretilen görsellerin telif hakkı kime ait? Fikri mülkiyet yasaları, USCO kararları ve FSEK açısından hukuki durumu inceliyorum.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
             <h1>Yapay Zeka Görselleri ve Telif Hakları</h1>
-            <div class="meta"><time>2024-02-24</time></div>
+            <div class="meta">
+                <time>2024-02-24</time>
+                <span class="badge">Yapay Zeka</span>
+                
+            </div>
         </header>
         <main>
-            <p><strong>Yapay zeka</strong>nın (YZ) sanat ve tasarım dünyasına entegrasyonu, görsel eserlerin oluşturulması sürecinde devrim yaratmıştır. Bu teknoloji, sanatçılara ve tasarımcılara önceden erişilemez olan yaratıcılık araçları sunarken, aynı zamanda eserlerin mülkiyeti ve telif hakları gibi hukuki konuları da karmaşık hale getirmiştir. Yapay zeka tarafından oluşturulan görsellerin hukuki durumu, fikri mülkiyet hakları çerçevesinde yeni bir alan açmıştır. Bu yazıda, yapay zekanın ürettiği görsellerin hukuki statüsünü, bu konudaki mevcut tartışmaları ve gelecekteki potansiyel düzenlemeleri inceleyeceğiz.</p><h3>1. Yapay Zeka Üretimi Görsellerin Hukuki Statüsü</h3><p><a rel="nofollow" href="https://cdn.pixabay.com/photo/2024/02/23/21/25/fibonacci-series-8592827_1280.jpg" target="_blank"><img loading="lazy" decoding="async" width="350" height="350" class="alignleft" src="https://cdn.pixabay.com/photo/2024/02/23/21/25/fibonacci-series-8592827_1280.jpg" alt="pixabay gürkan özsoy - grknzsy"></a></p><p>Fikri mülkiyet hakları, yazarların, sanatçıların ve mucitlerin yaratıcı eserlerini koruma altına alır. Ancak, yapay zeka tarafından oluşturulan görsellerin bu haklardan yararlanıp yararlanamayacağı konusu tartışmalıdır. Geleneksel olarak, bir eserin telif hakkı koruması altına alınabilmesi için insan müdahalesi gerektirir. Yapay zeka tarafından oluşturulan eserler bu tanımın dışında kalabilir, çünkü bu eserlerin oluşturulmasında doğrudan insan yaratıcılığı yer almamaktadır.</p><p>Dünya genelindeki yargı bölgeleri, yapay zeka üretimi görsellerin hukuki statüsünü farklı şekillerde ele almaktadır. Bazı ülkelerde, yapay zeka tarafından oluşturulan eserlerin telif hakkı koruması mümkünken, diğer ülkeler bu tür eserleri koruma kapsamı dışında bırakmaktadır. Örneğin, Avrupa Birliği, yapay zeka tarafından oluşturulan eserlerin telif hakkı koruması için insan yazarlığını şart koşarken, diğer bölgeler bu konuda daha esnek olabilir.</p><h3>2. Tartışmalar ve Zorluklar</h3><p>Yapay zeka tarafından üretilen görsellerin yaratıcılık ve orijinallik kriterlerini karşılayıp karşılamadığı konusunda önemli tartışmalar bulunmaktadır. Bazı hukukçular, yapay zekanın yalnızca programlanan algoritmaları takip ettiğini ve bu nedenle eserlerin gerçek anlamda “yaratıcı” olmadığını savunurken, diğerleri yapay zekanın sunduğu benzersiz kombinasyon ve yaratım kapasitesinin yeni bir tür yaratıcılık olarak kabul edilmesi gerektiğini öne sürmektedir.</p><p>Yapay zeka tarafından oluşturulan görseller üzerinde telif hakkı sahipliğinin kimin veya neyin olabileceği büyük bir soru işaretidir. Yapay zekanın “yazar” olarak kabul edilmesi mümkün değilse, eserin telif hakkı sahipliği yazılımı geliştiren şirkete, yapay zeka kullanıcısına mı yoksa başka bir tüzel kişiliğe mi atanmalıdır? Bu sorular, mevcut yasal çerçevelerin bu yeni teknolojiye adapte olmasını gerektiren zorlukları ortaya koymaktadır.</p><h3>3. Geleceğe Yönelik Öngörüler ve Öneriler</h3><p>Yapay zeka üretimi görselleri kapsayacak şekilde fikri mülkiyet yasalarının güncellenmesi gerekmektedir. Bu güncellemeler, yapay zeka tarafından oluşturulan eserlerin yaratıcılık ve orijinallik kriterlerini yeniden tanımlayabilir ve telif hakkı sahipliğine dair net kurallar getirebilir. Önerilen güncellemeler, teknolojinin gelişimini desteklerken, eserler üzerinde adil ve etkili bir hak sahipliği ve kullanım hakkı dengesi sağlamalıdır.</p><p>Yapay zeka kullanımının etik boyutları, yasal düzenlemelerin ötesinde önemli bir yer tutmaktadır. Yapay zekanın sanat ve tasarım alanındaki kullanımı, yaratıcılık, orijinallik ve sahiplik kavramlarını yeniden şekillendirirken, bu teknolojinin etik kullanımına dair kuralların belirlenmesi ve uygulanması gerekmektedir. Etiğin, yasal düzenlemelere entegre edilmesi, yapay zeka teknolojisinin sorumlu bir şekilde gelişimini ve kullanımını teşvik edecektir.</p><p>Yapay zeka tarafından oluşturulan görsellerin hukuki durumu, teknolojinin ve hukukun kesiştiği karmaşık bir alanı temsil etmektedir. Bu alan, hem yaratıcı eserlerin korunması hem de yenilikçi teknolojilerin teşvik edilmesi arasında denge kurmayı amaçlamaktadır. Gelecek yıllarda, yapay zeka tarafından oluşturulan görsellerin hukuki statüsü üzerine daha fazla araştırma ve tartışma beklenmektedir. Bu süreçte, hukukçular, teknoloji uzmanları ve yaratıcılar arasındaki işbirliği, bu yeni zorlukların üstesinden gelmede kritik bir rol oynayacaktır.</p><hr><p><strong>NOT:</strong> Yazıdaki görseli yapay zeka ile ben ürettim ve <a rel="nofollow" href="https://pixabay.com/tr/illustrations/fibonacci-serisi-alt%C4%B1n-oran-8592827/" target="_blank"><strong>Pixabay sayfam</strong></a>a ekledim.</p>
+            <p>Yapay zeka teknolojilerinin tasarım dünyasına entegrasyonu, bir süredir hem kişisel projelerimde hem de blogumda yakından takip ettiğim ve görsel üretim süreçlerimizi baştan aşağı değiştiren muazzam bir devrim başlattı. Klavyemizin başına geçip birkaç satır prompt yazdığımızda saniyeler içinde akıl almaz kompozisyonlar elde edebiliyoruz; ancak bu teknolojik konfor, ortaya çıkan dijital eserlerin mülkiyeti ve telif hakkı koruması konusunda devasa bir hukuki boşluğu da beraberinde getiriyor. Kendi blogum için hazırladığım görsel çalışmalardan ve dijital platformlardaki paylaşımlarımdan edindiğim gözlemlerle, bu yazıda yapay zeka tarafından oluşturulan görsellerin hukuki statüsünü, dünya mahkemelerindeki emsal tartışmaları ve geleceğe dönük yasal düzenlemeleri tüm boyutlarıyla masaya yatırıyorum.</p>
+
+<p><a rel="nofollow" href="https://cdn.pixabay.com/photo/2024/02/23/21/25/fibonacci-series-8592827_1280.jpg" target="_blank"><img loading="lazy" decoding="async" width="350" height="350" class="alignleft" src="https://cdn.pixabay.com/photo/2024/02/23/21/25/fibonacci-series-8592827_1280.jpg" alt="pixabay gürkan özsoy - grknzsy"></a></p>
+
+<p><strong>NOT:</strong> Yazıdaki görseli yapay zeka ile ben ürettim ve <a rel="nofollow" href="https://pixabay.com/tr/illustrations/fibonacci-serisi-alt%C4%B1n-oran-8592827/" target="_blank"><strong>Pixabay sayfam</strong></a>a ekledim.</p>
+
+<h2>Yapay Zeka Tarafından Üretilen Görseller Hukuken Bir "Eser" Sayılır mı?</h2>
+
+<p>Yapay zeka tarafından üretilen görseller, günümüz pozitif hukuk sistemlerinin ezici çoğunluğunda doğrudan insan zihninin ve entelektüel çabasının ürünü kabul edilmediği için bağımsız bir fikir ve sanat eseri olarak tescil edilememektedir. Fikri mülkiyet hukukunun yüz yılı aşkın süredir üzerinde yükseldiği temel ilke, bir eserin korunabilmesi için mutlaka gerçek bir insan yaratıcılığına ve yazarın şahsi hususiyetine dayanması gerektiğidir. Midjourney, DALL-E veya Stable Diffusion gibi difüzyon modellerine ne kadar sofistike komutlar verirsek verelim, fırça darbelerini vuran ve pikselleri dizen irade algoritmaya ait olduğu için mevcut kanunlar bu çıktıları kamu malı (public domain) olarak görme eğilimindedir.</p>
+
+<p>Geleneksel telif doktrini; bir eseri yazarın kişiliğinin, estetik kaygılarının ve zihinsel tercihlerinin dış dünyaya somut bir yansıması olarak tanımlar. Fotoğraf makinesinin ilk icat edildiği 19. yüzyılda da benzer tartışmalar yaşanmış, deklanşöre basmanın mekanik bir işlem olduğu öne sürülmüştü; fakat mahkemeler fotoğrafçının kadraj, ışık, açı ve kompozisyon seçimlerini insani bir yaratıcılık olarak tescilledi. Yapay zekada ise kullanıcı nihai görselin her pikselini doğrudan kontrol edememekte, algoritmanın rastlantısal tohum (seed) değerlerine ve olasılık matrislerine bağımlı kalmaktadır.</p>
+
+<p>Bu sebeple mevcut uluslararası içtihatlar, saf bir yapay zeka çıktısının doğrudan kanuni koruma zırhına bürünemeyeceğini açıkça vurguluyor. Eğer bir görsel üzerinde telif iddiasında bulunmak istiyorsanız, çıktı üzerinde Photoshop veya dijital çizim araçlarıyla ciddi oranda özgün insan müdahalesi ve dönüştürücü emek (transformative work) sergilemiş olmanız şart koşuluyor.</p>
+
+<h2>Telif Hakkı Kime Aittir: Kullanıcı mı, Yazılım Şirketi mi, Yoksa Algoritma mı?</h2>
+
+<p>Yapay zeka üretimi bir görsel üzerinde telif sahipliği tartışıldığında, hukuk sistemleri algoritmanın kendisine bir tüzel kişilik tanıyamayacağı için hak sahipliğini kullanıcı, geliştirici şirket ve kamu malı seçenekleri arasında değerlendirmektedir. Bir yapay zekanın tüzel veya gerçek kişi statüsü bulunmadığından, kendi adına telif hakkı elde etmesi hukuken mümkün değildir. Geriye kalan senaryolarda ise kullanıcı ile yazılımı sağlayan şirket arasındaki sözleşme hükümleri ve fikri haklar kanunları devreye girer.</p>
+
+<p>Yazılımı geliştiren teknoloji şirketleri (örneğin OpenAI veya Midjourney), kullanıcı sözleşmelerinde (Terms of Service) genellikle üretilen çıktıların ticari kullanım hakkını belirli şartlarla kullanıcıya devretmektedir. Ancak bir şirketin sözleşmeyle kullanım hakkı devretmesi, o görselin otomatikman telif hakkı korumasına sahip olduğu anlamına gelmez. Şirketler size görseli ticari projelerinizde kullanma, satma veya lisanslama icazeti verir; fakat üçüncü bir şahıs gelip aynı görseli sitenizden kopyaladığında ona karşı telif davası açıp açamayacağınız tamamen devletlerin yerel telif yasalarına bağlıdır.</p>
+
+<p>Prompt yazarı olan kullanıcı cephesinde ise temel argüman, doğru kelimeleri bir araya getirmenin entelektüel bir kürasyon süreci olduğudur. Ne var ki hukuk otoriteleri, bir yönetmenin ressama sipariş vermesine benzeyen bu süreci yeterli bulmamaktadır. Nasıl ki bir ressama "Bana gün batımında altın oranlı bir spiral çiz" dediğinizde tablonun telif sahibi siparişi veren değil ressam oluyorsa; yapay zekaya prompt veren kullanıcı da çoğu mahkeme nezdinde eser sahibi değil, yalnızca talimat veren bir müşteri konumunda değerlendirilmektedir.</p>
+
+<h2>Dünya Genelinde Emsal Kararlar: ABD, Avrupa Birliği ve Türkiye Ne Diyor?</h2>
+
+<p>Yapay zeka üretimi görsellerin hukuki durumu dünya genelindeki farklı yargı çevrelerinde ele alınmakta, ancak ortak paydada insan yazarlığı (human authorship) şartı katı bir biçimde aranmaktadır. Amerikan Telif Hakkı Ofisi (USCO), bu konuda küresel standartları belirleyen en net kararlara imza atan kurumların başında geliyor. Benzer şekilde Avrupa Birliği ve Türkiye'deki yasal düzenlemeler de eserin sahibinin biyolojik bir insan olması zorunluluğunu temel bir ilke olarak muhafaza ediyor.</p>
+
+<p>Aşağıdaki karşılaştırma tablosu, başlıca hukuk sistemlerinin ve kurumların yapay zeka üretimi görsellere yaklaşımını, aranan temel kriterleri ve verilen emsal kararları özetlemektedir:</p>
+
+<table class='table-responsive'>
+  <thead>
+    <tr>
+      <th>Yargı Çevresi / Kurum</th>
+      <th>Temel Yasal Dayanak</th>
+      <th>İnsan Yazarlığı Şartı</th>
+      <th>Emsal Karar ve Uygulama Yaklaşımı</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Amerika Birleşik Devletleri (USCO)</strong></td>
+      <td>US Copyright Act &amp; Kompendiyum İlkesi</td>
+      <td>Kesinlikle Zorunlu</td>
+      <td><em>Thaler v. Perlmutter</em> davasında yapay zekanın eser sahibi olamayacağı onandı; <em>Zarya of the Dawn</em> çizgi romanında Midjourney görsellerinin telifi iptal edildi.</td>
+    </tr>
+    <tr>
+      <td><strong>Avrupa Birliği (AB)</strong></td>
+      <td>AB Telif Direktifleri &amp; AB Yapay Zeka Yasası (AI Act)</td>
+      <td>Zorunlu</td>
+      <td>Yazarın kendi fikri yaratımı (own intellectual creation) aranır; yapay zeka çıktısı şeffaflık kurallarına ve eğitim verisi etiketlemesine tabidir.</td>
+    </tr>
+    <tr>
+      <td><strong>Türkiye (T.C. Hukuku)</strong></td>
+      <td>5846 Sayılı FSEK (Madde 1/B)</td>
+      <td>Açıkça Zorunlu</td>
+      <td>Kanun eseri "sahibinin hususiyetini taşıyan fikir ve sanat mahsulleri" olarak tanımlar; eser sahibi yalnızca gerçek kişi (insan) olabilir.</td>
+    </tr>
+    <tr>
+      <td><strong>Çin (Pekin İnternet Mahkemesi)</strong></td>
+      <td>Çin Telif Hakkı Yasası</td>
+      <td>Esnek / İstisnai</td>
+      <td>2023 tarihli <em>Li v. Liu</em> davasında, kullanıcının yoğun prompt düzenlemesi ve parametre optimizasyonu yaptığı görselde telif hakkı tanındı.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>ABD Telif Hakkı Ofisi'nin Kristina Kashtanova'nın <em>Zarya of the Dawn</em> adlı çizgi romanı hakkında verdiği tarihi karar, bu konudaki gri alanları netleştiren en önemli belgedir. USCO; eserin metnini, sayfa düzenini ve hikâye kurgusunu insan emeği olduğu için koruma altına almış, ancak Midjourney ile üretilen panellerin telif korumasını iptal ederek metin dışındaki görsellerin kamu malı olduğunu ilan etmiştir.</p>
+
+<p>Türkiye'de ise 5846 Sayılı Fikir ve Sanat Eserleri Kanunu'nun (FSEK) 1/B maddesi son derece berraktır. Kanunumuz bir çıktının eser sayılabilmesi için iki temel unsuru zorunlu kılar: Sahibinin hususiyetini taşımak ve kanunda sayılan eser türlerinden birine girmek. Yapay zeka bir kişiliğe ve hususiyete sahip olamayacağı için, doğrudan doğruya bir prompt ile üretilip hiçbir müdahale görmeyen bir görselin Türk hukuku kapsamında telif korumasından yararlanması mevcut mevzuat altında olanaksızdır.</p>
+
+<p>Amerikan Federal Mahkemesi Yargıcı Beryl A. Howell, <em>Thaler v. Perlmutter</em> davasında insan yaratıcılığının telif hukukundaki yerini şu sarsıcı cümleyle tescillemiştir:</p>
+
+<blockquote>
+  <p>"İnsan yaratıcılığı, telif hakkı korumasının en temel ve devredilemez çekirdeğidir. Asırlar boyu gelişen fikri mülkiyet hukuku, insan aklının üretkenliğini teşvik etmek amacıyla tasarlanmıştır; insan eli ve zihni değmeyen hiçbir yapay algoritma çıktısı telif koruması talep edemez."</p>
+</blockquote>
+
+<h2>Prompt Yazarlığı ve İnce Ayar Bir İnsan Yaratıcılığı Olarak Kabul Edilebilir mi?</h2>
+
+<p>Prompt yazarlığı ve parametre optimizasyonu, yapay zeka araçlarını yoğun şekilde kullanan yaratıcıların günümüzde en çok savunduğu, ancak hukuk çevrelerinin henüz tam olarak ikna olmadığı yeni nesil bir estetik süreçtir. Bir görsel oluştururken sadece "güzel bir manzara" yazmıyoruz; ışığın geliş açısını, diyafram açıklığını, render motorunu, negatif promptları, ağırlık katsayılarını (weight) ve Fibonacci serisi gibi matematiksel kompozisyon kurallarını titizlikle metne döküyoruz. Hatta istenen sonucu alabilmek için saatlerce yüzlerce farklı varyasyon üretiyor, tohum numaralarıyla oynuyoruz.</p>
+
+<p>Peki, bu zihinsel çaba bir sanatçının tuval başındaki emeğine denk midir? Batı mahkemelerinin şu anki baskın görüşüne göre hayır. Hukuk otoriteleri, prompt hazırlamayı bir fikri ortaya koymak (idea) olarak görüyor; oysa telif hukuku soyut fikirleri değil, o fikrin somut ifade ediliş biçimini (expression) korur. Siz yapay zekaya ne kadar detaylı prompt verirseniz verin, aradaki ifade basamağını algoritma üstlenmektedir. Bir film yapımcısının senariste detaylı bir sahne tasviri anlatıp senaryoyu senariste yazdırması durumunda telifin yapımcıya değil senariste ait olması gibi, prompt yazarı da nihai çizimi bizzat icra etmediği için telif alamamaktadır.</p>
+
+<p>Bununla birlikte Çin'deki Pekin İnternet Mahkemesi'nin 2023 yılı sonunda verdiği karar, gelecekte bu katı yaklaşımın esneyebileceğinin ilk sinyalini verdi. Mahkeme; davacının onlarca prompt kelimesi seçtiğini, negatif filtreler uyguladığını, ışık ve kompozisyon parametrelerini defalarca revize ederek kendi estetik yargısını makineye dayattığını belirterek görsel üzerinde kullanıcı lehine telif hakkı tanıdı. Bu karar, prompt mühendisliğinin gelecekte belirli şartlar altında bir yaratıcılık türü olarak kabul edilebileceğine dair hukuki bir kapı aralamış oldu.</p>
+
+<h2>Eğitim Verileri ve İhlal Davaları: Yapay Zeka Başkalarının Sanatını mı Çalıyor?</h2>
+
+<p>Yapay zeka modellerinin görsel üretim kabiliyetinin ardındaki en büyük hukuki fırtına, bu modellerin eğitilmesinde kullanılan milyarlarca telifli görselin sahiplerinden izin alınmadan internetten taranmış (scraping) olmasıdır. LAION-5B gibi devasa açık veri setleri; DeviantArt, ArtStation, Pinterest ve stok sitelerindeki milyonlarca profesyonel sanatçının eserlerini, fotoğraflarını ve illüstrasyonlarını izinsiz olarak modellerin eğitimi için kullanmıştır. Bu durum, dünya çapında devasa telif ihlali davalarının açılmasına yol açmıştır.</p>
+
+<p>Görsel sanatçıların açtığı <em>Andersen v. Stability AI</em> davası ve ünlü stok görsel devi Getty Images'ın İngiltere ile ABD'de Stability AI aleyhine açtığı çok milyar dolarlık davalar bu mücadelenin merkezinde yer alıyor. Getty Images, yapay zekanın ürettiği bazı görsellerde kendi telifli filigranının (watermark) bozuk da olsa açıkça göründüğünü kanıtlayarak, modelin eserleri doğrudan hafızaya aldığını ve izinsiz çoğalttığını savunuyor. Teknoloji şirketleri ise bu eğitimin insan sanatçıların müzeleri gezip başkalarının tarzından ilham almasına benzediğini iddia ederek "Adil Kullanım" (Fair Use) savunması arkasına sığınıyor.</p>
+
+<p>Bu telif savaşları, Avrupa Birliği'nin kabul ettiği yeni Yapay Zeka Yasası (EU AI Act) ile somut bir regülasyona kavuşmaya başladı. Yeni kurallara göre yapay zeka modelleri geliştiren şirketler, eğitimde kullandıkları tüm telifli veri setlerini şeffaf bir şekilde listelemek ve sanatçıların eserlerinin eğitimde kullanılmasını engellemesine (opt-out mekanizması) olanak tanımak zorundadır. Bu durum, telifli içeriklerle eğitilen modellerin gelecekte ciddi lisanslama ücretleri ödemek zorunda kalacağını gösteriyor.</p>
+
+<h2>Geleceğe Yönelik Öngörüler: İçerik Üreticileri ve Sanatçılar Ne Yapmalı?</h2>
+
+<p>Yapay zeka ve fikri mülkiyet hukuku arasındaki bu sancılı geçiş dönemi, hem dijital üreticiler hem de profesyonel sanatçılar için yepyeni bir stratejik yol haritası çizmeyi zorunlu kılıyor. Şahsen ben de blogumda ve sosyal medya hesaplarımda yapay zeka destekli görseller kullanırken bu hukuki belirsizlikleri daima göz önünde bulunduruyorum. Hukukun teknolojinin hızına yetişmesi zaman alsa da, şimdiden uygulayabileceğimiz belirli güvenlik ve telif protokolleri bulunmaktadır.</p>
+
+<p>Kendi dijital içerik üretim süreçlerinizde hukuki riskleri en aza indirmek ve ürettiğiniz görselleri koruma altına alabilmek için şu adımları izlemenizi öneririm:</p>
+
+<ol>
+  <li><strong>Hibrit Üretim Modelini Benimseyin:</strong> Yapay zekadan aldığınız ham çıktıyı doğrudan kullanmak yerine, üzerinde vektörel çizimler yapın, katmanlar ekleyin ve dijital fırçalarla görseli dönüştürün. Ne kadar çok kişisel insan müdahalesi eklerseniz, eserin telif hakkı korumasına girme olasılığı o kadar artar.</li>
+  <li><strong>İstem ve Süreç Günlüğü Tutun:</strong> Tasarımlarınızda kullandığınız promptları, tohum (seed) numaralarını, ara çizim taslaklarını ve yaptığınız revizyon adımlarını bir kenara kaydedin. İleride bir intihal veya sahiplik tartışması yaşandığında entelektüel katkınızı ispatlayacak en büyük deliliniz bu süreç arşividir.</li>
+  <li><strong>Kullandığınız Aracın Lisans Şartlarını Okuyun:</strong> Ücretsiz veya deneme sürümlerinde üretilen görsellerin ticari hakları genellikle yazılım şirketinde kalır. Projelerinizde ticari hak devri sağlayan ücretli abonelikleri tercih edin ve sözleşmelerdeki telif maddelerini kontrol edin.</li>
+  <li><strong>Yapay Zeka Etiketini Şeffafça Paylaşın:</strong> Tıpkı benim bu yazının başındaki görselde belirttiğim gibi, görselin yapay zeka desteğiyle üretildiğini okurlarınıza ve müşterilerinize dürüstçe açıklayın. Şeffaflık hem arama motorlarının güvenilirlik algısını artırır hem de etik açıdan itibarınızı korur.</li>
+</ol>
+
+<p>Yapay zekanın sunduğu imkânlar muazzam; ancak bir eseri asıl değerli kılan şey, insanın ona kattığı duygu, düşünce ve özgün dokunuştur. Teknolojiyi fırçanızı elinizden alan bir tehdit olarak değil, hayal gücünüzü genişleten güçlü bir asistan olarak konumlandırdığınızda bu yeni dönemin kazananı siz olursunuz.</p>
+
+<h2>Sonuç: Hukuk, Teknoloji ve Yaratıcılığın Yeni Dengesi</h2>
+
+<p>Yapay zeka üretimi görsellerin hukuki durumu, dijital çağın fikri mülkiyet kurallarını baştan yazan devasa bir dönüşüm alanıdır. Kanunlar bugün insan elini ve zihnini mutlak bir koruma kalkanı olarak görmeye devam etse de, teknolojinin sınır tanımaz gelişimi prompt yazarlığından hibrit tasarımlara kadar yepyeni yasal tanımlamaların doğmasını kaçınılmaz kılacaktır. Önümüzdeki yıllarda mahkemelerin vereceği yeni kararlar ve yürürlüğe girecek yasal düzenlemeler, sanatın ne olduğunu ve yaratıcılığın kime ait olduğunu yeniden belirleyecektir. Bu heyecan verici süreçte hem bir içerik üreticisi hem de bir teknoloji meraklısı olarak hukuki gelişmeleri yakından izlemeye, üretmeye ve deneyimlerimi sizlerle paylaşmaya devam edeceğim.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Yapay zeka ile ürettiğim bir görselin telif hakkı doğrudan bana mı ait olur?</h3>
+<p>Mevcut Türk hukuku (FSEK) ve ABD Telif Hakkı Ofisi (USCO) uygulamalarına göre saf bir yapay zeka çıktısının telif hakkı doğrudan kullanıcıya ait olamaz. Telif koruması için eserin insan tarafından yaratılmış olması şarttır; dolayısıyla çıktı üzerinde ciddi bir dönüştürücü insan müdahalesi bulunmadıkça görsel kamu malı sayılır.</p>
+
+<h3>Yapay zeka tarafından üretilen görseller ticari projelerde kullanılabilir ve satılabilir mi?</h3>
+<p>Evet, kullandığınız yapay zeka aracının (Midjourney, DALL-E, Adobe Firefly vb.) kullanıcı sözleşmesinde ticari hak devri bulunuyorsa bu görselleri projelerinizde satabilir, pazarlayabilir veya reklamlarınızda kullanabilirsiniz. Ancak bu görseller kamu malı statüsünde olabileceği için bir başkası aynı görseli sizden kopyalayıp kullandığında ona karşı telif ihlali davası açmanız hukuken çok zordur.</p>
+
+<h3>Bir görselin telif koruması kazanması için ne kadar insan müdahalesi gerekir?</h3>
+<p>Bunun için kesin bir matematiksel oran bulunmamakla birlikte mahkemeler görselin kompozisyonunu, anlamını ve estetik yapısını değiştiren "esaslı ve dönüştürücü bir insan emeği" arar. Çıktı üzerinde renk düzenlemesi, yeni çizim katmanları ekleme veya kolaj yapma gibi özgün sanatçı müdahaleleri telif korumasının kapısını aralayabilir.</p>
+
+<h3>Sanatçılar kendi tarzlarını taklit eden yapay zeka modellerine dava açabilir mi?</h3>
+<p>Fikri mülkiyet hukukunda genel bir "sanat tarzı" veya üslup telif koruması altında değildir; korunan şey somut eserin kendisidir. Ancak yapay zeka şirketi o tarzı taklit edebilmek için sanatçının telifli eserlerini izinsiz tarayıp model eğitiminde kullandıysa, sanatçılar veri madenciliği ve çoğaltma hakkı ihlali gerekçesiyle dava açabilmektedir.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>T.C. Adalet Bakanlığı. <em>5846 Sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)</em>. Resmî Gazete, Sayı: 7981, 1951 (Güncel Mevzuat).</li>
+  <li>United States Copyright Office (USCO). <em>Copyright Registration Guidance: Works Containing Material Generated by Artificial Intelligence</em>. Federal Register, Cilt 88, No. 51, 2023, ss. 16190-16194.</li>
+  <li>U.S. District Court for the District of Columbia. <em>Stephen Thaler v. Shira Perlmutter, Register of Copyrights</em>. Case No. 22-1564 (BAH), Karar Tarihi: 18 Ağustos 2023.</li>
+  <li>European Parliament and Council of the European Union. <em>Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)</em>. Official Journal of the European Union, 2024.</li>
+  <li>Beijing Internet Court. <em>Li v. Liu (AI-generated Image Copyright Infringement Case)</em>. Civil Judgment No. 11279, Pekin, 2023.</li>
+  <li>Ateş, Mustafa. <em>Fikir ve Sanat Eserleri Üzerindeki Hakların Kapsamı ve Korunması</em>. Ankara: Adalet Yayınevi, 2021.</li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Lessig, Lawrence. <em>Serbest Kültür: Büyük Medya Yaratıcılığı ve Kültürü Kilitlemek İçin Teknolojiyi ve Hukuku Nasıl Kullanıyor?</em>. Çeviren: İlkay Bilgiç. İstanbul: Bilgi Üniversitesi Yayınları, 2008.</li>
+  <li>Schwab, Klaus. <em>Dördüncü Sanayi Devrimi</em>. Çeviren: Zülfü Dicleli. İstanbul: Optimist Yayınları, 2016.</li>
+  <li>Gervais, Daniel J. <em>The Machine As Author: Copyright and Artificial Intelligence</em>. Oxford: Oxford University Press, 2024.</li>
+</ul>
         </main>
     </article>
 </body>

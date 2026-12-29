@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>TokenCast: Forecasting Token Consumption During LLM Agent Execution | Yazı Arşivi</title>
+    <meta name="description" content="TokenCast: LLMs&#x27; token tüketim tahmini. Verimli LLM agentleri için token maliyetini tahmin eden yeni bir yöntem. TokenCast, LLM agentlerinin kaynak kullanımını optimize etmek için tasarlanmıştır.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>TokenCast: Forecasting Token Consumption During LLM Agent Execution</h1>
+            <div class="meta">
+                <time>2026-10-01</time>
+                <span class="badge">Article Index</span>
+                
+            </div>
+        </header>
+        <main>
+            <section class="tr-quick-summary" lang="tr" aria-label="Türkçe Hızlı Özet">
+  <div class="tr-quick-summary-head">🇹🇷 Türkçe Hızlı Özet</div>
+  <p><strong>Bu çalışma ne anlatıyor?</strong> Bu çalışma, büyük dil modelleri (LLM) tabanlı agentlerin görevleri yerine getirirken kullandıkları token sayısının tahmin edilebilirliğini araştırıyor. Agentler, araç geri bildirimleri ve ara sonuçlar doğrultusunda adımlarını seçerken, sürekli büyüyen bağlam girdi boyutunu artırır.</p>
+  <p><strong>Neden önemli?</strong> Bu çalışma, LLM agentlerinin verimliliğini artırmak ve kaynak kullanımını optimize etmek için önemlidir. Doğru token tüketimi tahmini, maliyet kontrolü ve performans iyileştirme için kritiktir.</p>
+</section>
+
+<figure class="article-figure">
+  <img src="https://goimg.munib-ozsoy.workers.dev/gurkanozsoycom/article-index/2026/12/tokencast-forecasting-token-consumption-during-llm-agent-execution-1f80.webp" alt="TokenCast: Forecasting Token Consumption During LLM Agent Execution - Technical Figure" loading="lazy" decoding="async">
+  <figcaption>Architectural diagram and empirical setup from arXiv:2609.35760v1.</figcaption>
+</figure>
+
+<h2>Research Context &amp; Problem Statement</h2>
+<p>Large language model (LLM) agents often exhibit significant variability in token consumption when executing the same task. This variability stems from the agent&#x27;s decision-making process, which relies on tool feedback and intermediate results, leading to a constantly growing context size. Predicting the total token consumption before execution is challenging, and existing methods struggle to adapt to the evolving context.</p>
+
+<h2>Core Methodology &amp; Approach</h2>
+<p>TokenCast proposes a novel approach to forecasting token consumption by learning a composable cost representation for each execution segment. It records the consumption of each segment and the context growth it introduces. By composing adjacent segments, TokenCast generates a cumulative estimate that captures the extra input cost incurred due to context re-reading. This method allows for on-the-fly updates as new evidence becomes available, without requiring additional LLM calls.</p>
+
+<h2>Key Findings &amp; Practical Implications</h2>
+<p>TokenCast achieves a mean absolute error reduction of 14.5% compared to the strongest baseline across various task suites and agent models. In offline budget-control replay, TokenCast demonstrates a 21.3% reduction in average token usage compared to a fixed-budget policy. The method&#x27;s accuracy and efficiency make it a valuable tool for optimizing LLM agent resource utilization.</p>
+
+<h2>Original Abstract &amp; Archival Verification</h2>
+<blockquote cite="https://arxiv.org/abs/2609.35760v1">
+  <p>When a large language model (LLM) agent executes the same task, token consumption can vary by over an order of magnitude across runs. The agent chooses its next steps based on tool feedback and intermediate results, while the growing context steadily inflates the input size of every subsequent call. The total consumption of a task is therefore hard to predict before execution and the prediction must be revised as the run unfolds. In this paper, we propose TokenCast, which learns a composable cost representation for each execution segment, recording its own consumption and the context growth it introduces. Composing adjacent segments yields a cumulative estimate that captures the extra input cost incurred when context from earlier segments is re-read by every later call. As execution unfolds, newly observed evidence refreshes the forecast, requiring no additional LLM calls and incurring a mean cumulative prediction time of 32.8 ms per run on SWE-bench Verified. Across 4 task suites and 6 agent models, TokenCast&#x27;s mean absolute error reduction against the strongest comparator averages 14.5% over 96 evaluated combinations. In offline budget-control replay, TokenCast uses 21.3% fewer tokens on average than a fixed-budget policy at matched trace completion. The code is available at https://github.com/DEFENSE-SEU/TokenCast.</p>
+</blockquote>
+<ul>
+  <li><strong>Contributing Researchers:</strong> Chaoqian Ouyang, Ling Yue, Libin Zheng, Huanghui Guo, Shengxiang Xu, YiShu Wang, Ran Li, Jian Yin, Shaowu Pan, Shimin Di</li>
+  <li><strong>Academic Field:</strong> Machine Learning (arXiv API)</li>
+  <li><strong>Publication / Submission Date:</strong> September 28, 2026</li>
+  <li><strong>Permanent Archive Record:</strong> <a href="https://arxiv.org/abs/2609.35760v1" target="_blank" rel="noopener noreferrer">arXiv:2609.35760v1</a></li>
+  <li><strong>Full Document / PDF:</strong> <a href="https://arxiv.org/pdf/2609.35760v1.pdf" target="_blank" rel="noopener noreferrer">Access Official Source</a></li>
+</ul>
+
+<h2>Academic Citation (APA &amp; BibTeX)</h2>
+<p><strong>APA Reference:</strong></p>
+<p>Chaoqian Ouyang, et al. (2026). <em>TokenCast: Forecasting Token Consumption During LLM Agent Execution</em>. arXiv:2609.35760v1. <a href="https://arxiv.org/abs/2609.35760v1" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2609.35760v1</a></p>
+<div class="bibtex-wrap">
+  <div class="bibtex-head"><strong>BibTeX Entry</strong></div>
+  <pre class="bibtex-block"><code class="language-bibtex">@article{arxiv_2609.35760v1,
+  author    = {Chaoqian Ouyang and Ling Yue and Libin Zheng and Huanghui Guo and Shengxiang Xu and YiShu Wang and Ran Li and Jian Yin and Shaowu Pan and Shimin Di},
+  title     = {{TokenCast: Forecasting Token Consumption During LLM Agent Execution}},
+  journal   = {arXiv preprint arXiv:2609.35760v1},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2609.35760v1}
+}</code></pre>
+</div>
+        </main>
+    </article>
+</body>
+</html>

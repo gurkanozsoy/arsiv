@@ -4,40 +4,211 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>(Kozmolojik) gerilimi hafifletmek için teknik denemeler</title>
-    <meta name="description" content="">
+    <title>Kozmolojik gerilimi hafifletmek için teknik denemeler | Yazı Arşivi</title>
+    <meta name="description" content="Hubble gerilimi neden çözülemiyor? SH0ES ve SPT-3G verileriyle test edilen 11 kozmolojik modelin sonuçlarını ve ΛCDM krizini keşfedin.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>(Kozmolojik) gerilimi hafifletmek için teknik denemeler</h1>
-            <div class="meta"><time>2024-04-20</time></div>
+            <h1>Kozmolojik gerilimi hafifletmek için teknik denemeler</h1>
+            <div class="meta">
+                <time>2024-04-20</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Kozmik gözlemlerin ve ölçüm araçlarının baş döndürücü büyümesi ve Genel Görelilik zemininde bazı yeni gelişmeler (özellikle karanlık madde ve karanlık enerji dediğimiz şeylerin “keşfi”) sayesinde, 2000’li yılların başları kozmos, onun kökenleri ve gelecekteki evrimi hakkındaki bilgilerimizin ilerlemesine hiçbir şeyin meydan okuyamayacağı bir dönemdi.</p><p>Ortaya çıkarılacak daha çok şey olduğunun farkında olsak da, gözlemlerimiz, hesaplamalarımız ve teorik çerçeve arasındaki belirgin uyum, evren hakkındaki bilgilerimizin önemli ölçüde ve kesintisiz olarak artacağına işaret ediyordu. Bununla birlikte, giderek daha sofistike hale gelen gözlemler ve hesaplamalar sayesinde, evren anlayışımızda görünüşte küçük bir “aksaklık” ortaya çıkması, mükemmel bir şekilde yağlanmış görünen dişlileri bozabileceğini kanıtladı. İlk başta, daha da hassas hesaplamalar ve ölçümlerle çözülebileceği düşünüldü, ancak durum böyle olmadı. “Kozmolojik gerilim” (ya da Hubble Gerilimi), evrenin genişlemesini tanımlayan Hubble parametresi olarak adlandırılan H0’ı hesapladığımız iki yol arasındaki tutarsızlıktır.</p><p><img loading="lazy" decoding="async" src="https://gurkanozsoy.github.io/arsiv/kozmolojik-gerilimi-hafifletmek-icin-teknik-denemeler/wp-content/uploads/2024/04/technical-trials-for-e-1024x383.jpg" alt="(Kozmolojik) gerilimi hafifletmek için teknik denemeler" width="1024" height="383" class="aligncenter"></p><p>Hubble parametresi iki yol izlenerek hesaplanabilir:</p><p>Yerel olarak tanımlanan, yani bizden çok uzakta olmayan gök cisimlerinin astrofiziksel gözlemleri: farklı mesafelerdeki cisimlerin uzaklaştığı hızı hesaplamak mümkündür. Bu durumda genişleme ve H0, hızlar ve mesafeler karşılaştırılarak hesaplanır. Hesaplamalar, evrenin çok erken dönemlerine kadar uzanan soluk ve son derece uzak bir radyasyon olan kozmik mikrodalga arka plan CMB’den elde edilen verilere dayanmaktadır. Bu mesafeden topladığımız bilgiler evrenin genişleme hızını ve Hubble parametresini hesaplamamızı sağlıyor. Bu iki kaynak, H0 için tam olarak eşit olmasa da çok yakın ve tutarlı değerler sağladı ve o zamanlar iki yöntemin iyi bir uyum gösterdiği görülüyordu. Bingo. “Rakamların birbirini tutmadığını” fark ettiğimizde yıl 2013 civarıydı. Khalife, “Ortaya çıkan tutarsızlık küçük görünebilir, ancak her iki taraftaki hata çubuklarının çok daha küçük hale geldiği göz önüne alındığında, iki ölçüm arasındaki bu ayrım büyük hale geliyor” diye açıklıyor. Aslında H0’ın ilk iki değeri çok kesin değildi ve “hata çubukları” üst üste binecek kadar büyük olduğu için, gelecekteki daha ince ölçümlerin sonunda çakışacağı umudu vardı. “Sonra Planck deneyi ortaya çıktı ve önceki deneylere kıyasla çok küçük hata çubukları verdi” ama yine de tutarsızlık devam etti ve kolay bir çözüm umutlarını suya düşürdü.</p><p>Planck, 2007 yılında CMB’nin daha önce hiç olmadığı kadar ayrıntılı bir görüntüsünü toplamak üzere uzaya fırlatılan bir uydudur. Birkaç yıl sonra açıklanan sonuçlar tutarsızlığın gerçek olduğunu doğruladı ve orta dereceli bir endişe önemli bir krize dönüştü. Kısacası: gözlemlediğimiz evrenin en yeni ve yakın bölümleri, en eski ve en uzak olanlardan farklı bir hikaye anlatıyor ya da daha doğrusu farklı bir fiziğe uyuyor gibi görünüyor ki bu çok düşük bir olasılık. Eğer bu bir ölçüm sorunu değilse, o zaman teoride bir kusur olabilir, diye düşündü birçok kişi. Şu anda kabul edilen teorik model ΛCDM olarak adlandırılmaktadır. ΛCDM büyük ölçüde, Albert Einstein tarafından bir asırdan daha uzun bir süre önce formüle edilen evren hakkındaki en olağanüstü, zarif ve defalarca gözlemsel olarak doğrulanmış teori olan Genel Göreliliğe dayanır ve karanlık maddeyi (soğuk ve yavaş hareket eden olarak yorumlanır) ve kozmolojik bir sabit olarak karanlık enerjiyi hesaba katar.</p><p>Son yıllarda, ΛCDM modeline çeşitli alternatif modeller veya uzantılar önerildi, ancak şimdiye kadar hiçbiri “gerilimi” önemli ölçüde azaltmada ikna edici (hatta bazen önemsiz bir şekilde test edilebilir) olduğunu kanıtlayamadı. Khalife, “Bu çeşitli modelleri test etmek, neyin işe yaradığını ve neyin dışlanabileceğini görmek önemlidir, böylece yolu daraltabilir veya yönelecek yeni yönler bulabiliriz” diye açıklıyor. Yeni makalelerinde o ve meslektaşları, önceki araştırmalara dayanarak bu modellerden 11 tanesini sıralayarak yaratılan teorik ormana bir düzen getirdiler.</p><p>Modeller, SH0ES (Supernova H0 for the Equation of State) işbirliğinden ve SPT-3G’den (Güney Kutbu Teleskobu’nun CMB’yi toplayan yeni yükseltilmiş kamerası) elde edilen en son sonuçlar da dahil olmak üzere, hem yakın hem de uzak evrenden farklı veri setleri üzerinde analitik ve istatistiksel yöntemlerle test edildi. Çalışma Journal of Cosmology and Astroparticle Physics dergisinde yayımlandı. Önceki çalışmalarda uygulanabilir çözümler olarak gösterilen seçilmiş modellerden üçü, bu araştırmanın dikkate aldığı yeni veriler tarafından nihai olarak dışlanmıştır. Öte yandan, diğer üç model hala gerilimi azaltabilecek gibi görünüyor, ancak bu sorunu çözmüyor. Khalife, “Bunların gerilimi istatistiksel olarak anlamlı bir şekilde azaltabileceğini gördük, ancak sadece çok büyük hata çubuklarına sahip oldukları ve yaptıkları tahminler kozmoloji araştırmalarının standartları için çok belirsiz olduğu için” diyor. “Çözmek ve azaltmak arasında bir fark var: bu modeller gerilimi istatistiksel açıdan azaltıyor, ancak çözmüyorlar,” yani hiçbiri tek başına CMB verilerinden büyük bir H0 değeri tahmin etmiyor. Daha genel olarak, test edilen modellerin hiçbiri gerilimi azaltmada bu çalışmada incelenen diğer modellerden daha üstün olmadı. “Khalife sözlerini şöyle sonlandırıyor: “Testimiz sayesinde artık gerilimi çözmek için bakmamamız gereken modellerin hangileri olduğunu biliyoruz ve gelecekte bakabileceğimiz modelleri de biliyoruz.”</p><p>Bu çalışma gelecekte geliştirilecek modeller için bir temel oluşturabilir ve bunları giderek daha kesin verilerle kısıtlayarak evrenimiz için yeni bir model geliştirmeye yaklaşabiliriz.</p><hr><p><strong>Daha fazla bilgi:</strong> Ali Rida Khalife et al, Review of Hubble tension solutions with new SH0ES and SPT-3G data, <i>Journal of Cosmology and Astroparticle Physics</i> (2024). <a rel="nofollow" href="https://dx.doi.org/10.1088/1475-7516/2024/04/059" target="_blank" data-doi="1">DOI: 10.1088/1475-7516/2024/04/059</a>. On <i>arXiv</i>: <a rel="nofollow" href="https://dx.doi.org/10.48550/arxiv.2312.09814" target="_blank" data-doi="1">DOI: 10.48550/arxiv.2312.09814</a></p><p><strong>Resim:</strong> Comparison between CMB data resolution collected by Planck and SPT-3G. Credit: The South Pole telescope: https://pole.uchicago.edu/public/Home.html</p>
+            <p>2000'li yılların başında kozmoloji alanında güçlü bir iyimserlik hakimdi. Gözlem araçlarının hızla gelişmesi, Genel Görelilik zeminindeki yeni bulgularla birleşince karanlık madde ve karanlık enerji gibi kavramlar evren tablosuna yerleşti. Gökbilimciler kozmosun kökenine ve geleceğine dair bilginin kesintisiz biçimde ilerleyeceğini düşünüyordu. Derken evrenin genişleme hızıyla ilgili küçük görünen bir uyumsuzluk ortaya çıktı ve kozmolojik gerilim dönemi başladı.</p>
+
+<h2>Kozmolojik gerilim nedir ve neden krize dönüştü?</h2>
+
+<p>Kozmolojik gerilim, evrenin genişleme hızını gösteren Hubble parametresini (H0) hesaplayan iki temel yöntemin birbiriyle çelişen değerler vermesidir. Bilim dünyasında Hubble gerilimi adıyla da anılan bu ayrılık, başlangıçta sıradan bir ölçüm sapması gibi görünüyordu. Gözlemler, hesaplamalar ve kuramsal çerçeve o güne kadar neredeyse tam bir uyum içinde ilerlemişti. Küçük bir aksaklığın bütün dişlileri bozabileceğini kimse beklemiyordu.</p>
+
+<p>İlk aşamada daha hassas teleskopların ve incelikli hesaplamaların sorunu kendiliğinden kapatacağı umuldu. Ne var ki işler beklendiği gibi gitmedi. 2013 civarında veriler netleştikçe rakamların birbirini tutmadığı açıkça görüldü. Her iki yöntemde ölçüm belirsizliği daraldıkça aradaki makas kapanmak yerine iyice açıldı.</p>
+
+<p>Evrenin yakın ve görece genç bölgeleri bir hız anlatıyor. En uzak ve en eski katmanları ise başka bir hız işaret ediyor. Fizik yasalarının evrenin yaşına göre değişmesi oldukça düşük bir ihtimal. Bu yüzden orta düzeyli bir teknik endişe, kısa sürede modern kozmolojinin en büyük krizlerinden birine dönüştü.</p>
+
+<h2>Hubble parametresi (H0) nasıl ölçülür?</h2>
+
+<p>Kozmologlar H0 değerini yerel evrendeki gök cisimlerini doğrudan gözleyerek ya da erken evrenden ulaşan ışınımı çözümleyerek iki ayrı yoldan hesaplar. Siz de evrenin ne kadar hızlı büyüdüğünü merak ettiğinizde karşınıza bu iki temel yaklaşım çıkar. Her iki yol da sağlam fizik ilkelerine dayanır. Yine de farklı dönemlerin verisini kullandıkları için karşılaştırmalı inceleme gerektirir.</p>
+
+<p>İlk yöntem yerel evrene odaklanır. Gökbilimciler bizden çok uzakta olmayan yıldızları, galaksileri ve süpernovaları gözleyerek farklı mesafelerdeki cisimlerin uzaklaşma hızını saptar. Ardından hız ve mesafe değerlerini karşılaştırıp güncel genişleme hızını yani H0 değerini bulur. SH0ES iş birliği bu yerel yaklaşımın en bilinen öncüleri arasında yer alır.</p>
+
+<p>İkinci yöntem evrenin bebeklik dönemine uzanır. Büyük Patlama sonrası kalan çok soluk ve son derece uzak bir ışınım olan kozmik mikrodalga arka plan (CMB) bu hesabın temelini kurar. Araştırmacılar CMB verilerini standart kozmoloji modeliyle birlikte işleyerek evrenin bugünkü genişleme hızını çıkarır. Eskiden bu iki kaynak birbirine yakın sonuçlar verince yöntemlerin uyumlu çalıştığı varsayılıyordu.</p>
+
+<table>
+<thead>
+<tr>
+<th>Ölçüm yaklaşımı</th>
+<th>Temel veri kaynağı</th>
+<th>Öne çıkan projeler</th>
+<th>İncelenen dönem</th>
+<th>H0 eğilimi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yerel (doğrudan) gözlemler</td>
+<td>Yakın galaksiler, değişken yıldızlar ve Tip Ia süpernovalar</td>
+<td>SH0ES iş birliği</td>
+<td>Geç ve yakın evren</td>
+<td>Daha yüksek genişleme hızı</td>
+</tr>
+<tr>
+<td>Erken evren (dolaylı) çıkarımı</td>
+<td>Kozmik mikrodalga arka plan (CMB) ve baryon akustik salınımları</td>
+<td>Planck uydusu, SPT-3G, SDSS</td>
+<td>Erken ve uzak evren</td>
+<td>Daha düşük genişleme hızı</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Planck uydusu ve hata çubuklarının daralması</h2>
+
+<p>Avrupa Uzay Ajansının 2009 yılında uzaya fırlattığı Planck uydusu, CMB haritasını önceki deneylere kıyasla çok daha yüksek çözünürlükle çıkarınca iki ölçüm arasındaki ayrılık kesinleşti. İlk yıllarda H0 için elde edilen iki değer yeterince keskin değildi. İki sonucun hata çubukları birbiriyle örtüşecek kadar geniş kaldığından araştırmacılar gelecekteki ölçümlerin ortak bir noktada buluşacağını umuyordu.</p>
+
+<p>Planck verileri 2013'te açıklanınca tablo bir anda değişti. Hata çubukları belirgin biçimde küçüldü. Buna karşın yerel ölçümlerle erken evren çıkarımları arasındaki mesafe ortadan kalkmadı. Kolay bir çözüm beklentisi o noktada suya düştü.</p>
+
+<figure>
+<img loading="lazy" decoding="async" src="https://gurkanozsoy.com/wp-content/uploads/2024/04/technical-trials-for-e-1024x383.jpg" alt="Planck ve SPT-3G kozmik mikrodalga arka plan verilerinin çözünürlük karşılaştırması" width="1024" height="383" class="aligncenter">
+<figcaption>Planck ve SPT-3G tarafından toplanan kozmik mikrodalga arka plan (CMB) verilerinin çözünürlük karşılaştırması. Görsel kaynağı: South Pole Telescope.</figcaption>
+</figure>
+
+<p>Araştırmacı Ali Rida Khalife, bu durumun neden ciddiye alınması gerektiğini doğrudan hata payları üzerinden anlatıyor:</p>
+
+<blockquote>
+<p>"Ortaya çıkan tutarsızlık küçük görünebilir ancak her iki taraftaki hata çubuklarının çok daha küçük hale geldiği göz önüne alındığında iki ölçüm arasındaki bu ayrım büyük hale geliyor. Sonra Planck deneyi ortaya çıktı ve önceki deneylere kıyasla çok küçük hata çubukları verdi."</p>
+</blockquote>
+
+<p>İstatistikte hata çubuğu daraldıkça küçük bir sayısal fark bile güçlü bir çelişkiye dönüşür. SH0ES iş birliğinin yeni yerel ölçümleri ile erken evren verileri karşılaştırıldığında aradaki uyuşmazlık yüksek istatistiksel anlamlılık düzeyine ulaşır. Artık mesele yalnızca teleskop kalibrasyonuyla açıklanamayacak kadar büyümüş durumda.</p>
+
+<h2>Standart kozmoloji modeli ΛCDM neden sorgulanıyor?</h2>
+
+<p>Yakın evren ile uzak evrenin farklı genişleme hızlarına işaret etmesi, ölçüm hatası olasılığı zayıfladıkça kuramsal temelde bir eksiklik bulunabileceği düşüncesini öne çıkarıyor. Bugün evreni açıklamak için kabul gören standart çerçeve ΛCDM modeli olarak bilinir. Bu modelin omurgasını Albert Einstein'ın bir asrı aşkın süre önce kurduğu Genel Görelilik kuramı oluşturur.</p>
+
+<p>Genel Görelilik defalarca gözlemsel sınamalardan başarıyla geçmiş zarif bir fizik kuramı. ΛCDM modeli bu temelin üzerine iki ana bileşen ekler. İlki soğuk ve yavaş hareket eden karanlık madde (CDM), ikincisi ise kozmolojik bir sabit biçiminde tanımlanan karanlık enerjidir (Λ). Model bugüne dek evrenin büyük ölçekli yapısını başarıyla açıkladı.</p>
+
+<p>Peki böylesine başarılı bir model neden gerilim karşısında zorlanıyor? Çünkü erken evrenden gelen CMB verilerini bugünkü H0 değerine çevirirken ΛCDM denklemlerini kullanırsınız. Modelin varsayımlarında gözden kaçan bir fiziksel süreç varsa dolaylı yoldan hesaplanan H0 değeri gerçek genişleme hızından sapar. Son yıllarda fizikçilerin ΛCDM modeline onlarca alternatif ve uzantı önermesinin arkasında tam da bu arayış yatar.</p>
+
+<h2>SH0ES ve SPT-3G verileriyle test edilen 11 model ne gösterdi?</h2>
+
+<p>Ali Rida Khalife ve çalışma arkadaşlarının 2024 yılında Journal of Cosmology and Astroparticle Physics dergisinde yayımladığı araştırma, öne sürülen 11 kozmolojik modelin hiçbirinin Hubble gerilimini tek başına çözemediğini ortaya koydu. Yıllar içinde önerilen sayısız alternatif teori, alanda adeta karmaşık bir kuramsal orman yaratmıştı. Ekip bu karmaşaya düzen getirmek için önceki literatürde öne çıkan 11 modeli aynı istatistiksel terazide sınadı.</p>
+
+<p>Çalışmada hem yakın hem de uzak evrenden gelen en güncel veri setleri bir araya getirildi. Araştırmacılar SH0ES iş birliğinin yeni sonuçlarını, Güney Kutbu Teleskobunun CMB gözlemleri için yükseltilmiş kamerası SPT-3G'nin verilerini ve SDSS-DR16 gözlemlerini analitik yöntemlerle birleştirdi. İncelenen 11 model iki ana grupta toplandı:</p>
+
+<ul>
+<li><strong>Beş klasik ΛCDM uzantısı:</strong> Kütleli nötrinolar, uzaysal eğrilik, serbest dolaşan ya da kendi içinde etkileşen göreli kalıntılar ve dinamik karanlık enerji senaryoları.</li>
+<li><strong>Altı erken evren ve ileri model:</strong> Zamanla değişen elektron kütlesi, erken karanlık enerji (EDE), nötrino etkileşimlerini tetikleyen hafif Majoron modelleri ve değişen elektron kütlesiyle uzaysal eğriliği birleştiren yaklaşımlar.</li>
+</ul>
+
+<p>Yeni veriler modele eklendiğinde tablo keskin biçimde ayrıştı. Önceki çalışmalarda umut verici çözümler arasında gösterilen üç model, yeni SH0ES ve SPT-3G verileriyle karşılaşınca kesin olarak dışlandı. Özellikle zamanla değişen elektron kütlesi ve Majoron tabanlı bazı yaklaşımlar yeni gözlemsel sınırları aşamadı. Diğer üç model ise gerilimi istatistiksel olarak bir miktar hafifletse de sorunu çözmekten uzak kaldı.</p>
+
+<table>
+<thead>
+<tr>
+<th>Model sonucu</th>
+<th>Sayı</th>
+<th>Öne çıkan bulgu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kesin olarak dışlanan modeller</td>
+<td>3 model</td>
+<td>Önceki çalışmalarda uygulanabilir görünse de yeni SH0ES ve SPT-3G verileriyle elendi.</td>
+</tr>
+<tr>
+<td>Gerilimi azaltan ama çözmeyen modeller</td>
+<td>3 model</td>
+<td>Geniş hata çubukları sayesinde istatistiksel gerilimi düşürdü ancak kesin bir çözüm üretemedi.</td>
+</tr>
+<tr>
+<td>Diğer incelenen uzantılar</td>
+<td>5 model</td>
+<td>İncelenen diğer adaylara kıyasla belirgin bir üstünlük kuramadı.</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Gerilimi azaltmak ile çözmek arasındaki fark nedir?</h2>
+
+<p>Bir modelin gerilimi azaltması, tahminlerinin aşırı belirsiz kalması yüzünden hata çubuklarının genişleyip iki ölçümün kâğıt üstünde kesişmesi anlamına gelir. Gerilimi çözmek ise çok daha iddialı bir koşul gerektirir. Başarılı bir modelin yerel ölçümlere yaslanmadan tek başına CMB verilerinden yüksek bir H0 değeri öngörmesi beklenir.</p>
+
+<p>Khalife bu ayrımı özellikle vurguluyor. İstatistiksel olarak gerilimi düşüren üç model, kozmoloji araştırmalarının aradığı kesinlik standardını karşılamıyor. Tahmin aralıkları o kadar geniş kalıyor ki verilerle çelişmemeleri yalnızca belirsizliklerinin büyüklüğünden kaynaklanıyor. Test edilen 11 modelin hiçbiri tek başına CMB verilerinden yüksek bir H0 çıkarmayı başaramadı ve hiçbiri ötekilere açık bir üstünlük kuramadı.</p>
+
+<p>İlk bakışta olumsuz gibi duran bu sonuç aslında bilim için değerli bir eleme işlemi. Khalife'nin de belirttiği gibi araştırmacılar artık hangi çıkmaz sokaklara yeniden girmemeleri gerektiğini net biçimde görüyor. Yanlış yolları elemek, fizikçilerin enerjisini gelecekte işe yarayabilecek yeni adaylara yöneltmesini kolaylaştırıyor.</p>
+
+<h2>Sonuç</h2>
+
+<p>Kozmolojik gerilim bugün hâlâ çözülmüş değil. SH0ES ve SPT-3G gibi güncel veri setleriyle yürütülen sistematik sınamalar, mevcut alternatiflerin sınırlarını çıplak biçimde gösterdi. Üç modelin kesin olarak elenmesi ve diğerlerinin kesinlik sınavında geride kalması, sorunun sanıldığından daha köklü olabileceğine işaret ediyor.</p>
+
+<p>Siz de evrenin nasıl genişlediğini izlerken bilimin her zaman kesin bir zaferle değil çoğu kez tutarlı elemelerle ilerlediğini fark edersiniz. Bu çalışma gelecekte geliştirilecek kuramlar için sağlam bir referans zemini kuruyor. Önümüzdeki yıllarda daha hassas teleskoplar devreye girdikçe evrenimizin gerçek modeline bir adım daha yaklaşacağız.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Hubble gerilimi tam olarak ne anlama gelir?</h3>
+<p>Hubble gerilimi, evrenin genişleme hızını temsil eden H0 parametresinin iki farklı yöntemle ölçüldüğünde birbiriyle uyuşmayan sonuçlar vermesidir. Yerel galaksi ve süpernova gözlemleri daha yüksek bir hız gösterirken erken evrendeki CMB verileri daha düşük bir değere işaret eder.</p>
+
+<h3>ΛCDM modeli tamamen geçersiz mi sayılıyor?</h3>
+<p>Hayır, ΛCDM modeli kozmik mikrodalga arka planı ve evrenin büyük ölçekli yapısını hâlâ yüksek başarıyla açıklıyor. Araştırmacılar modeli bütünüyle çöpe atmak yerine H0 uyumsuzluğunu giderebilecek tutarlı bir uzantı ya da eksik fiziksel mekanizma arıyor.</p>
+
+<h3>SPT-3G verileri bu araştırmada neden önem taşıyor?</h3>
+<p>SPT-3G, Güney Kutbu Teleskobunun kozmik mikrodalga arka plan ışınımını çok daha ince ayrıntılarla toplayan yükseltilmiş kamerasıdır. Planck verilerine eklenen bu yüksek çözünürlüklü ölçümler, alternatif modeller üzerindeki kısıtları sıkılaştırıp hangilerinin eleneceğini netleştirir.</p>
+
+<h3>Yeni gözlemler kozmolojik gerilimi yakında çözebilir mi?</h3>
+<p>Daha hassas yer ve uzay gözlemleri ölçüm belirsizliklerini daraltarak sorunun sistematik bir gözlem hatasından mı yoksa yeni bir fizikten mi kaynaklandığını kesinleştirebilir. Şimdilik hiçbir alternatif model tek başına kesin çözüm sunamadığından yeni veri setleri belirleyici rol taşıyor.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+<li>Ali Rida Khalife, Maryam Bahrami Zanjani, Silvia Galli, Sven Günther, Julien Lesgourgues ve Karim Benabed, "Review of Hubble tension solutions with new SH0ES and SPT-3G data", <em>Journal of Cosmology and Astroparticle Physics (JCAP)</em>, 2024. <a rel="nofollow" href="https://dx.doi.org/10.1088/1475-7516/2024/04/059" target="_blank">DOI: 10.1088/1475-7516/2024/04/059</a></li>
+<li>Ali Rida Khalife ve ark., "Review of Hubble tension solutions with new SH0ES and SPT-3G data", <em>arXiv</em> ön baskısı, 2023. <a rel="nofollow" href="https://dx.doi.org/10.48550/arxiv.2312.09814" target="_blank">DOI: 10.48550/arxiv.2312.09814</a></li>
+<li>The South Pole Telescope (SPT-3G) Resmî Proje Sayfası, Chicago Üniversitesi. <a rel="nofollow" href="https://pole.uchicago.edu/public/Home.html" target="_blank">pole.uchicago.edu</a></li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+<li>Avrupa Uzay Ajansı (ESA) Planck görevinin kozmolojik parametre raporları ve CMB haritalama yöntemleri.</li>
+<li>SH0ES iş birliğinin Tip Ia süpernovalar ve Sefeid değişken yıldızlarıyla kurduğu kozmik mesafe merdiveni çalışmaları.</li>
+<li>Erken karanlık enerji (EDE) ve nötrino kütlelerinin kozmik genişleme geçmişi üzerindeki etkilerini inceleyen güncel derlemeler.</li>
+<li>Genel Görelilik kuramından standart ΛCDM kozmolojisine geçişi anlatan temel astrofizik giriş kaynakları.</li>
+</ul>
         </main>
     </article>
 </body>

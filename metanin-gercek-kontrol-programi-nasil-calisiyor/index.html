@@ -4,40 +4,201 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Meta’nın gerçek kontrol programı nasıl çalışıyor?</title>
-    <meta name="description" content="">
+    <title>Meta&#x27;nın gerçek kontrol programı nasıl çalışıyor? | Yazı Arşivi</title>
+    <meta name="description" content="Meta&#x27;nın Facebook, Instagram ve Threads&#x27;teki gerçek kontrol programı nasıl işliyor? IFCN sertifikası, erişim kısıtı ve topluluk notlarına geçiş.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>Meta’nın gerçek kontrol programı nasıl çalışıyor?</h1>
-            <div class="meta"><time>2025-01-11</time></div>
+            <h1>Meta&#x27;nın gerçek kontrol programı nasıl çalışıyor?</h1>
+            <div class="meta">
+                <time>2025-01-11</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>İnternet devi <strong>Meta</strong>‘nın <strong>gerçek kontrol programı</strong>, AFP de dahil olmak üzere medya kuruluşlarının yardımıyla sosyal medya platformları (Facebook, Instagram ve Threads) üzerindeki yanlış bilgileri engellemeyi amaçlıyor. Meta’nın patronu Mark Zuckerberg’in 6 Ocak’ta programı ABD’de durduracağını duyurmasının ardından, programın nasıl çalıştığına dair bir rehber şöyle:</p><p><img loading="lazy" decoding="async" src="https://scx2.b-cdn.net/gfx/news/hires/2024/meta-1.jpg" width="1920" height="1080" alt="Meta'nın gerçek kontrol programı nasıl çalışıyor?" class="aligncenter"></p><p>Meta, 2016’dan bu yana gazetecilere, “üçüncü taraf gerçek kontrol” programı kapsamında platformlarındaki yanlış bilgileri değerlendirme görevini veriyor; şu anda bu program üzerinde 80 medya kuruluşu çalışıyor. Örneğin ABD’de Meta’nın program için AFP, US Today ve uzman gerçek kontrol siteleri Lead Stories ve PolitiFact dahil olmak üzere 10 medya ortağı bulunuyor. Ortaklar, ABD merkezli kar amacı gütmeyen bir medya eğitim ve savunuculuk grubu olan Poynter Enstitüsü tarafından 2015 yılında kurulan Uluslararası Gerçek Kontrol Ağı (IFCN) tarafından sertifikalandırıldı. IFCN tarafından sertifikalandırılabilmek için medya kuruluşlarının editoryal kalite, tarafsızlık ve bağımsızlık standartlarını karşılaması gerekiyor.</p><p>Zuckerberg, gerçek kontrollerini, Elon Musk’ın sahibi olduğu eski Twitter olan rakip platform X’te kullanılanlara benzer, kullanıcı tarafından oluşturulan “topluluk notları” ile değiştireceğini söyledi.</p><p>AFP, bu dillerde yayınlanan yazıların okuyucularına yönelik olarak 26 dilde doğruluk kontrolü makaleleri yayınlıyor. Makalelerde iddiaların neden yanıltıcı olduğu açıklanmakta ve okuyuculara doğru bilgiler verilmektedir. AFP’nin 150 gerçek kontrolcüsü, makalelerine başlarken platformlarda yaygın olarak dolaşan yanıltıcı, potansiyel olarak tehlikeli iddiaları tespit ediyor. Böylece fikirleri veya inançları değil, gerçekleri doğruluyorlar. Bunu, şeffaf bir şekilde kaynaklandırılmış ve çapraz kontrol edilmiş somut delilleri bir araya getirerek yapıyorlar. Soruşturmalarının adımlarını açıklıyorlar ve mümkün olan yerlerde kaynaklarına ait web bağlantıları yayınlıyorlar. Doğruluk kontrolü makalesi üreten medya kuruluşu, bunu kendi web sitesinde yayınlıyor. İngilizce yayınlanan AFP gerçeklik kontrolleri için bu site <strong>factcheck.afp.com</strong>‘dur.</p><h3>Meta gerçek kontrollerini nasıl kullanır?</h3><p>Çevrimiçi ortamda dolaşan bir iddiaya ilişkin doğruluk kontrolü yapmak için medya kuruluşu, makalesinin web adresini Meta tarafından sağlanan bir arayüze girer. Bu arayüz, makaleyi yanlış veya yanıltıcı bilgi içeren sosyal medya gönderisiyle ilişkilendirir. Bu durum, yanıltıcı gönderinin sosyal platformda daha az görüntülenmesine ve gönderinin yanında “yanlış” veya “yanıltıcı” gibi bir derecelendirmenin görünmesine neden olur. Gönderi platformdan kaldırılmıyor; bunun yerine, gönderinin altında, doğrulanmış bilgiye yönlendiren, doğrulama makalesine giden bir bağlantı görünüyor. Yanıltıcı gönderiyi paylaşan kullanıcılar, kendilerine gerçek kontrol makalesine giden bir bağlantı sağlayan bir bildirim alırlar. Gönderinin yazarı gönderiyi düzeltirse, derecelendirme kaldırılır ve gönderinin kaç kullanıcı tarafından görülebileceğine ilişkin kısıtlama kaldırılır.</p><h3>Gerçek kontrol makalelerinin ücreti ne zaman ödenir?</h3><p>Meta, yanıltıcı gönderilere bağlantı verilen makalelerin yayınlanması için medya kuruluşlarına ödeme yapıyor. Medya kuruluşları, Meta platformlarında dolaşmayan yanlış bilgilerle ilgili olanlar da dahil olmak üzere, diledikleri her konuda makale yazabilirler. Ancak Meta, yalnızca kendi platformlarındaki belirli gönderilere bağlantısı olan makaleler için ödeme yapıyor. Meta, siyasi figürlerin paylaşımlarına puanlama yapmaz veya doğruluk kontrolü yapmaz. Bu, medya kuruluşlarının bu tür gönderiler hakkında makaleler yayınlamasını engellemez – AFP’nin düzenli olarak yaptığı gibi. Ancak bu makaleler için Meta’dan ödeme almazlar.</p><p>Gerçek kontrolcüleri Meta’nın içerik moderatörleriyle karıştırılmamalıdır. Moderatörler, örneğin pornografi veya ırkçı içerik barındıran, terörizmi veya şiddeti teşvik eden paylaşımlar gibi bir platformun kurallarını ihlal eden paylaşımları kaldırır.</p><hr><p><strong>Kaynak:</strong> AFP</p>
+            <p>Meta'nın Facebook, Instagram ve Threads üzerinde yürüttüğü gerçek kontrol programı, bağımsız medya kuruluşlarıyla iş birliği yaparak yanıltıcı içeriklerin yayılmasını yavaşlatır. Sistem, sosyal medyada hızla dolaşıma giren yanlış iddiaları tespit edip kullanıcılara doğrulanmış bilgi ulaştırma sorununu çözer. Meta'nın patronu Mark Zuckerberg'in 6 Ocak'ta programı ABD'de durduracağını açıklamasının ardından bu mekanizmanın nasıl işlediğini bilmek her zamankinden fazla önem taşıyor.</p>
+<p><img loading="lazy" decoding="async" src="https://scx2.b-cdn.net/gfx/news/hires/2024/meta-1.jpg" width="1920" height="1080" alt="Meta'nın gerçek kontrol programı nasıl çalışıyor?" class="aligncenter"></p>
+
+<h2>Meta'nın gerçek kontrol programı nedir ve hangi sorunu çözer?</h2>
+<p>Meta, 2016'dan bu yana üçüncü taraf gerçek kontrol programı aracılığıyla platformlarındaki yanlış bilgileri bağımsız gazetecilere değerlendirtiyor. Akışınızda karşılaştığınız şüpheli bir haberin ya da görselin doğruluk durumunu bu yapı denetliyor. Programda dünya genelinde 80 medya kuruluşu görev alıyor.</p>
+<p>ABD özelinde Agence France-Presse (AFP), USA Today, Lead Stories ve PolitiFact dahil 10 medya ortağı bulunuyor. Bu ortaklık ağı, tek bir şirketin tek başına doğruluk hakemi olmasının önüne geçmeyi hedefliyor. Zuckerberg'in 6 Ocak tarihli duyurusu ise ABD'de bu modelin sonunu işaret ediyor.</p>
+<p>Zuckerberg, ABD'deki üçüncü taraf doğrulama sürecini durdurup yerine topluluk notları modelini getireceğini açıkladı. Elon Musk'ın yönettiği eski Twitter olan X platformunda kullanılan bu yöntem, denetimi uzman kuruluşlardan kullanıcı topluluğuna devrediyor. Değişimin diğer ülkelerdeki kapsamı ve uygulama takvimi için Meta'nın resmî şeffaflık duyurularını takip etmeniz gerekiyor.</p>
+
+<h2>IFCN sertifikası ve medya ortaklığı gereksinimleri nelerdir?</h2>
+<p>Meta'nın doğrulama ağına katılmak isteyen her medya kuruluşu, Uluslararası Gerçek Kontrol Ağı (IFCN) tarafından verilen sertifikayı almak zorunda. ABD merkezli kâr amacı gütmeyen medya eğitim ve savunuculuk kuruluşu Poynter Enstitüsü, IFCN'yi 2015'te kurdu. Kurum, programa dahil olan haber merkezlerinin belirli mesleki ölçütlere uymasını şart koşuyor.</p>
+<p>Bir kuruluşun IFCN sertifikası alabilmesi için şu temel ilkeleri karşılaması bekleniyor:</p>
+<ul>
+<li><strong>Editoryal kalite:</strong> İncelenen iddiaların açık, anlaşılır ve doğrulanabilir yöntemlerle araştırılması.</li>
+<li><strong>Tarafsızlık:</strong> Siyasi ya da ideolojik ayrım gözetmeden tüm iddialara aynı doğrulama standartlarının uygulanması.</li>
+<li><strong>Bağımsızlık:</strong> Haber merkezlerinin finansman, yönetim ve yayın kararlarında dış baskılardan arınmış biçimde çalışması.</li>
+<li><strong>Kaynak şeffaflığı:</strong> Ulaşılan bulguların okurların da kontrol edebileceği açık bağlantılarla desteklenmesi.</li>
+</ul>
+<p>Programın küresel ortaklarından AFP, bu ilkeler doğrultusunda 26 dilde doğruluk kontrolü makalesi yayımlıyor. Kurum bünyesindeki 150 gerçek kontrolcüsü, platformlarda yaygınlaşan yanıltıcı ve potansiyel olarak tehlikeli iddiaları ayıklıyor. Gazeteciler kişisel fikirleri ya da inançları değil, yalnızca kanıtlanabilir olguları inceliyor.</p>
+<p>Araştırma sürecinde çapraz kontrol edilmiş somut deliller bir araya getiriliyor. Muhabirler izledikleri inceleme adımlarını tek tek yazıp mümkün olan her noktada birincil kaynakların web adreslerini paylaşıyor. Hazırlanan her inceleme ilgili kuruluşun sitesinde yayımlanıyor. AFP'nin İngilizce doğrulama içerikleri <code>factcheck.afp.com</code> adresinde okurlara açılıyor.</p>
+
+<h2>Gerçek kontrolü teknik olarak nasıl işler?</h2>
+<p>Doğrulama süreci, bağımsız bir medya kuruluşunun kendi sitesinde yayımladığı inceleme makalesinin web adresini Meta'nın özel arayüzüne girmesiyle tetiklenir. Bu arayüz, yayımlanan makaleyi Facebook, Instagram ya da Threads üzerindeki ilgili gönderiyle eşleştirir. Eşleştirme tamamlandığında platformun dağıtım algoritması ve arayüz katmanı otomatik tepki verir.</p>
+<p>Bir gönderinin incelenip etiketlenmesine kadar geçen teknik akış şu sırayı izler:</p>
+<ol>
+<li><strong>İddia tespiti:</strong> Medya ortağı, Meta platformlarında hızla yayılan yanıltıcı ve riskli gönderileri belirler.</li>
+<li><strong>Kanıt toplama:</strong> Gazeteciler birincil kaynakları çapraz kontrol edip iddianın neden hatalı olduğunu belgeler.</li>
+<li><strong>Yayımlama:</strong> Doğrulama makalesi, medya kuruluşunun kendi web sitesinde (örneğin <code>factcheck.afp.com</code>) yayına alınır.</li>
+<li><strong>Arayüz eşleştirmesi:</strong> Editör, makalenin URL'sini Meta'nın sunduğu doğrulama arayüzüne girerek ilgili sosyal medya gönderisine bağlar.</li>
+<li><strong>Etiketleme ve erişim kısıtı:</strong> Gönderinin yanında <code>yanlış</code> ya da <code>yanıltıcı</code> derecelendirmesi görünür. Algoritma gönderinin akışlardaki görünürlüğünü düşürür.</li>
+<li><strong>Bildirim ve düzeltme:</strong> Yanıltıcı içeriği paylaşan kullanıcılara doğrulama makalesinin bağlantısını içeren bildirim gider. Gönderi sahibi içeriği düzeltirse derecelendirme ve erişim kısıtı kalkar.</li>
+</ol>
+<p>Meta'nın dahili arayüzü, ortak kuruluşların girdiği bağlantıları ve derecelendirme bilgisini gönderi kimliğiyle ilişkilendiren yapısal bir kayıt mantığıyla çalışır. Aşağıdaki kavramsal JSON örneği, sistemin gönderiyle doğrulama makalesi arasında kurduğu temel veri ilişkisini gösteriyor (resmî bir API şeması değil, işleyişi özetleyen temsili bir yapı):</p>
+<pre><code class="language-json">{
+  "platform": "facebook",
+  "post_id": "ornek_gonderi_kimligi",
+  "partner_org": "AFP",
+  "fact_check_url": "https://factcheck.afp.com/ornek-dogrulama-makalesi",
+  "rating": "yanıltıcı",
+  "actions": {
+    "remove_post": false,
+    "reduce_distribution": true,
+    "attach_context_link": true,
+    "notify_sharers": true
+  },
+  "author_corrected": false
+}</code></pre>
+<p>Bu akışta en kritik ayrıntı, işaretlenen gönderinin platformdan silinmemesidir. İçerik yayında kalır. Altına eklenen bağlantı sizi doğrudan doğrulama makalesine yönlendirir. Böylece hem gönderiyi gören kullanıcılar bağlamı okur hem de içeriği daha önce paylaşmış kişiler bildirim sayesinde hatayı fark eder.</p>
+
+<h2>Üçüncü taraf kontrolü, topluluk notları ve içerik moderasyonu karşılaştırması</h2>
+<p>Sosyal medya kullanıcıları sık sık gerçek kontrolcülerle içerik moderatörlerini aynı kefeye koyuyor. İki mekanizma tamamen farklı kurallara ve yaptırımlara dayanıyor. Zuckerberg'in ABD için duyurduğu topluluk notları ise bu tabloya üçüncü bir yaklaşım ekliyor.</p>
+<p>Üç modelin işleyiş farklarını aşağıdaki tabloda yan yana görebilirsiniz:</p>
+<table>
+<thead>
+<tr>
+<th>Kriter</th>
+<th>Üçüncü taraf gerçek kontrolü</th>
+<th>Topluluk notları</th>
+<th>İçerik moderasyonu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kim yürütür?</td>
+<td>IFCN sertifikalı 80 bağımsız medya kuruluşu</td>
+<td>Platformdaki kayıtlı kullanıcılar</td>
+<td>Meta'nın kendi içerik moderatörleri ve otomatik sistemleri</td>
+</tr>
+<tr>
+<td>Temel amaç</td>
+<td>Yaygın yanlış ve yanıltıcı iddialara kanıtlı bağlam eklemek</td>
+<td>Kullanıcı katkısıyla gönderilere açıklayıcı notlar eklemek</td>
+<td>Platform kurallarını ihlal eden zararlı içerikleri temizlemek</td>
+</tr>
+<tr>
+<td>Gönderiye yapılan işlem</td>
+<td>Gönderi kalır, erişimi düşer, etiket ve makale bağlantısı eklenir</td>
+<td>Gönderi kalır, kullanıcıların onayladığı bağlam notu görünür</td>
+<td>İçerik doğrudan platformdan kaldırılır</td>
+</tr>
+<tr>
+<td>Kapsam dışı alanlar</td>
+<td>Kişisel görüşler, inançlar ve Meta sisteminde siyasi figürlerin paylaşımları</td>
+<td>Topluluk uzlaşısına ulaşmayan öznel tartışmalar</td>
+<td>Kuralları ihlal etmeyen sıradan bilgi hataları</td>
+</tr>
+<tr>
+<td>Geri dönüş mekanizması</td>
+<td>Yazar gönderiyi düzeltince etiket ve erişim kısıtı kalkar</td>
+<td>Topluluk oylaması değiştikçe not güncellenir ya da gizlenir</td>
+<td>Kullanıcı itiraz süreciyle karar yeniden incelenir</td>
+</tr>
+</tbody>
+</table>
+<p>Moderatörler pornografi, ırkçı söylem, terör propagandası ya da şiddet teşviki barındıran gönderileri siler. Gerçek kontrolcülerin böyle bir silme yetkisi yoktur. Onlar yalnızca kamuya açık iddiaları araştırıp okura kanıt sunar.</p>
+
+<h2>Ödeme modeli ve siyasi içerik istisnası nasıl işler?</h2>
+<p>Meta, yalnızca kendi platformlarındaki belirli gönderilerle eşleştirilen doğrulama makaleleri için medya kuruluşlarına ödeme yapıyor. Bir haber merkezi, Facebook, Instagram ya da Threads'te dolaşmayan bir yanlış bilgi hakkında dilediği gibi inceleme yayımlayabilir. Meta bu tür bağımsız yazılar için herhangi bir ücret ödemez.</p>
+<p>Programın en çok tartışılan sınırlarından biri siyasi figürlerin paylaşımlarına uygulanan istisnadır. Meta, siyasetçilerin gönderilerine doğruluk puanı vermez ve bunları arayüz üzerinden erişim kısıtına sokmaz. Bu kural, medya ortaklarının siyasetçilerin iddialarını incelemesine engel olmaz.</p>
+<p>AFP gibi kuruluşlar, siyasi figürlerin açıklamalarını düzenli olarak doğrulayıp kendi sitelerinde yayımlıyor. Bu makaleler Meta platformlarındaki gönderilere bağlanmadığı için kurumlar söz konusu içeriklerden Meta kaynaklı ödeme almıyor. Dolayısıyla akışınızda bir siyasetçinin paylaşımında uyarı etiketi görmemeniz, o bilginin doğrulandığı anlamına gelmez.</p>
+
+<h2>Yaygın kavram yanılgıları, güvenlik ve bilgi kirliliği riskleri</h2>
+<p>Sosyal medyada doğrulama mekanizmalarının sınırlarını yanlış anlamak, kullanıcıları hem bilgi kirliliğine hem de dolandırıcılık amaçlı sahte içeriklere karşı savunmasız bırakır. Özellikle ABD'de üçüncü taraf programın durdurulmasıyla platform içi uyarı işaretlerinin biçimi değişirken, gördüğünüz her iddiayı kendi süzgecinizden geçirmeniz gerekir.</p>
+<blockquote>
+<p><strong>Uyarı:</strong> Bir gönderide "yanlış" ya da "yanıltıcı" etiketi bulunmaması, içeriğin doğru olduğunu kanıtlamaz. Etiketleme yalnızca incelenmiş ve eşleştirilmiş paylaşımlarda görünür. Özellikle sağlık, finans ya da acil durum iddialarını birincil kaynaklardan teyit etmeden paylaşmayın ve bilinmeyen bağlantılara tıklamayın.</p>
+</blockquote>
+<p>Kullanıcıların en sık düştüğü yanılgılar ve bunlara karşı alabileceğiniz pratik önlemler şöyle sıralanır:</p>
+<ul>
+<li><strong>"Gerçek kontrolcü gönderimi sildi" yanılgısı:</strong> Gönderiniz tamamen kaldırıldıysa bu işlemi doğrulama kuruluşları değil, platform kurallarını uygulayan içerik moderasyonu yapmıştır. İtirazınızı Meta'nın topluluk standartları destek akışından yürütmelisiniz.</li>
+<li><strong>"Etiket kalıcıdır" düşüncesi:</strong> Paylaştığınız bir içerik yanıltıcı olarak işaretlendiyse gönderiyi doğru bilgiyle güncelleyebilirsiniz. Düzeltme onaylandığında derecelendirme ve erişim kısıtı kalkar.</li>
+<li><strong>"Siyasetçilerin paylaşımları da denetleniyor" beklentisi:</strong> Siyasi figürlerin gönderileri Meta'nın puanlama sistemi dışında kalır. Bu tür iddiaları kontrol etmek için <code>factcheck.afp.com</code> gibi bağımsız doğrulama arşivlerine doğrudan bakabilirsiniz.</li>
+<li><strong>"Tek bir bildirim yeterlidir" hatası:</strong> Daha önce paylaştığınız bir gönderi için doğrulama bildirimi aldığınızda yalnızca bildirimi kapatmak yerine bağlantıyı açıp kanıtları inceleyin. Gerekirse paylaşımınızı güncelleyip takipçilerinizi yanlış yönlendirmekten kaçının.</li>
+</ul>
+
+<h2>Sonuç</h2>
+<p>Meta'nın 2016'da başlattığı üçüncü taraf gerçek kontrol programı, 80 medya kuruluşu ve IFCN standartlarıyla sosyal medyada yanlış bilginin yayılma hızını düşürmeye odaklanan bir sistem kurdu. Gönderileri silmek yerine erişimi azaltan ve altına doğrulanmış makale bağlantısı ekleyen bu yapı, moderasyondan ayrılan bir şeffaflık katmanı sundu.</p>
+<p>Mark Zuckerberg'in 6 Ocak'ta ABD için duyurduğu topluluk notları geçişi, platformların bilgi doğrulama sorumluluğunu nasıl paylaştığı konusunda yeni bir dönem açıyor. Hangi model yürürlükte olursa olsun, karşılaştığınız iddiaların birincil kaynaklarını kontrol etmek ve doğrulama etiketlerinin sınırlarını bilmek dijital okuryazarlığınızın en güçlü koruma kalkanı olarak kalacak.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+<h3>Meta'nın gerçek kontrol programı hangi platformları kapsıyor?</h3>
+<p>Program Meta'nın Facebook, Instagram ve Threads platformlarında dolaşan yanıltıcı içerikleri kapsıyor. Mark Zuckerberg'in 6 Ocak'taki duyurusu ABD'deki uygulamanın durdurulup topluluk notlarına geçileceğini bildiriyor.</p>
+
+<h3>Yanlış olarak işaretlenen bir gönderi siliniyor mu?</h3>
+<p>Hayır, gerçek kontrol programı gönderileri platformdan kaldırmıyor. İçeriğin akışlardaki görünürlüğü azaltılıyor ve gönderinin altına doğrulama makalesine giden bir bağlantı ekleniyor.</p>
+
+<h3>Gerçek kontrolcüleri ile içerik moderatörleri arasındaki fark nedir?</h3>
+<p>İçerik moderatörleri pornografi, ırkçı içerik, terörizm ya da şiddet teşviki gibi kural ihlallerini tespit edip gönderileri siler. Gerçek kontrolcüleri ise yalnızca olgusal iddiaları araştırıp kanıtlı doğrulama makaleleri yayımlar.</p>
+
+<h3>Gönderime eklenen yanıltıcı etiketi kaldırılabilir mi?</h3>
+<p>Evet, gönderinin yazarı içeriği doğru bilgilerle düzelttiğinde sistemdeki derecelendirme kalkar. Düzeltmeyle birlikte gönderinin kaç kişiye gösterileceğine dair erişim kısıtı da sona erer.</p>
+
+<h3>Meta siyasi figürlerin paylaşımlarını doğrulama programına dahil ediyor mu?</h3>
+<p>Hayır, Meta siyasi figürlerin paylaşımlarına puanlama yapmaz ve bu içerikler için medya ortaklarına ödeme vermez. AFP gibi bağımsız kuruluşlar yine de bu iddiaları kendi sitelerinde araştırıp yayımlayabilir.</p>
+
+<h2>Kaynaklar</h2>
+<ul>
+<li>AFP (Agence France-Presse) haber metni ve doğrulama rehberi.</li>
+<li>Meta Şeffaflık Merkezi - Doğruluk Kontrolü Nasıl Çalışır: <a href="https://transparency.meta.com/features/how-fact-checking-works/" target="_blank" rel="noopener noreferrer">transparency.meta.com/features/how-fact-checking-works/</a></li>
+<li>Poynter Enstitüsü ve Uluslararası Gerçek Kontrol Ağı (IFCN): <a href="https://www.poynter.org" target="_blank" rel="noopener noreferrer">poynter.org</a></li>
+<li>AFP Fact Check: <a href="https://factcheck.afp.com" target="_blank" rel="noopener noreferrer">factcheck.afp.com</a></li>
+</ul>
+
+<h2>İleri Okuma</h2>
+<ul>
+<li><a href="https://transparency.meta.com" target="_blank" rel="noopener noreferrer">Meta Şeffaflık Merkezi</a>: Platform politikaları, içerik moderasyonu ilkeleri ve güncel politika duyuruları.</li>
+<li><a href="https://factcheck.afp.com" target="_blank" rel="noopener noreferrer">AFP Fact Check Arşivi</a>: Farklı dillerde yayımlanan güncel doğruluk kontrolü incelemeleri ve kanıt yöntemleri.</li>
+<li><a href="https://www.poynter.org" target="_blank" rel="noopener noreferrer">Poynter Enstitüsü</a>: IFCN ilkeleri, gazetecilik etiği ve doğrulama standartları üzerine resmî kaynaklar.</li>
+</ul>
         </main>
     </article>
 </body>

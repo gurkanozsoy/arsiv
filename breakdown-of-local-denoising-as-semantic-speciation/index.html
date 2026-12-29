@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Breakdown of Local Denoising as Semantic Speciation | Yazı Arşivi</title>
+    <meta name="description" content="Bu araştırma, üretim modellerindeki türlenme ve yerel olmayanlık pencereleri arasındaki ilişkiyi inceliyor. Anlamsal bilgi dağılımı üzerinden bu iki pencerenin nasıl birbirine bağlı olduğunu keşfediyor.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>Breakdown of Local Denoising as Semantic Speciation</h1>
+            <div class="meta">
+                <time>2026-10-01</time>
+                <span class="badge">Article Index</span>
+                
+            </div>
+        </header>
+        <main>
+            <section class="tr-quick-summary" lang="tr" aria-label="Türkçe Hızlı Özet">
+  <div class="tr-quick-summary-head">🇹🇷 Türkçe Hızlı Özet</div>
+  <p><strong>Bu çalışma ne anlatıyor?</strong> Bu çalışma, üretim modelleri içindeki iki farklı zaman dilimi arasındaki ilişkiyi inceliyor: örneklerin bir anlam sınıfına bağlandığı &#x27;türlenme&#x27; penceresi ve yerel bağlamın yetersiz kaldığı &#x27;yerel olmayanlık&#x27; penceresi. Araştırma, bu iki pencerenin nasıl birbirine bağlı olduğunu ve anlamsal bilgi dağılımı üzerinden nasıl açıklanabileceğini araştırıyor.</p>
+  <p><strong>Neden önemli?</strong> Bu çalışma, üretim modellerinin nasıl çalıştığını anlamamıza yardımcı olur ve bu modellerin daha akıcı ve anlamlı metinler üretme yeteneklerini geliştirmek için önemli bilgiler sağlar.</p>
+</section>
+
+<figure class="article-figure">
+  <img src="https://goimg.munib-ozsoy.workers.dev/gurkanozsoycom/article-index/2026/12/breakdown-of-local-denoising-as-semantic-speciation-930d.webp" alt="Breakdown of Local Denoising as Semantic Speciation - Technical Figure" loading="lazy" decoding="async">
+  <figcaption>Architectural diagram and empirical setup from arXiv:2609.38176v1.</figcaption>
+</figure>
+
+<h2>Research Context &amp; Problem Statement</h2>
+<p>Generative models exhibit distinct temporal patterns: a speciation window where samples commit to a semantic class, and a nonlocality window where local context becomes insufficient. Despite their apparent separation, these windows often occur concurrently in advanced models. This study investigates the relationship between these windows by analyzing the spatial distribution of semantic information.</p>
+
+<h2>Core Methodology &amp; Approach</h2>
+<p>Under a &#x27;common cause&#x27; hypothesis, the researchers prove that the nonlocality window must lie within the speciation window. This hypothesis posits that semantic labels explain a fraction of correlations between distant tokens, a common characteristic in real datasets. They further explore conditions under which both windows converge into a single point as system size increases, defining a &#x27;phase transition&#x27;, and verify this behavior analytically using Gaussian mixtures.</p>
+
+<h2>Key Findings &amp; Practical Implications</h2>
+<p>The study identifies conditions where semantic information explains the concurrence of speciation and nonlocality, bridging two perspectives on semantic structure emergence in generative modeling. This work provides insights into the interplay between local and global context in language generation and contributes to a deeper understanding of how semantic meaning is represented and processed in these models.</p>
+
+<h2>Original Abstract &amp; Archival Verification</h2>
+<blockquote cite="https://arxiv.org/abs/2609.38176v1">
+  <p>The dynamics of generative models exhibit two apparently distinct temporal windows: a speciation window, in which a sample commits to a semantic class, and a nonlocality window, in which local context windows become insufficient for generation. Motivated by evidence of their near-concurrence in a variety of frontier models, we investigate their relationship through the spatial distribution of semantic information. Under a &quot;common cause&quot; hypothesis, we prove that the nonlocality window must lie in the speciation window. This hypothesis postulates that semantic labels explain a fraction of the correlations between distant tokens, a condition that is natural for many real datasets. We further give conditions under which both windows shrink to a single limiting time as system size grows, defining a &quot;phase transition&quot;, and verify this behavior analytically in Gaussian mixtures. Together, these results identify conditions under which semantic information explains the concurrence of speciation and nonlocality, connecting two complementary perspectives on the emergence of semantic structure in generative modeling.</p>
+</blockquote>
+<ul>
+  <li><strong>Contributing Researchers:</strong> Guangkuo Liu, Mert Okyay, Yifan F. Zhang, Fangjun Hu, Rahul Nandkishore, Xun Gao</li>
+  <li><strong>Academic Field:</strong> Machine Learning (arXiv API)</li>
+  <li><strong>Publication / Submission Date:</strong> September 29, 2026</li>
+  <li><strong>Permanent Archive Record:</strong> <a href="https://arxiv.org/abs/2609.38176v1" target="_blank" rel="noopener noreferrer">arXiv:2609.38176v1</a></li>
+  <li><strong>Full Document / PDF:</strong> <a href="https://arxiv.org/pdf/2609.38176v1.pdf" target="_blank" rel="noopener noreferrer">Access Official Source</a></li>
+</ul>
+
+<h2>Academic Citation (APA &amp; BibTeX)</h2>
+<p><strong>APA Reference:</strong></p>
+<p>Guangkuo Liu, et al. (2026). <em>Breakdown of Local Denoising as Semantic Speciation</em>. arXiv:2609.38176v1. <a href="https://arxiv.org/abs/2609.38176v1" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2609.38176v1</a></p>
+<div class="bibtex-wrap">
+  <div class="bibtex-head"><strong>BibTeX Entry</strong></div>
+  <pre class="bibtex-block"><code class="language-bibtex">@article{arxiv_2609_38176v1,
+  author    = {Guangkuo Liu and Mert Okyay and Yifan F. Zhang and Fangjun Hu and Rahul Nandkishore and Xun Gao},
+  title     = {{Breakdown of Local Denoising as Semantic Speciation}},
+  journal   = {arXiv preprint arXiv:2609.38176v1},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2609.38176v1}
+}</code></pre>
+</div>
+        </main>
+    </article>
+</body>
+</html>

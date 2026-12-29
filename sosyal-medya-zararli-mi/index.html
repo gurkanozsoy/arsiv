@@ -4,40 +4,212 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Sosyal Medya Zararlı Mı?</title>
-    <meta name="description" content="">
+    <title>Sosyal Medya Zararlı Mı? | Yazı Arşivi</title>
+    <meta name="description" content="Sosyal medya ruh sağlığını, gizliliği ve günlük yaşamı nasıl etkiler? Akademik araştırmalar ışığında riskler, faydalar ve bilinçli kullanım rehberi.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
             <h1>Sosyal Medya Zararlı Mı?</h1>
-            <div class="meta"><time>2024-02-28</time></div>
+            <div class="meta">
+                <time>2024-02-28</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Daha evvel <a href="https://gurkanozsoy.github.io/arsiv/gunluk/sosyal-medya-hesaplarinizi-kapatmaniz-icin-10-neden/">Sosyal Medya Hesaplarınızı Kapatmanız İçin 10 Neden</a> isimli bir yazı yazmıştım. Başlıktaki sorunun cevabına gelince…</p><p>Sosyal medya, kullanıcılar üzerinde hem olumlu hem de olumsuz etkilere sahip olabilir. Araştırmalar, sosyal medyanın bireyler, topluluklar, firmalar ve hatta toplum genelinde büyük riskler taşıdığını göstermektedir. Olumsuz yönleri arasında <strong>siber zorbalık</strong>, <strong>bağımlılık</strong>, trolleme, çevrimiçi cadı avları, sahte haberler ve gizlilik ihlalleri bulunmaktadır <a rel="nofollow" href="https://consensus.app/papers/media-understanding-side-media-baccarella/e1d3874b62665bf8a48c34f7b260be4d/?utm_source=chatgpt" target="_new">(Baccarella, Wagner, Kietzmann, & McCarthy, 2018)</a>. Ayrıca, <strong>sosyal medya</strong> kullanımının bireylerin zihinsel sağlığı üzerinde olumsuz etkileri olabileceği, bağımlılık ve özsaygı düşüklüğü gibi sorunlara yol açabileceği belirtilmektedir <a rel="nofollow" href="https://consensus.app/papers/media-impact-individuals-society-ye/758d62a1541354558190f1338b3da304/?utm_source=chatgpt" target="_new">(Ye, 2023)</a>.</p><p>Bazı çalışmalar sosyal medya kullanımının genç yetişkinler arasında zihinsel sağlık sorunlarına bağlı olmadığını, ancak belirli davranışların (örneğin, belirsiz ancak dikkat çekici gönderiler yapma) ciddi sorunların bir uyarı işareti olabileceğini öne sürmektedir <a rel="nofollow" href="https://consensus.app/papers/media-mental-health-among-young-adults-berryman/fd191180570956b197945782754a7f6b/?utm_source=chatgpt" target="_new">(Berryman, Ferguson, & Negy, 2018)</a>. Bununla birlikte, sosyal medya kullanıcıları arasında <strong>gizlilik kaygıları</strong> da önemli bir endişe kaynağıdır, özellikle ciddi zihinsel rahatsızlıkları olan bireyler için <a rel="nofollow" href="https://consensus.app/papers/risks-privacy-with-social-media-understanding-views-naslund/d6c7b0e04af45deb88ba148ebf522c81/?utm_source=chatgpt" target="_new">(Naslund & Aschbrenner, 2019)</a>.</p><p>Sonuç olarak, sosyal medyanın kullanıcılar üzerinde hem faydalı hem de zararlı etkileri olabilir. Kullanıcıların bu platformları dikkatli ve bilinçli bir şekilde kullanmaları önemlidir.</p>
+            <p>Daha önce <a href="https://gurkanozsoy.com/notlar/sosyal-medya-hesaplarinizi-kapatmaniz-icin-10-neden/">Sosyal Medya Hesaplarınızı Kapatmanız İçin 10 Neden</a> başlıklı bir yazı kaleme almıştım. O yazının ardından aklınıza doğal olarak şu soru takılmış olabilir: Sosyal medya zararlı mı, yoksa her şey onu nasıl kullandığımıza mı bağlı? Akademik çalışmalar bu soruya tek kelimelik bir yanıt vermiyor ama risklerin sandığımızdan daha somut olduğunu açıkça gösteriyor.</p>
+
+<h2>Sosyal medya neden hem faydalı hem de zararlı görülüyor?</h2>
+
+<p>Sosyal medyanın etkisi tek yönlü işlemiyor, platformu hangi amaçla ve nasıl kullandığınıza göre tamamen farklı sonuçlar doğuruyor. Sosyal medya, kullanıcıların içerik üretip paylaşmasına ve çevrimiçi ağlar kurmasına olanak tanıyan etkileşimli dijital iletişim ortamı. Aynı uygulama bir kullanıcıya mesleki dayanışma ve hızlı haber erişimi sunarken başka bir kullanıcıda yoğun kaygı ve zaman kaybı yaratabiliyor.</p>
+
+<p>Araştırmacılar bu ikili yapıyı anlamak için son on yılda yüzlerce saha çalışması yürüttü. Amerikan Psikoloji Derneğinin 2023 yılında yayımladığı gençlerde sosyal medya kullanımı rehberi de aynı noktaya işaret ediyor. Rapora göre bu platformlar kendi başına mutlak bir zarar kaynağı sayılmıyor ama kullanıcının yaşı, psikolojik dayanıklılığı ve maruz kaldığı içerik türü deneyimi kökten değiştiriyor.</p>
+
+<p>İşte tartışmanın düğümlendiği yer tam burası. Bir araç size uzaklardaki yakınlarınızla anında konuşma imkanı veriyorsa onu tamamen kötülemek gerçekçi olmaz. Ne var ki aynı aracın iş modeli dikkatinizi ekranda olabildiğince uzun tutmaya dayanıyorsa masum bir iletişim kanalından söz etmek de zorlaşıyor.</p>
+
+<h2>Sosyal medyanın karanlık yüzü hangi riskleri barındırıyor?</h2>
+
+<p>Sosyal medyanın karanlık yüzü; siber zorbalık, bağımlılık, trolleme, çevrimiçi cadı avları, sahte haberler ve gizlilik ihlalleri gibi bireyden topluma yayılan ağır riskler barındırıyor. Christian Baccarella, Timm Wagner, Jan Kietzmann ve Ian McCarthy tarafından 2018 yılında European Management Journal dergisinde yayımlanan çalışma, bu tehlikelerin yalnızca tek tek kullanıcılarla sınırlı kalmadığını ortaya koyuyor. Araştırmaya göre dijital platformlardaki olumsuz dinamikler toplulukları, şirketleri ve toplumun genel güven dokusunu doğrudan sarsıyor.</p>
+
+<p>Baccarella ve arkadaşlarının incelediği temel risk alanları günlük dijital deneyimin içinde sıkça karşımıza çıkıyor:</p>
+
+<ul>
+  <li>Siber zorbalık ve sistemli trolleme, özellikle genç kullanıcıların kendilerini çevrimiçi ortamlarda güvensiz hissetmesine yol açıyor.</li>
+  <li>Doğrulanmamış iddialarla başlayan çevrimiçi cadı avları, gerçek insanların itibarını ve iş yaşamını birkaç saat içinde zedeleyebiliyor.</li>
+  <li>Hızla yayılan sahte haberler, kamuoyunun sağlıklı bilgiye ulaşmasını zorlaştırıp toplumsal kutuplaşmayı besliyor.</li>
+  <li>Sürekli bildirim ve sonsuz kaydırma tasarımı, kullanıcıyı ekrana bağlayan davranışsal bağımlılık döngüleri oluşturuyor.</li>
+  <li>Kişisel verilerin izinsiz toplanması veya sızdırılması, dijital gizlilik ihlallerini sıradan bir soruna dönüştürüyor.</li>
+</ul>
+
+<h3>Sahte haberler ve çevrimiçi linç kültürü neden bu kadar hızlı yayılıyor?</h3>
+
+<p>Platform algoritmaları sakin ve dengeli paylaşımlar yerine yüksek etkileşim getiren içerikleri öne çıkarıyor. Öfke, korku ya da şaşkınlık uyandıran bir gönderi, soğukkanlı bir düzeltme metnine kıyasla çok daha fazla yorum ve paylaşım topluyor. Kullanıcılar gördükleri iddiayı doğrulamadan kendi takipçilerine aktardıkça bilgi kirliliği dakikalar içinde kontrolden çıkıyor.</p>
+
+<p>Çevrimiçi linç mekanizması da benzer bir hızla çalışıyor. Bağlamından koparılan kısa bir video veya eski bir paylaşım, binlerce kişinin tek bir hedefe yönelmesine yetiyor. Ekranın arkasındaki mesafe empati duygusunu zayıflattığı için gerçek hayatta kimsenin yüzüne söylenmeyecek ağır ifadeler kolayca yazılabiliyor.</p>
+
+<h2>Sosyal medya ruh sağlığını gerçekten bozuyor mu?</h2>
+
+<p>Bilimsel çalışmalar sosyal medyanın herkesin ruh sağlığını aynı ölçüde bozmadığını ama pasif tüketim ve sağlıksız paylaşım alışkanlıklarının ciddi sorunlara zemin hazırladığını gösteriyor. Yujie Ye tarafından 2023 yılında yayımlanan araştırma, yoğun sosyal medya kullanımının zihinsel sağlık üzerinde olumsuz izler bırakabileceğine dikkat çekiyor. Özellikle kontrolsüz kullanım alışkanlığı geliştiğinde bağımlılık belirtileri ve özsaygı düşüklüğü daha sık görülüyor.</p>
+
+<p>Bu düşüşün arkasında çoğu zaman yukarı yönlü sosyal kıyaslama yatıyor. Akışınızda sürekli başkalarının en kusursuz tatil karelerini, terfi haberlerini ve filtrelenmiş hayatlarını görüyorsunuz. Zamanla kendi sıradan gününüzü başkalarının özenle seçilmiş vitriniyle kıyaslamaya başlıyorsunuz. Bu durum fark ettirmeden yetersizlik hissini büyütüyor.</p>
+
+<p>Öte yandan her araştırma doğrudan ekran süresini suçlamıyor. Chloe Berryman, Christopher Ferguson ve Charles Negy 2018 yılında Psychiatric Quarterly dergisinde yayımladıkları çalışmada genç yetişkinleri inceledi. Bulgulara göre toplam sosyal medya kullanım süresi tek başına zihinsel sağlık sorunlarını açıklamıyor. Asıl farkı, platformda ne yaptığınız ve nasıl davrandığınız yaratıyor.</p>
+
+<h3>Belirsiz ama dikkat çekici paylaşımlar neye işaret eder?</h3>
+
+<p>Berryman ve arkadaşlarının dikkat çektiği davranışlardan biri, literatürde "vaguebooking" olarak adlandırılan belirsiz ama merak uyandırıcı gönderiler paylaşmak. Kullanıcı yaşadığı sorunu açıkça anlatmak yerine üstü kapalı, imalı ve karşısındakini soru sormaya iten cümleler yazıyor. Çalışma, bu paylaşım biçiminin genç yetişkinlerde yalnızlık ve ciddi ruhsal zorlanmalar için önemli bir uyarı işareti olabileceğini ortaya koyuyor.</p>
+
+<blockquote>
+  <p>Sosyal medyanın ruh sağlığınız üzerindeki etkisini belirleyen temel etken ekranda geçirdiğiniz dakikaların toplamı değil, o dakikalarda ne tükettiğiniz ve platformu hangi duygusal boşluğu doldurmak için kullandığınızdır.</p>
+</blockquote>
+
+<p>Eğer sosyal medya kullanımı sizde yoğun kaygı, uyku düzeninde bozulma, sürekli yetersizlik hissi ya da günlük işlerinizi aksatan bir döngü yaratıyorsa bir ruh sağlığı uzmanına danışmanız gerekir. Bilimsel bulgular genel eğilimleri gösterir ama kişisel destek ihtiyacının yerini tutmaz.</p>
+
+<h2>Dijital gizlilik kaygıları kimleri daha fazla etkiliyor?</h2>
+
+<p>Gizlilik ihlalleri internete bağlanan herkesi ilgilendiriyor ama ciddi zihinsel rahatsızlık yaşayan kullanıcılar, kişisel bilgilerinin açığa çıkmasından çok daha ağır zarar görebiliyor. John Naslund ve Kelly Aschbrenner 2019 yılında Psychiatric Services dergisinde yayımladıkları çalışmada, ciddi ruhsal rahatsızlığı bulunan sosyal medya kullanıcılarının gizlilik algısını inceledi. Katılımcılar çevrimiçi topluluklarda kendilerini anlayan insanlarla buluşup destek bulduklarını anlattı ama aynı anda ciddi bir tedirginlik taşıdıklarını da belirtti.</p>
+
+<p>Bu tedirginliğin temelinde damgalanma korkusu yatıyor. Sağlık durumuna ilişkin bir paylaşımın işverenlerin, iş arkadaşlarının veya aile çevresinin eline geçmesi, kişinin hem kariyerini hem de sosyal ilişkilerini zedeleyebiliyor. Üstelik platformların sık değişen gizlilik politikaları, hangi bilginin kimlere açık kaldığını takip etmeyi herkes için zorlaştırıyor.</p>
+
+<p>Genel kullanıcı açısından da tablo pek farklı değil. Beğendiğiniz gönderiler, izlediğiniz videoların süresi ve konum verileriniz ayrıntılı bir davranış profiline dönüşüyor. Bir paylaşımı sonradan silseniz bile alınmış ekran görüntüleri veya üçüncü taraf veri arşivleri o içeriği yıllar sonra tekrar karşınıza çıkarabiliyor.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Etki alanı</th>
+      <th>Olası faydalar</th>
+      <th>Temel riskler</th>
+      <th>Alınabilecek önlem</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>İletişim ve topluluk</td>
+      <td>Uzak mesafeleri kapatma, akran desteği ve ortak ilgi grupları bulma</td>
+      <td>Siber zorbalık, trolleme ve çevrimiçi linç kültürüne maruz kalma</td>
+      <td>Yorum ve mesaj izinlerini daraltma, toksik hesapları sessize alma</td>
+    </tr>
+    <tr>
+      <td>Bilgi ve haber akışı</td>
+      <td>Güncel gelişmelere ve uzman kaynaklara saniyeler içinde erişim</td>
+      <td>Sahte haberler, bağlamından koparılmış görüntüler ve yankı odaları</td>
+      <td>Bilgiyi tek kaynaktan paylaşmama, birincil kaynakları kontrol etme</td>
+    </tr>
+    <tr>
+      <td>Ruh sağlığı ve özsaygı</td>
+      <td>Yalnızlık hissini azaltan destekleyici çevrimiçi bağlar kurma</td>
+      <td>Sosyal kıyaslama, özsaygı düşüklüğü ve davranışsal bağımlılık</td>
+      <td>Pasif kaydırmayı azaltma, günlük ekran süresi sınırı koyma</td>
+    </tr>
+    <tr>
+      <td>Kişisel veri ve gizlilik</td>
+      <td>Kişiselleştirilmiş içerik önerileri ve hızlı hesap yönetimi</td>
+      <td>Veri sızıntıları, izinsiz profilleme ve damgalanma riski</td>
+      <td>İki aşamalı doğrulama kullanma, gizlilik ayarlarını düzenli denetleme</td>
+    </tr>
+    <tr>
+      <td>Zaman ve odak yönetimi</td>
+      <td>Kısa molalarda ilham verici veya eğitici içeriklere ulaşma</td>
+      <td>Dikkat dağınıklığı, uyku düzeninin bozulması ve iş veriminde düşüş</td>
+      <td>Bildirimleri kapatma ve uyku öncesi en az bir saat ekransız kalma</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Sosyal medyayı zarar görmeden nasıl kullanabilirsiniz?</h2>
+
+<p>Hesaplarınızı tamamen silmek tek çare değil; bildirimleri kısıp akışınızı bilinçli biçimde düzenleyerek zararlı etkilerin büyük bölümünü kontrol altına alabilirsiniz. Çoğu kullanıcı iradesiz olduğunu düşünüyor ama sorun iradeden çok, dikkati yakalamak için tasarlanmış varsayılan ayarlarda yatıyor. Küçük ama tutarlı değişiklikler yaptığınızda platformun üzerinizdeki baskısı hızla azalıyor.</p>
+
+<p>Günlük alışkanlıklarınızı toparlamak için şu adımları sırayla uygulayabilirsiniz:</p>
+
+<ol>
+  <li>Telefonunuzdaki sosyal medya bildirimlerinin tamamını kapatıp uygulamalara yalnızca kendi belirlediğiniz saatlerde girin.</li>
+  <li>Akışınızda size sürekli öfke, yetersizlik ya da gerginlik hissettiren hesapları sessize alın veya takipten çıkarın.</li>
+  <li>Cihazınızın yerleşik ekran süresi aracını açıp her uygulama için gerçekçi bir günlük kullanım kotası koyun.</li>
+  <li>Gizlilik ve güvenlik ayarlarınızı yılda en az iki kez kontrol edip konum paylaşımı ile reklam kişiselleştirme izinlerini daraltın.</li>
+  <li>Yatmadan en az bir saat önce telefonu elinizden bırakıp gece geç saatlerdeki pasif kaydırma alışkanlığını kesin.</li>
+  <li>Yeni bir gönderi paylaşmadan önce o içeriğin beş yıl sonra bir iş görüşmesinde ya da aile ortamında karşınıza çıkmasından rahatsız olup olmayacağınızı düşünün.</li>
+</ol>
+
+<h3>Sosyal medya detoksu ne zaman işe yarar?</h3>
+
+<p>Birkaç gün veya bir hafta boyunca uygulamalardan tamamen uzaklaşmak, elinizin refleks olarak telefona gitme döngüsünü kırmanıza yardım eder. Bu kısa ara sayesinde aslında hangi anlarda sıkılıp ekrana sığındığınızı daha net görürsünüz. Yalnızca bir şeye dikkat etmeniz gerekiyor: Molayı bitirip eski bildirim ve takip düzenine aynen dönerseniz birkaç gün içinde başlangıç noktasına geri dönersiniz. Kalıcı rahatlama, moladan sonra kurduğunuz yeni kurallarla gelir.</p>
+
+<h2>Hesapları kapatmak mı, sınır çizmek mi?</h2>
+
+<p>Bilimsel araştırmaların ortaya koyduğu tablo net. Sosyal medya ne tüm sorunların tek sorumlusu ne de zararsız bir eğlence alanı. Baccarella ve arkadaşlarının sıraladığı toplumsal riskler, Ye'nin vurguladığı özsaygı ve bağımlılık sorunları, Berryman ekibinin dikkat çektiği kullanım biçimi farkları ve Naslund ile Aschbrenner'ın belgelediği gizlilik kaygıları aynı gerçeğe çıkıyor: Bu platformları kontrolsüz kullandığınızda bedelini dikkatinizle, huzurunuzla ve mahremiyetinizle ödüyorsunuz.</p>
+
+<p>Eğer sınır koymayı defalarca deneyip her seferinde sonsuz kaydırma döngüsüne geri dönüyorsanız hesapları tamamen kapatmak hâlâ en temiz çözümlerden biri. Kapatmayı düşünmüyorsanız bile kontrolü algoritmaların elinden geri alabilirsiniz. Kimi takip edeceğinize, ne kadar kalacağınıza ve hangi bilginizi paylaşacağınıza siz karar verdiğinizde sosyal medya hayatınıza yön veren bir güç olmaktan çıkıp yalnızca işinize yarayan bir araca dönüşür.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Sosyal medya herkesin ruh sağlığını olumsuz etkiler mi?</h3>
+<p>Hayır, araştırmalar sosyal medyanın her kullanıcıda aynı sonucu doğurmadığını gösteriyor. Etkinin yönünü kullanıcının yaşı, mevcut ruhsal dayanıklılığı ve platformu aktif iletişim için mi yoksa pasif kıyaslama için mi kullandığı belirliyor.</p>
+
+<h3>Günde kaç saat sosyal medya kullanımı zararlı sayılır?</h3>
+<p>Bilim dünyasında herkes için geçerli tek bir dakika sınırı bulunmuyor. Ekran süreniz uyku kalitenizi, yüz yüze ilişkilerinizi, iş performansınızı veya ruh halinizi bozmaya başladıysa kullanımınız sizin için zararlı eşiği geçmiş demektir.</p>
+
+<h3>Sosyal medya bağımlılığı nasıl anlaşılır?</h3>
+<p>Telefonu elinize almadan duramamak, bildirim gelmese bile sık sık uygulamaları kontrol etmek ve çevrimdışı kaldığınızda huzursuzluk hissetmek en yaygın işaretler arasında yer alıyor. Kullanımı azaltmayı isteyip bir türlü başaramıyorsanız alışkanlık bağımlılık sınırına yaklaşmış olabilir.</p>
+
+<h3>Sosyal medya hesaplarını tamamen kapatmak şart mı?</h3>
+<p>Hesapları kapatmak herkes için zorunlu değil. Bildirimleri kapatmak, akışı sadeleştirmek ve günlük süre sınırı koymak pek çok kullanıcıda yeterli rahatlamayı sağlıyor; ancak bu önlemler işe yaramıyorsa hesapları silmek etkili bir seçenek olarak öne çıkıyor.</p>
+
+<h3>Gizlilik ayarlarını değiştirmek verilerimi tamamen korur mu?</h3>
+<p>Gizlilik ayarlarını sıkılaştırmak tanımadığınız kişilerin paylaşımlarınızı görmesini engeller ama tam bir koruma sağlamaz. Platform içi etkileşim verileriniz ve diğer kullanıcıların aldığı ekran görüntüleri her zaman ek risk barındırdığı için paylaşım seçiciliği en güçlü güvenlik adımıdır.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>Baccarella, C. V., Wagner, T. F., Kietzmann, J. H., &amp; McCarthy, I. P. (2018). <em>Social media? It's serious! Understanding the dark side of social media</em>. European Management Journal, 36(4), 431-438. <a rel="nofollow" href="https://consensus.app/papers/media-understanding-side-media-baccarella/e1d3874b62665bf8a48c34f7b260be4d/" target="_blank">Consensus makale özeti</a></li>
+  <li>Berryman, C., Ferguson, C. J., &amp; Negy, C. (2018). <em>Social Media Use and Mental Health among Young Adults</em>. Psychiatric Quarterly, 89(2), 307-314. <a rel="nofollow" href="https://consensus.app/papers/media-mental-health-among-young-adults-berryman/fd191180570956b197945782754a7f6b/" target="_blank">Consensus makale özeti</a></li>
+  <li>Naslund, J. A., &amp; Aschbrenner, K. A. (2019). <em>Risks to privacy with use of social media: Understanding the views of social media users with serious mental illness</em>. Psychiatric Services, 70(7), 561-568. <a rel="nofollow" href="https://consensus.app/papers/risks-privacy-with-social-media-understanding-views-naslund/d6c7b0e04af45deb88ba148ebf522c81/" target="_blank">Consensus makale özeti</a></li>
+  <li>Ye, Y. (2023). <em>The Impact of Social Media on Individuals and Society</em>. <a rel="nofollow" href="https://consensus.app/papers/media-impact-individuals-society-ye/758d62a1541354558190f1338b3da304/" target="_blank">Consensus makale özeti</a></li>
+  <li>American Psychological Association (APA). (2023). <em>Health Advisory on Social Media Use in Adolescence</em>. <a rel="nofollow" href="https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use" target="_blank">APA resmî rehberi</a></li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Gürkan Özsoy, <a href="https://gurkanozsoy.com/notlar/sosyal-medya-hesaplarinizi-kapatmaniz-icin-10-neden/">Sosyal Medya Hesaplarınızı Kapatmanız İçin 10 Neden</a> — Sosyal medya hesaplarından uzaklaşmanın gündelik yaşama etkilerini pratik açıdan ele alan yazı.</li>
+  <li>Jaron Lanier, <em>Sosyal Medya Hesaplarınızı Hemen Silmeniz İçin On Neden</em> — Sosyal medya şirketlerinin iş modelini ve kullanıcı davranışlarını nasıl şekillendirdiğini inceleyen kitap.</li>
+  <li>Cal Newport, <em>Dijital Minimalizm: Gürültülü Bir Dünyada Odaklanmış Bir Yaşam Seçmek</em> — Teknolojiyi bilinçli sınırlar içinde kullanmak için uygulamalı bir çerçeve sunan kitap.</li>
+</ul>
         </main>
     </article>
 </body>

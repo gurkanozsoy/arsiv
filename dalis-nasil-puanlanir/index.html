@@ -4,42 +4,248 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Dalış Nasıl Puanlanır?</title>
-    <meta name="description" content="">
+    <title>Dalış nasıl puanlanır? Olimpiyat puanlama sistemi ve formülü | Yazı Arşivi</title>
+    <meta name="description" content="Olimpiyat dalış yarışmalarında bireysel ve senkronize puanlama nasıl hesaplanır? Hakem kriterlerini, zorluk derecesi formülünü ve örnek hesabı öğrenin.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>Dalış Nasıl Puanlanır?</h1>
-            <div class="meta"><time>2024-08-04</time></div>
+            <h1>Dalış nasıl puanlanır? Olimpiyat puanlama sistemi ve formülü</h1>
+            <div class="meta">
+                <time>2024-08-04</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Yaz Olimpiyat Oyunları, zarif dalış sporunun bir kez daha uluslararası spot ışıklarının altında olduğu anlamına geliyor. Platform ve sıçrama tahtasındaki bireysel ve senkronize etkinlikler bu sporcuların hava yeteneklerini sergiliyor, ancak bazı dalışların diğerlerinden daha iyi olduğunu söylemek zor olabilir. Bu dalışlar nasıl puanlanıyor?<br>
-<br>
-<a href="https://gurkanozsoy.github.io/arsiv/dalis-nasil-puanlanir/wp-content/uploads/2024/08/dive-springboard-diver.webp"><img loading="lazy" decoding="async" src="https://gurkanozsoy.github.io/arsiv/dalis-nasil-puanlanir/wp-content/uploads/2024/08/dive-springboard-diver-300x228.webp" alt="yaz olimpiyatları - Dalış Nasıl Puanlanır?" width="300" height="228" class="alignleft"></a></p><p>Puanlama sistemi bireysel ve senkronize etkinlikler için biraz farklıdır. Bireysel etkinlikler, 0 (tamamen başarısız) ile 10 (mükemmel) arasında bir puan öneren yedi hakemden oluşan bir panel tarafından puanlanır. En üstteki iki puan ve en alttaki iki puan atılır; kalan üç puan toplanır ve zorluk derecesi olarak bilinen dalışın zorluk derecesi ile çarpılır. Jüri dört ana kriteri göz önünde bulundurur: yaklaşma ve başlangıç pozisyonu; platformdan veya sıçrama tahtasından kalkış; havada uçuş; ve suya giriş. Senkronize dalışta puanlama biraz daha karmaşıktır, çünkü jürinin dalgıçların hareketlerinin ne kadar senkronize olduğunu göz önünde bulundurması gerekir.</p><p>Senkronize etkinlikler için 11 hakem vardır. Üçü her bir dalgıcın uygulamasını, beşi ise senkronizasyonu değerlendirir. Her bir dalgıç için sadece medyan uygulama puanı ve senkronizasyon için ortadaki üç puan dikkate alınır ve bu beş puanın toplamı zorluk derecesi ile çarpılır. Erkekler veya erkek takımları her turda altı dalış gerçekleştirirken, kadınlar veya kadın takımları beş dalış gerçekleştirir. Tur, tüm dalışların toplamına göre puanlanır; yani her tur kümülatiftir. Bir dalışın jüriyi şaşkına çevirmesi önemli değildir; dalgıçların her turdaki tüm dalışlarında tutarlı olmaları gerekir.</p><p>Dalış puanlaması tamamen öznel değildir. Her zorluk derecesi Fédération Internationale de Natation (Uluslararası Yüzme Federasyonu veya FINA) tarafından oluşturulan son derece kapsamlı bir formülle belirlenir. Beş bileşene – takla sayısı, uçuş pozisyonu, burgu sayısı, yaklaşma türü ve doğal olmayan giriş – bir puan zorluk derecesi verilir ve dalışın zorluk derecesini oluşturmak için bir araya getirilir.</p><p>Bir örnek verelim: Olimpiyat şampiyonu Greg Louganis, şu anda standart bir erkek dalışı olan ters üç buçuk takla atmayı meşhur etmiştir. FINA şu anda bu dalışa 3.5 zorluk seviyesi vermektedir. Üç buçuk takla bu dalışa 2,8’lik bir temel zorluk derecesi verir ve yaklaşma (“ters”, yani dalıcı sıçrama tahtasını terk ettiğinde suya dönüktür ancak geriye doğru döner) ek bir 0,3 puan ekler. Ardından, dalgıcın vücut pozisyonu girişten önce suyu görmesini engellediği için suya girmenin zorluğunu yansıtan “doğal olmayan giriş” için ek bir 0,4 puan vardır. Bu dalışta herhangi bir bükülme yoktur ve uçuş pozisyonu (tuck) ekstra puanı hak edecek kadar zor kabul edilmemiştir. Diyelim ki Louganis ters üç buçuk tuck yaptı ve jüriden şu puanları aldı: 7, 7.5, 7.5, 8.0, 8.0, 8.0 ve 8.5. En yüksek iki ve en düşük iki puanı çıkardığımızda geriye 7.5, 8.0 ve 8.0 olmak üzere üç puan kalıyor. O halde Louganis’in bu dalış için puanı bu puanların toplamı (23,5) ile zorluk derecesinin (3,5) çarpımı olan 82,25 olacaktır.</p>
+            <p>Yaz Olimpiyat Oyunları geldiğinde kule ve sıçrama tahtası yarışmaları bir kez daha tüm dünyanın ilgisini toplar. Sporcular havada saniyeler içinde taklalar atıp suya süzülürken ekran başından hangi atlayışın ötekinden üstün olduğunu kestirmek her zaman kolay olmaz. Peki dalış nasıl puanlanır, hakemlerin verdiği sayılar tek bir sonuca nasıl dönüşür?</p>
+
+<figure>
+<a href="https://gurkanozsoy.com/wp-content/uploads/2024/08/dive-springboard-diver.webp"><img loading="lazy" decoding="async" src="https://gurkanozsoy.com/wp-content/uploads/2024/08/dive-springboard-diver-300x228.webp" alt="Yaz Olimpiyatları sıçrama tahtası dalış sporcusu" width="300" height="228" class="alignleft"></a>
+</figure>
+
+<p>Bu sporun puanlama düzeni dışarıdan yalnızca sanatsal beğeniye dayalı görünse de temelinde net kurallar yatar. Hakem değerlendirmesiyle fiziksel zorluk katsayısını birleştiren sistem bireysel ve senkronize yarışmalarda farklı hesaplanır. Kuralları kavradığınızda sıradaki olimpiyat yayınını çok daha bilinçli izleyebilirsiniz.</p>
+
+<h2>Bireysel dalış nasıl puanlanır?</h2>
+
+<p>Bireysel dalış yarışmalarında her atlayışı 0 ile 10 arasında puan veren yedi hakemlik kurul değerlendirir. Hakemler notlarını yarım puanlık aralıklarla verir. Tamamen başarısız sayılan atlayış 0 alırken kusursuz kabul edilen uygulama 10 puanla ödüllendirilir.</p>
+
+<p>Yedi hakemin tüm puanları doğrudan toplama girmez. Olası yanlılığı ya da tekil değerlendirme sapmalarını engellemek için en yüksek iki puan ile en düşük iki puan listeden çıkarılır. Geriye kalan üç puan toplanıp atlayışın zorluk derecesiyle çarpılır.</p>
+
+<p>Bu eleme yöntemi puanlamayı dengede tutar. Bir hakem dalışı gereğinden yüksek ya da gereğinden düşük değerlendirse bile sonuç kurulun orta eğilimini yansıtır. Böylece sporcuların kaderi tek bir hakemin bakış açısına bırakılmaz.</p>
+
+<table>
+<thead>
+<tr>
+<th>Hakem Puanı</th>
+<th>Resmi Değerlendirme</th>
+<th>Uygulama Düzeyi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>Mükemmel</td>
+<td>Dört aşamanın tamamında hatasız teknik ve temiz giriş</td>
+</tr>
+<tr>
+<td>8,5-9,5</td>
+<td>Çok iyi</td>
+<td>Yalnızca çok küçük ayrıntılarda fark edilen hafif aksaklıklar</td>
+</tr>
+<tr>
+<td>7-8</td>
+<td>İyi</td>
+<td>Genel form güçlü, girişte ya da açılışta ufak sapmalar</td>
+</tr>
+<tr>
+<td>5-6,5</td>
+<td>Tatmin edici</td>
+<td>Temel hareketler tamamlanmış ama teknik akışta belirgin eksikler var</td>
+</tr>
+<tr>
+<td>2,5-4,5</td>
+<td>Eksik</td>
+<td>Denge kaybı, bozulan vücut formu ya da açılı suya giriş</td>
+</tr>
+<tr>
+<td>0,5-2</td>
+<td>Yetersiz</td>
+<td>Aşamaların çoğunda ciddi teknik bozulma</td>
+</tr>
+<tr>
+<td>0</td>
+<td>Başarısız</td>
+<td>İlan edilen dalışın yapılamaması ya da kural dışı uygulama</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Hakemler bir dalışta hangi dört kritere bakar?</h2>
+
+<p>Hakemler bir atlayışı notlarken yaklaşma, kalkış, havada uçuş ve suya giriş aşamalarını ayrı ayrı izler. Dalış havada yalnızca iki saniye kadar sürse de her aşama bir sonrakinin kalitesini doğrudan etkiler. Başlangıçtaki küçük bir denge hatası suya girişte büyük sıçramaya dönüşebilir.</p>
+
+<ul>
+<li><strong>Yaklaşma ve başlangıç pozisyonu:</strong> Sporcunun platformda ya da sıçrama tahtasında dengeli yürümesi, dik durması ve atlayışa kontrollü hazırlanması beklenir.</li>
+<li><strong>Platformdan ya da sıçrama tahtasından kalkış:</strong> Güçlü sıçrama, yeterli yükseklik ve tahtadan güvenli uzaklık bu bölümün temel ölçütlerini oluşturur.</li>
+<li><strong>Havada uçuş:</strong> Takla ve burgu hareketlerinin keskin biçimde uygulanması, bacakların bitişik kalması ve vücut açısının korunması puanı yükseltir.</li>
+<li><strong>Suya giriş:</strong> Sporcunun suya dik açıyla girmesi, vücudunu gergin tutması ve su yüzeyinde olabildiğince az sıçrama bırakması aranır.</li>
+</ul>
+
+<p>İzleyicilerin en kolay fark ettiği bölüm genellikle suya giriştir. Neredeyse hiç köpük çıkarmadan suya süzülen sporcular izleyicide hemen yüksek puan beklentisi uyandırır. Yine de hakemler yalnızca son ana bakmaz. Kalkış yüksekliği yetersizse ya da havadaki bükülme erken çözülmüşse temiz bir giriş tek başına 9-10 bandına çıkmaya yetmez.</p>
+
+<h2>Senkronize dalışta puanlama nasıl hesaplanır?</h2>
+
+<p>Senkronize dalışta iki sporcunun hem bireysel tekniğini hem de ortak uyumunu ölçmek için 11 hakem görev yapar. Bu kurul üç ayrı gruba ayrılır. Üç hakem yalnızca birinci sporcunun, üç hakem ise yalnızca ikinci sporcunun uygulamasını değerlendirir.</p>
+
+<p>Kalan beş hakem ikilinin uyumuna odaklanır. İki sporcunun tahtadan aynı anda yükselmesi, eşit yüksekliğe ulaşması, havada aynı hızla dönmesi ve suya eş zamanlı girmesi senkronizasyon puanını belirler. Tek bir sporcu mükemmel atlayış yapsa bile partneriyle zamanlaması şaşarsa uyum puanı hızla düşer.</p>
+
+<p>Hesaplama aşamasında yine uç değerler elenir. Birinci sporcunun üç uygulama puanından yalnızca ortadaki tek puan, ikinci sporcunun üç uygulama puanından da yine ortadaki tek puan alınır. Beş senkronizasyon puanından en yüksek ve en düşük değer çıkarılıp ortadaki üç puan tutulur.</p>
+
+<p>Böylece elde toplam beş puan kalır. Bireysel yarışmalarda üç puan toplandığı için senkronize puanların yapay biçimde şişmesini önlemek gerekir. World Aquatics kuralları gereği bu beş puanın toplamı önce 3/5 (0,6) katsayısıyla ölçeklenir, ardından dalışın zorluk derecesiyle çarpılır. Bu düzenleme sayesinde bireysel ve senkronize puanlar benzer ölçekte okunur.</p>
+
+<table>
+<thead>
+<tr>
+<th>Özellik</th>
+<th>Bireysel Dalış</th>
+<th>Senkronize Dalış</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Toplam hakem sayısı</td>
+<td>7 hakem</td>
+<td>11 hakem (3+3 uygulama, 5 uyum)</td>
+</tr>
+<tr>
+<td>Elenen puanlar</td>
+<td>En yüksek 2 ve en düşük 2 puan</td>
+<td>Her uygulama grubundan 2, uyumdan 2 puan</td>
+</tr>
+<tr>
+<td>Hesaba katılan puan sayısı</td>
+<td>3 puan</td>
+<td>5 puan (1+1 uygulama, 3 uyum)</td>
+</tr>
+<tr>
+<td>Ölçekleme katsayısı</td>
+<td>Yok</td>
+<td>3/5 (0,6)</td>
+</tr>
+<tr>
+<td>Final formülü</td>
+<td>(3 puan toplamı) x Zorluk derecesi</td>
+<td>(5 puan toplamı) x 0,6 x Zorluk derecesi</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Zorluk derecesi formülü nasıl belirlenir?</h2>
+
+<p>Dalış puanlaması tümüyle öznel kararlara dayanmaz. Her atlayışın zorluk derecesi eski adıyla FINA, bugünkü adıyla World Aquatics (Dünya Su Sporları) tarafından oluşturulan kapsamlı bir formülle belirlenir. Sporcular yarışmadan önce yapacakları dalış listesini teslim eder ve her hareketin katsayısı baştan bilinir.</p>
+
+<p>Bu formül dalışın fiziksel güçlüğünü beş ayrı bileşene ayırıp her birine sayısal değer atar. Beş bileşenin toplamı atlayışın resmi zorluk derecesini ortaya çıkarır:</p>
+
+<ol>
+<li><strong>Takla sayısı:</strong> Atlayış sırasında yapılan yarım takla sayısı arttıkça temel zorluk puanı yükselir.</li>
+<li><strong>Uçuş pozisyonu:</strong> Vücudun havada düz, kırık, bükülü ya da serbest formda tutulması katsayıyı değiştirir.</li>
+<li><strong>Burgu sayısı:</strong> Kendi ekseni etrafında yapılan dönüşler formüle ek puan kazandırır.</li>
+<li><strong>Yaklaşma türü:</strong> Öne, geriye, ters, içe ya da amut çıkışları farklı mekanik zorluklar taşır.</li>
+<li><strong>Doğal olmayan giriş:</strong> Sporcunun vücut açısı yüzünden suya girmeden önce su yüzeyini göremediği kör girişler ekstra zorluk puanı getirir.</li>
+</ol>
+
+<p>Yüksek zorluk derecesi madalya yarışında ciddi bir çarpan avantajı yaratır. Buna karşın risk büyüdükçe hata payı da daralır. Zor bir dalışı dağınık yapan sporcu, daha sade bir atlayışı tertemiz bitiren rakibinin gerisinde kalabilir.</p>
+
+<h2>Örnek hesaplama: Greg Louganis'in ters üç buçuk taklası</h2>
+
+<p>Puanlama matematiğini en net biçimde Olimpiyat şampiyonu Greg Louganis'in ünlendirdiği ters üç buçuk takla dalışı üzerinden görebilirsiniz. Bugün erkekler yarışmalarında standart yüksek seviye atlayışlar arasında yer alan bu hareket uluslararası kodlamada 307C olarak geçer. Federasyon bu dalışa 3,5 zorluk derecesi verir.</p>
+
+<p>Bu 3,5 katsayısının nasıl oluştuğuna adım adım bakalım. Üç buçuk takla hareketin temel değerini 2,8 olarak belirler. Yaklaşma türünün "ters" olması, yani sporcunun suya dönük sıçrayıp havada geriye doğru dönmesi formüle 0,3 puan ekler.</p>
+
+<p>Ardından "doğal olmayan giriş" bileşeni devreye girer. Ters dönüş sırasında sporcu suya girmeden hemen önce su yüzeyini rahatça göremediği için bu güçlük 0,4 puanla karşılık bulur. Bu dalışta burgu bulunmaz ve bükülü (tuck) uçuş pozisyonu ek puan getirmez. Sonuçta 2,8 + 0,3 + 0,4 toplamı 3,5 zorluk derecesini verir.</p>
+
+<p>Şimdi örnek bir hakem tablosu üzerinden final puanını hesaplayalım. Louganis'in bu dalışta yedi hakemden sırasıyla 7,0, 7,5, 7,5, 8,0, 8,0, 8,0 ve 8,5 puan aldığını varsayalım. Kurallar gereği en yüksek iki puan (8,5 ve 8,0) ile en düşük iki puan (7,0 ve 7,5) çıkarılır.</p>
+
+<p>Elimizde kalan üç puan 7,5, 8,0 ve 8,0 olur. Bu üç sayının toplamı 23,5 eder. Toplam puanı 3,5 zorluk derecesiyle çarptığımızda 82,25 final puanına ulaşırız. Ekranda saniyeler içinde beliren skorun arkasındaki bütün matematik bundan ibarettir.</p>
+
+<h2>Tur sistemi ve tutarlılık yarışmayı nasıl belirler?</h2>
+
+<p>Olimpiyat dalış yarışmalarında erkekler ya da erkek takımları her turda altı, kadınlar ya da kadın takımları ise beş dalış yapar. Tur puanı yapılan tüm atlayışların kümülatif toplamıyla oluşur. Dolayısıyla sporcuların her turda tek bir parıltılı an yerine baştan sona dengeli bir seri çıkarması gerekir.</p>
+
+<blockquote>
+<p>Tek bir dalışın jüriden yüksek alkış alması madalya için yetmez. Dalışta kazananı belirleyen asıl unsur tur boyunca korunan tutarlılıktır.</p>
+</blockquote>
+
+<p>Beşinci atlayışa kadar lider giden bir sporcu son dalışta suya dik açıyla giremezse bir anda kürsünün dışına düşebilir. Bu yüzden antrenörler seri planlarken yalnızca en yüksek zorluk katsayısına odaklanmaz. Sporcunun baskı altında güvenle tekrarlayabileceği atlayışlarla yüksek riskli hareketler arasında ince bir denge kurulur.</p>
+
+<h2>Sonuç</h2>
+
+<p>Dalış puanlama sistemi estetik yargıyla katı matematiği aynı potada eritir. Bireysel yarışmalardaki yedi hakemli düzeni, senkronize dalıştaki 11 hakemli yapıyı ve beş bileşenli zorluk formülünü bildiğinizde skor tabelası artık karmaşık görünmez. Bir sonraki olimpiyat ya da dünya şampiyonası yayınında yalnızca sıçrayan suya değil kalkış yüksekliğine, havadaki forma ve çarpan etkisine de bakarak puanı hakemlerden önce tahmin edebilirsiniz.</p>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Dalışta alınabilecek en yüksek puan nedir?</h3>
+<p>Bir hakemin verebileceği en yüksek puan 10 olur. Bireysel dalışta hesaba katılan üç hakem puanının toplamı en fazla 30'a ulaşır ve bu değer seçilen atlayışın zorluk derecesiyle çarpıldığı için tavan skor dalıştan dalışa değişir.</p>
+
+<h3>Hakemlerin en yüksek ve en düşük puanları neden çıkarılır?</h3>
+<p>Uç puanların silinmesi olası hakem yanlılığını ya da anlık değerlendirme hatalarını dengelemek için uygulanır. Bu yöntem sayesinde sporcunun aldığı puan kurulun ortak görüşünü daha adil biçimde yansıtır.</p>
+
+<h3>Erkekler ve kadınlar neden farklı sayıda dalış yapar?</h3>
+<p>World Aquatics yarışma kuralları gereği Olimpiyat ve dünya şampiyonası turlarında erkekler altı, kadınlar beş atlayışlık seri sunar. Bu format uzun yıllardır uluslararası dalış takviminde standart yarışma düzeni olarak uygulanır.</p>
+
+<h3>Zorluk derecesi yüksek bir dalış seçmek her zaman avantaj getirir mi?</h3>
+<p>Yüksek zorluk derecesi çarpanı büyüttüğü için sporcuya ciddi puan potansiyeli açar. Buna karşın havadaki form bozulursa ya da suya giriş sert olursa düşen hakem notları bu avantajı hızla eritir.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+<li>World Aquatics (eski adıyla FINA): Competition Regulations, Part Five, Diving Rules.</li>
+<li>International Olympic Committee (IOC): Olympic Diving Scoring and Competition Format Guide.</li>
+<li>USA Diving: Official Judging and Scoring Guidelines.</li>
+</ul>
+
+<h2>İleri okuma</h2>
+
+<ul>
+<li>World Aquatics resmi sitesindeki 1 metre, 3 metre sıçrama tahtası ve 10 metre kule için güncel <em>Diving Degree of Difficulty Tables</em> çizelgeleri.</li>
+<li>Greg Louganis ve Eric Marcus: <em>Breaking the Surface</em> (Olimpiyat şampiyonu Louganis'in kariyerini ve yüksek riskli dalışların zihinsel yönünü anlatan otobiyografi).</li>
+<li>International Olympic Committee (IOC) arşivindeki <em>Diving History and Equipment</em> rehberi.</li>
+</ul>
         </main>
     </article>
 </body>

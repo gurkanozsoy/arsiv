@@ -4,42 +4,235 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-    <title>Marie Curie</title>
-    <meta name="description" content="">
+    <title>Marie Curie: Hayatı, keşifleri ve modern bilime mirası | Yazı Arşivi</title>
+    <meta name="description" content="Marie Curie&#x27;nin Varşova&#x27;dan Paris&#x27;e uzanan yaşamını, radyum ve polonyum keşiflerini, iki Nobel Ödülü&#x27;nü ve modern fiziğe mirasını belgelerle inceleyin.">
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.7; color: #222; max-width: 800px; margin: 0 auto 40px auto; padding: 0 20px; }
-        .top-nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; margin-bottom: 30px; border-bottom: 1px solid #eaeaea; font-size: 0.9em; }
-        .top-links a { margin-left: 15px; color: #555; text-decoration: none; }
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
         .top-links a:hover { color: #000; text-decoration: underline; }
-        .nav-back { color: #0066cc; text-decoration: none; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
         .nav-back:hover { text-decoration: underline; }
-        h1 { line-height: 1.25; margin-bottom: 8px; }
-        .meta { color: #666; font-size: 0.9em; margin-bottom: 25px; }
-        img { max-width: 100%; height: auto; border-radius: 4px; display: block; margin: 15px 0; }
-        a { color: #0066cc; text-decoration: none; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
-        pre, code { background: #f4f4f4; border-radius: 3px; font-family: monospace; }
-        code { padding: 2px 5px; }
-        pre { padding: 15px; overflow-x: auto; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
     </style>
 </head>
 <body>
     <header class="top-nav">
-        <a href="../index.html" class="nav-back">&larr; Yazı Listesi</a>
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
         <div class="top-links">
             <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
-            <a href="https://gurkanozsoy.github.io/arsiv" target="_blank" rel="noopener noreferrer">gurkanozsoy.github.io/arsiv/</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
         </div>
     </header>
     <article>
         <header>
-            <h1>Marie Curie</h1>
-            <div class="meta"><time>2024-09-12</time></div>
+            <h1>Marie Curie: Hayatı, keşifleri ve modern bilime mirası</h1>
+            <div class="meta">
+                <time>2024-09-12</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
         </header>
         <main>
-            <p>Marie Curie (d. 7 Kasım 1867, Varşova, Polonya Kongre Krallığı, Rus İmparatorluğu – ö. 4 Temmuz 1934, Sallanches yakınları, Fransa), radyoaktivite konusundaki çalışmalarıyla ünlü ve iki kez Nobel Ödülü kazanmış Polonya doğumlu Fransız fizikçidir. Henri Becquerel ve kocası Pierre Curie ile birlikte 1903 Nobel Fizik Ödülü’ne layık görülmüştür. Kendisi 1911 Nobel Kimya Ödülü’nün tek sahibiydi. Nobel Ödülü kazanan ilk kadındır ve iki farklı alanda ödül kazanan tek kadındır.<br>
-<br>
-<a href="https://gurkanozsoy.github.io/arsiv/marie-curie/wp-content/uploads/2024/09/marie-curie.png"><img loading="lazy" decoding="async" src="https://gurkanozsoy.github.io/arsiv/marie-curie/wp-content/uploads/2024/09/marie-curie-195x300.png" alt="Marie Curie" width="195" height="300" class="alignleft"></a></p><p>Çocukluğundan itibaren müthiş hafızasıyla dikkat çekti ve 16 yaşında Rus lisesinde orta öğrenimini tamamlayarak altın madalya kazandı. Matematik ve fizik öğretmeni olan babası kötü bir yatırım sonucu birikimlerini kaybettiği için öğretmen olarak çalışmak zorunda kaldı ve aynı zamanda milliyetçi “özgür üniversite ”de gizlice yer alarak kadın işçilere Lehçe kitap okudu. 18 yaşında mürebbiye olarak göreve başladı ve burada mutsuz bir aşk ilişkisi yaşadı. Kazancıyla kız kardeşi Bronisława’nın, Bronisława’nın da daha sonra kendisinin eğitim almasına yardımcı olacağı anlayışıyla, Paris’teki tıp eğitimini finanse edebildi.</p><p>Skłodowska 1891’de Paris’e gitti ve artık Marie adını kullanarak Sorbonne’da Paul Appell, Gabriel Lippmann ve Edmond Bouty’nin derslerini takip etmeye başladı. Orada zaten iyi tanınan fizikçiler olan Jean Perrin, Charles Maurain ve Aimé Cotton ile tanıştı. Skłodowska öğrenci evinin çatı katında gecelere kadar çalıştı ve neredeyse ekmek, tereyağı ve çayla yaşadı. 1893’te fizik bilimleri lisansında birinci oldu. Lippmann’ın araştırma laboratuvarında çalışmaya başladı ve 1894’te matematik bilimleri lisansında ikinci oldu. O yılın ilkbaharında Pierre Curie ile tanıştı. Evlilikleri (25 Temmuz 1895), özellikle 1898 yazında polonyumun (Marie tarafından doğduğu toprakların onuruna böyle adlandırılmıştır) ve birkaç ay sonra radyumun keşfi olmak üzere, kısa süre içinde dünya çapında önem taşıyan sonuçlar elde edecek bir ortaklığın başlangıcı oldu. Henri Becquerel’in (daha sonra “radyoaktivite” olarak adlandıracağı) yeni bir olguyu keşfetmesinin (1896) ardından, tez konusu arayan Marie Curie, uranyumda keşfedilen özelliğin başka maddelerde de bulunup bulunmadığını araştırmaya karar verdi. Bunun toryum için de geçerli olduğunu G.C. Schmidt ile aynı zamanda keşfetti. Dikkatini minerallere çevirdiğinde, saf uranyumdan daha üstün olan aktivitesi ancak cevherde çok yüksek aktiviteye sahip bilinmeyen bir maddenin küçük miktarlarda bulunmasıyla açıklanabilen bir mineral olan pitchblende ilgisini çekti. Pierre Curie daha sonra bu sorunu çözmek için giriştiği ve yeni elementler olan polonyum ve radyumun keşfine yol açan çalışmalarda ona katıldı. Pierre Curie kendini esas olarak yeni radyasyonların fiziksel incelemesine adarken, Marie Curie, Pierre Curie’nin öğrencilerinden kimyager André-Louis Debierne’in yardımıyla metalik halde saf radyum elde etmek için mücadele etti. Bu araştırmanın sonuçları üzerine Marie Curie Haziran 1903’te bilim doktorasını aldı ve Pierre ile birlikte Royal Society’nin Davy Madalyası ile ödüllendirildi. Ayrıca 1903 yılında radyoaktivitenin keşfi nedeniyle Nobel Fizik Ödülünü Becquerel ile paylaştılar. Irène ve Ève adlı iki kızının 1897 ve 1904 yıllarında dünyaya gelmesi Marie’nin yoğun bilimsel çalışmalarını kesintiye uğratmadı. Sèvres’deki École Normale Supérieure’de fizik okutmanı olarak atandı (1900) ve burada deneysel gösterilere dayalı bir öğretim yöntemini tanıttı. Aralık 1904’te Pierre Curie’nin yönettiği laboratuvara baş asistan olarak atandı.</p><p>Pierre Curie’nin ani ölümü (19 Nisan 1906) Marie Curie için acı bir darbe oldu, ama aynı zamanda kariyerinde belirleyici bir dönüm noktasıydı: bundan böyle tüm enerjisini, üstlendikleri bilimsel çalışmaları tek başına tamamlamaya adayacaktı. 13 Mayıs 1906’da kocasının ölümü üzerine boş kalan profesörlüğe atandı; Sorbonne’da ders veren ilk kadın oldu. 1908’de unvanlı profesör oldu ve 1910’da radyoaktivite üzerine temel incelemesi yayımlandı. 1911’de saf radyumun izolasyonu nedeniyle Nobel Kimya Ödülü’ne layık görüldü. 1914 yılında Paris Üniversitesi’ndeki Radyum Enstitüsü’nün (Institut du Radium) laboratuvarlarının inşasının tamamlandığını gördü.</p><p>Marie Curie, I. Dünya Savaşı boyunca kızı Irène’in de yardımıyla kendini X-radyografisinin kullanımını geliştirmeye adadı. 1918’de Irène’in de kadrosuna katıldığı Radyum Enstitüsü ciddi bir şekilde çalışmaya başladı ve nükleer fizik ve kimya için evrensel bir merkez haline gelecekti. Marie Curie, artık şöhretinin en üst noktasında ve 1922’den itibaren Tıp Akademisi üyesi olarak, araştırmalarını radyoaktif maddelerin kimyası ve bu maddelerin tıbbi uygulamalarının incelenmesine adadı.</p><p>1921 yılında Marie Curie, iki kızının eşliğinde Amerika Birleşik Devletleri’ne zafer dolu bir yolculuk yaptı ve burada Başkan Warren G. Harding kendisine Amerikalı kadınlar arasında yapılan bir koleksiyon sonucunda satın alınan bir gram radyum hediye etti. Özellikle Belçika, Brezilya, İspanya ve Çekoslovakya’da konferanslar verdi. Milletler Cemiyeti Konseyi tarafından Uluslararası Entelektüel İşbirliği Komisyonu üyeliğine getirildi. Ayrıca, Paris’teki Curie Vakfı’nın gelişimini ve 1932’de Varşova’da kız kardeşi Bronisława’nın müdürü olduğu Radyum Enstitüsü’nün açılışını görmekten memnuniyet duydu.</p><p>Marie Curie’nin olağanüstü başarılarından biri, sadece hastalıkları tedavi etmek için değil, aynı zamanda nükleer fizik araştırmaları için de yoğun radyoaktif kaynak biriktirme ihtiyacını anlamış olmasıdır; sonuçta ortaya çıkan stok, 1930’dan sonra parçacık hızlandırıcıları ortaya çıkana kadar rakipsiz bir araç olmuştur. Paris’teki Radyum Enstitüsü’nde birkaç yıl boyunca radyum D ve polonyumun biriktiği 1,5 gramlık bir radyum stokunun varlığı, 1930’lu yıllarda yapılan deneylerin ve özellikle de Irène Curie’nin 1926’da evlendiği Frédéric Joliot ile birlikte gerçekleştirdiği deneylerin başarısına belirleyici bir katkıda bulundu (bkz. Joliot-Curie, Frédéric ve Irène). Bu çalışmalar, Sir James Chadwick’in nötronu keşfetmesine ve özellikle de 1934 yılında Irène ve Frédéric Joliot-Curie’nin yapay radyoaktiviteyi keşfetmesine zemin hazırlamıştır. Bu keşiften birkaç ay sonra Marie Curie, radyasyonun etkisiyle ortaya çıkan aplastik anemi sonucu hayatını kaybetti. Fiziğe katkısı, sadece kendisine iki Nobel Ödülü verilmesiyle önemi ortaya konan kendi çalışmalarıyla değil, sonraki nesil nükleer fizikçiler ve kimyacılar üzerindeki etkisi nedeniyle de çok büyük olmuştur. Marie Curie, Irène Joliot-Curie ile birlikte Encyclopædia Britannica’nın 13. baskısı (1926) için radyum maddesini yazmıştır.</p><p>1995 yılında Marie Curie’nin külleri Paris’teki Panthéon’a gömüldü; kendi başarılarından dolayı bu onura layık görülen ilk kadın oldu. Radyum Enstitüsü’nün Curie Pavyonu’ndaki ofisi ve laboratuvarı Curie Müzesi olarak korunmaktadır.</p>
+            <p>Marie Curie, iki farklı bilim dalında Nobel Ödülü kazanarak modern fizik ile kimyanın yönünü değiştiren Polonya doğumlu Fransız bilim insanıdır. 7 Kasım 1867'de Varşova'da doğan Maria Skłodowska, radyoaktivite kavramını tanımlayıp polonyum ile radyumu bularak atomun parçalanmaz sayıldığı bir çağın sınırlarını yıktı. Bu yazıda onun Rus egemenliğindeki çocukluğundan Paris laboratuvarlarına, savaş cephelerinden Panthéon'a uzanan yaşamını dönemin siyasi ve toplumsal koşulları içinde inceleyeceksiniz.</p>
+
+<figure><a href="https://gurkanozsoy.com/wp-content/uploads/2024/09/marie-curie.png"><img loading="lazy" decoding="async" src="https://gurkanozsoy.com/wp-content/uploads/2024/09/marie-curie-195x300.png" alt="Marie Curie portresi" width="195" height="300" class="alignleft"></a></figure>
+
+<h2>Rus egemenliğindeki Varşova'dan Paris'e uzanan eğitim yolculuğu</h2>
+
+<p>Maria Skłodowska, 19. yüzyılın ikinci yarısında Rus İmparatorluğu'na bağlı Polonya Kongre Krallığı'nda dünyaya geldi. Polonya Kongre Krallığı, 1815 Viyana Kongresi sonrasında Rus Çarlığı'nın yönetimine giren yarı özerk bir bölgeydi ama 1863 Ocak Ayaklanması'nın bastırılmasıyla ağır bir Ruslaştırma politikası altında kaldı. Okullarda Lehçe tarih ve edebiyat öğretimi kısıtlanırken kadınların üniversiteye kabul edilmesi yasaktı. Matematik ve fizik öğretmeni olan babası Władysław Skłodowski, başarısız bir yatırım yüzünden birikimlerini kaybedince aile geçim sıkıntısına düştü.</p>
+
+<p>Genç Maria keskin hafızasıyla erken yaşta öne çıkıp 16 yaşında Rus lisesini altın madalyayla bitirdi. Resmi üniversite kapıları kapalı kalınca milliyetçi çevrelerin gizlice örgütlediği "özgür üniversite" olarak da anılan Uçan Üniversite'ye (Uniwersytet Latający) katıldı. Polis baskınlarından korunmak için derslerin sürekli farklı evlere taşındığı bu yeraltı eğitim ağında hem ders dinledi hem kadın işçilere Lehçe kitap okudu. Aile bütçesini ayakta tutmak için 18 yaşında mürebbiye olarak çalışmaya başladı ve bu yıllarda evlilikle sonuçlanmayan sarsıcı bir aşk ilişkisi yaşadı.</p>
+
+<p>Mürebbiyelikten kazandığı parayı kız kardeşi Bronisława'nın Paris'teki tıp eğitimine aktardı. İki kardeşin anlaşması açıktı: Bronisława doktor olduktan sonra Maria'yı yanına çağıracaktı. Bu dayanışma sayesinde 1891'de Paris'e ulaşan Maria, adını Marie biçiminde kullanarak Sorbonne'a kaydoldu. Öğrenci evinin ısıtmasız çatı katında gecelere dek çalışıp çoğu gününü ekmek, tereyağı ve çayla geçirdi.</p>
+
+<p>Sorbonne'da Paul Appell, Gabriel Lippmann ve Edmond Bouty gibi önde gelen fizikçilerin derslerini izledi. Aynı çevrede Jean Perrin, Charles Maurain ve Aimé Cotton ile tanışarak dönemin en dinamik bilim ağlarından birine girdi. Emeklerinin karşılığı gecikmedi. 1893'te fizik bilimleri lisansını birincilikle bitirip Gabriel Lippmann'ın araştırma laboratuvarına girdi, ertesi yıl da matematik bilimleri lisansını ikincilikle tamamladı.</p>
+
+<h2>Radyoaktivite, polonyum ve radyum nasıl keşfedildi?</h2>
+
+<p>Radyoaktivite ve yeni elementlerin keşfi, Marie Curie'nin Henri Becquerel'in 1896'daki uranyum gözlemini sistemli ölçümlerle başka maddelere uygulaması sonucunda doğdu. 1894 ilkbaharında tanıştığı fizikçi Pierre Curie ile 25 Temmuz 1895'te evlenen Marie, doktora tezi için güncel bir deney alanı arıyordu. Becquerel, uranyum tuzlarının dışarıdan ışık almadan fotoğraf plakalarını karartan bir ışınım yaydığını yeni bildirmişti. Marie Curie, bu gizemli ışınımın başka elementlerde bulunup bulunmadığını sorgulayarak araştırmaya başladı.</p>
+
+<p>Elektrometreyle yaptığı hassas ölçümler sonucunda toryumun da benzer ışınım yaydığını Alman fizikçi Gerhard Carl Schmidt ile aynı dönemde buldu. Bu olguya "radyoaktivite" adını verdi. Ardından doğal cevherleri test ederken şaşırtıcı bir durumla karşılaştı. Uranyum oksit bakımından zengin bir maden cevheri olan pitchblende (zift cevheri), içerdiği uranyum oranının açıklayabileceğinden çok daha yüksek bir etkinlik gösteriyordu.</p>
+
+<p>Marie Curie, bu fazlalığın cevherde çok küçük miktarda gizlenen bilinmeyen bir elementten kaynaklandığını öne sürdü. Pierre Curie kendi kristal araştırmalarını bir kenara bırakıp eşinin çalışmasına katıldı. İkili, tonlarca pitchblende cevherini ilkel bir ahşap barakada eritip ayrıştırarak uzun bir kimyasal arıtma sürecine girdi. 1898 yazında Marie'nin doğduğu toprakların anısına polonyum adını verdiği ilk yeni elementi, birkaç ay sonra da radyumu bilim dünyasına duyurdular.</p>
+
+<p>İki eş arasında net bir iş bölümü kuruldu. Pierre Curie yeni ışınımların fiziksel özelliklerini incelerken Marie Curie, Pierre'in öğrencilerinden kimyager André-Louis Debierne'in yardımıyla metalik halde saf radyum elde etmek için yıllarca uğraştı. Bu yoğun çaba, Haziran 1903'te Marie Curie'ye Fransa'da bir kadına verilen ilk fizik bilimleri doktorasını getirdi. Aynı yıl Pierre ile birlikte Londra'daki Royal Society'nin Davy Madalyası'nı kazandılar ve yıl sonunda Henri Becquerel ile Nobel Fizik Ödülü'nü paylaştılar.</p>
+
+<h2>Pierre Curie'nin ölümü sonrası Sorbonne ve 1911 Nobel Kimya Ödülü</h2>
+
+<p>1906'da Pierre Curie'nin beklenmedik ölümü Marie Curie'nin yaşamını derinden sarstı ama bilimsel çalışmalarını durdurmadı. Irène (1897) ve Ève (1904) adlı iki kızının doğumu da laboratuvar disiplinini aksatmamıştı. Marie Curie, 1900'de Sèvres'deki École Normale Supérieure'de fizik okutmanı olarak görev alıp deneysel gösterilere dayalı yeni bir öğretim yöntemi uygulamıştı. Aralık 1904'te Pierre Curie'nin yönettiği laboratuvara baş asistan olarak atanarak akademik kadroda yükselmişti.</p>
+
+<p>19 Nisan 1906'da Pierre Curie, Paris'te yağmurlu bir günde at arabasının altında kalarak hayatını kaybetti. Bu kaybın ardından Marie Curie, yarım kalan araştırmaları tek başına sürdürmeye karar verdi. 13 Mayıs 1906'da Sorbonne yönetimi, Pierre Curie'den boşalan profesörlük kürsüsünü Marie'ye verdi. Böylece Sorbonne'da ders veren ilk kadın olarak Fransız üniversite tarihine geçti.</p>
+
+<p>1908'de unvanlı profesör (kürsü sahibi profesör) konumuna yükselen Marie Curie, 1910'da radyoaktivite bilgisini sistemleştiren temel eseri <em>Traité de radioactivité</em>'yi yayımladı. Ertesi yıl saf radyumu ayrıştırması ve özelliklerini belirlemesi nedeniyle 1911 Nobel Kimya Ödülü'nü tek başına kazandı. İki farklı bilim dalında Nobel alan ilk ve tek bilim insanı oldu. 1914'e gelindiğinde Paris Üniversitesindeki Radyum Enstitüsünün (Institut du Radium) yeni laboratuvar binalarının tamamlandığını gördü.</p>
+
+<h2>Marie Curie kronolojisi: 1867-1995</h2>
+
+<p>Marie Curie'nin yaşamındaki başlıca dönemeçleri ve kurum tarihindeki yerini aşağıdaki kronoloji tablosunda toplu biçimde görebilirsiniz. Tablodaki tarihler dönemin resmi üniversite kayıtları, Nobel Vakfı arşivleri ve aile belgeleriyle örtüşür.</p>
+
+<table>
+<thead>
+<tr>
+<th>Tarih</th>
+<th>Olay veya kurum</th>
+<th>Tarihsel önemi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7 Kasım 1867</td>
+<td>Varşova'da doğumu</td>
+<td>Rus İmparatorluğu altındaki Polonya Kongre Krallığı'nda Maria Skłodowska adıyla doğdu.</td>
+</tr>
+<tr>
+<td>1891</td>
+<td>Paris'e gidişi</td>
+<td>Sorbonne'da fizik ve matematik eğitimi almak için Fransa'ya yerleşti.</td>
+</tr>
+<tr>
+<td>1893-1894</td>
+<td>Lisans dereceleri</td>
+<td>Fizik lisansını birincilikle, matematik lisansını ikincilikle bitirdi.</td>
+</tr>
+<tr>
+<td>25 Temmuz 1895</td>
+<td>Pierre Curie ile evliliği</td>
+<td>Radyoaktivite araştırmalarının temelini atan bilimsel ortaklık kuruldu.</td>
+</tr>
+<tr>
+<td>1898</td>
+<td>Polonyum ve radyum keşfi</td>
+<td>Pitchblende cevherinden iki yeni radyoaktif element tanımlandı.</td>
+</tr>
+<tr>
+<td>1903</td>
+<td>Doktora, Davy Madalyası ve Nobel</td>
+<td>Bilim doktorasını aldı, Nobel Fizik Ödülü'nü Becquerel ve Pierre Curie ile paylaştı.</td>
+</tr>
+<tr>
+<td>19 Nisan 1906</td>
+<td>Pierre Curie'nin ölümü</td>
+<td>13 Mayıs'ta eşinin kürsüsüne atanarak Sorbonne'da ders veren ilk kadın oldu.</td>
+</tr>
+<tr>
+<td>1910-1911</td>
+<td>Temel inceleme ve ikinci Nobel</td>
+<td><em>Traité de radioactivité</em> yayımlandı, 1911 Nobel Kimya Ödülü'nü tek başına aldı.</td>
+</tr>
+<tr>
+<td>1914-1918</td>
+<td>Radyum Enstitüsü ve savaş</td>
+<td>Enstitü inşaatı bitti, kızı Irène ile cephede X-radyografisi kullanımını yaygınlaştırdı.</td>
+</tr>
+<tr>
+<td>1921</td>
+<td>ABD yolculuğu</td>
+<td>Başkan Warren G. Harding, Amerikalı kadınların bağışıyla alınan 1 gram radyumu sundu.</td>
+</tr>
+<tr>
+<td>1932</td>
+<td>Varşova Radyum Enstitüsü</td>
+<td>Kız kardeşi Bronisława'nın yönettiği enstitünün açılışına katıldı.</td>
+</tr>
+<tr>
+<td>4 Temmuz 1934</td>
+<td>Sallanches yakınlarında ölümü</td>
+<td>Uzun süreli radyasyon maruziyetinin yol açtığı aplastik anemi sonucu öldü.</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>Panthéon'a nakil</td>
+<td>Kendi bilimsel başarılarıyla Panthéon'a gömülen ilk kadın oldu.</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Birinci Dünya Savaşı, Radyum Enstitüsü ve uluslararası bilim diplomasisi</h2>
+
+<p>Birinci Dünya Savaşı patlak verdiğinde Marie Curie, laboratuvar masasını bırakıp bilimsel bilgisini doğrudan cephe tıbbına yöneltti. Savaş yıllarında kızı Irène'in yardımıyla yaralı askerlerdeki şarapnel ve kurşunları hızla tespit eden X-radyografisi uygulamalarını geliştirdi. Mobil röntgen araçları donatılıp cephe gerisinde çok sayıda sağlık personeli eğitildi. Savaş bittiğinde, 1918'de Irène'in de kadrosuna katıldığı Radyum Enstitüsü tam kapasiteyle çalışmaya başladı ve kısa sürede nükleer fizik ile kimyanın uluslararası merkezlerinden biri haline geldi.</p>
+
+<p>1920'li yıllarda Marie Curie artık dünya çapında tanınan bir bilim otoritesiydi. 1922'den itibaren Fransız Tıp Akademisi üyesi olarak radyoaktif maddelerin kimyasını ve tıbbi uygulamalarını inceledi. 1921'de iki kızıyla Amerika Birleşik Devletleri'ne giderek büyük bir ilgiyle karşılandı. Başkan Warren G. Harding, Amerikalı kadınların topladığı bağışlarla satın alınan 1 gram radyumu laboratuvar araştırmaları için kendisine teslim etti.</p>
+
+<p>Bilim diplomasisi bu dönemde Marie Curie'nin gündeminde geniş yer tuttu. Belçika, Brezilya, İspanya ve Çekoslovakya'da konferanslar vererek genç araştırmacıları destekledi. Milletler Cemiyeti Konseyi tarafından Uluslararası Entelektüel İş Birliği Komisyonu üyeliğine getirildi. Paris'teki Curie Vakfının büyümesini yakından izlerken 1932'de Varşova'da kız kardeşi Bronisława'nın müdürü olduğu Radyum Enstitüsünün açılışını görmek onu ayrıca mutlu etti.</p>
+
+<p>Marie Curie'nin uzun vadeli bilimsel öngörülerinden biri, hem tıbbi tedaviler hem nükleer fizik deneyleri için yoğun radyoaktif kaynak biriktirme zorunluluğunu erken kavramasıydı. 1930 sonrasında parçacık hızlandırıcıları geliştirilene dek Paris'teki Radyum Enstitüsünde radyum D ve polonyumun biriktiği 1,5 gramlık radyum stoku benzersiz bir araştırma aracı işlevi gördü. Bu kaynak, Irène Curie ile 1926'da evlendiği Frédéric Joliot'nun 1930'lardaki deneylerinin önünü açtı. Aynı araştırma hattı, Sir James Chadwick'in 1932'de nötronu ve Irène ile Frédéric Joliot-Curie'nin 1934'te yapay radyoaktiviteyi bulmasına zemin hazırladı. Marie Curie, kızının bu büyük başarısından birkaç ay sonra, yıllarca korumasız biçimde maruz kaldığı radyasyonun neden olduğu aplastik anemi yüzünden 4 Temmuz 1934'te Sallanches yakınlarında hayata veda etti.</p>
+
+<h2>Tarihçiler Marie Curie'nin bilimsel mirasını nasıl değerlendiriyor?</h2>
+
+<p>Modern bilim tarihçileri Marie Curie'yi yalnız çalışan münzevi bir deha olarak değil, 20. yüzyıl büyük laboratuvar kültürünün kurucularından biri olarak okuyor. Birincil kaynaklar arasında onun 1903 tarihli doktora tezi, 1910'daki <em>Traité de radioactivité</em> kitabı, 1923'te yazdığı <em>Pierre Curie</em> biyografisi, laboratuvar defterleri ve kızı Irène Joliot-Curie ile <em>Encyclopædia Britannica</em>'nın 13. baskısı (1926) için kaleme aldığı radyum maddesi yer alır. İkincil çalışmalarda ise kızı Ève Curie'nin 1937'de yayımlanan klasik biyografisinin yanı sıra Susan Quinn ve Barbara Goldsmith gibi araştırmacıların arşiv belgelerine dayanan eleştirel kitapları öne çıkar.</p>
+
+<p>Tarih yazımında belgeli gerçeklerle popüler rivayetleri ayırmak gerekir. Yaygın anlatılarda Marie Curie'nin radyasyon tehlikesini bile bile görmezden geldiği ileri sürülür ama dönem belgeleri başka bir tablo çizer. 1900'lerin başında iyonlaştırıcı radyasyonun kemik iliği üzerindeki uzun vadeli yıkıcı etkileri henüz tıbben anlaşılmamıştı. Aplastik anemi, kemik iliğinin yeterli kan hücresi üretememesiyle ortaya çıkan ciddi bir kan hastalığıdır ve bu risk ancak 1920'lerin sonunda net biçimde belgelenmeye başladı.</p>
+
+<p>Bilim tarihçilerinin ortaklaştığı kalıcı etkileri birkaç başlıkta toplayabilirsiniz:</p>
+
+<ul>
+<li><strong>Atom anlayışının dönüşümü:</strong> Radyoaktivitenin kimyasal tepkime değil atom çekirdeğine özgü bir özellik olduğunu göstererek nükleer fiziğin kapısını araladı.</li>
+<li><strong>Kurumsal bilim modeli:</strong> Paris ve Varşova'daki Radyum Enstitüleriyle temel fizik araştırmalarını tıp uygulamalarıyla buluşturan bir laboratuvar geleneği kurdu.</li>
+<li><strong>Akademide kadın temsili:</strong> Sorbonne'da kürsü alan ilk kadın ve Nobel kazanan ilk kadın olarak kadınların bilim kurumlarındaki konumunu kalıcı biçimde değiştirdi.</li>
+<li><strong>Uluslararası bilim iş birliği:</strong> Milletler Cemiyeti bünyesindeki çalışmaları ve farklı kıtalardaki konferanslarıyla bilimsel bilginin sınır aşan paylaşımını savundu.</li>
+<li><strong>Kültürel hafıza:</strong> 1995'te küllerinin Paris'teki Panthéon'a, yani Fransa'nın ulusal anıt mezarına kendi başarılarıyla taşınan ilk kadın olması, kamusal tarihte nadir bir tanınma yarattı.</li>
+</ul>
+
+<p>Bugün Radyum Enstitüsünün Curie Pavyonundaki ofisi ve laboratuvarı Curie Müzesi olarak korunuyor. Laboratuvar defterlerinin bir bölümü yüksek radyoaktivite yüzünden hâlâ özel kurşun muhafazalarda saklanıyor. Bu ayrıntı bile onun hangi bedellerle çalıştığını sessizce hatırlatır.</p>
+
+<h2>Sonuç</h2>
+
+<p>Marie Curie, Rus İmparatorluğu'nun kısıtlayıcı koşullarında başlayan öğrenim tutkusunu Paris'te modern fiziğin temellerini sarsan keşiflere dönüştürdü. Polonyum ve radyumu bularak, iki farklı alanda Nobel Ödülü alarak ve yeni kuşak nükleer fizikçilere yol açan bir enstitü kurarak bilim tarihine silinmez bir iz bıraktı. Yaşamına dönemin siyasi engelleri ve laboratuvar belgeleri ışığında baktığınızda, karşınızda romantik bir efsane değil, disiplinli deneyciliği ve kurumsal vizyonuyla çağı aşan bir bilim insanı görürsünüz.</p>
+
+<h2>Sık sorulan sorular</h2>
+
+<h3>Marie Curie neden iki farklı alanda Nobel Ödülü aldı?</h3>
+<p>1903 Nobel Fizik Ödülü'nü radyoaktivite olgusunu keşfetmesi ve incelemesi nedeniyle Henri Becquerel ile eşi Pierre Curie'yle paylaştı. 1911 Nobel Kimya Ödülü'nü ise saf radyumu metalik halde ayrıştırması ve kimyasal özelliklerini tanımlaması yüzünden tek başına kazandı.</p>
+
+<h3>Polonyum elementine bu ad neden verildi?</h3>
+<p>Marie Curie, 1898 yazında keşfettiği bu yeni elemente doğduğu ülke olan Polonya'nın Latince adından esinlenerek polonyum adını verdi. O dönemde Polonya haritada bağımsız bir devlet değildi ve bu adlandırma doğduğu topraklara duyduğu bağlılığın açık bir ifadesiydi.</p>
+
+<h3>Marie Curie hangi hastalıktan hayatını kaybetti?</h3>
+<p>Marie Curie, 4 Temmuz 1934'te Fransa'nın Sallanches kenti yakınlarında aplastik anemi nedeniyle öldü. Tıbbi değerlendirmeler, kemik iliğinin kan hücresi üretimini durduran bu hastalığın yıllarca süren korumasız radyasyon maruziyetinden kaynaklandığını gösterir.</p>
+
+<h3>Marie Curie'nin Panthéon'a gömülmesi neden özel bir anlam taşır?</h3>
+<p>Paris'teki Panthéon, Fransa tarihine damga vuran devlet insanları, yazarlar ve bilim insanlarının defnedildiği ulusal anıt mezardır. Marie Curie'nin külleri 1995'te buraya taşındığında, bir eşin gölgesinde değil doğrudan kendi bilimsel başarılarıyla bu onura erişen ilk kadın oldu.</p>
+
+<h3>Radyum Enstitüsündeki 1,5 gramlık radyum stoku neden bu kadar değerliydi?</h3>
+<p>1930'dan sonra parçacık hızlandırıcıları yaygınlaşana dek atom çekirdeğini incelemek için güçlü doğal radyoaktif kaynaklara ihtiyaç vardı. Paris'teki bu stok, Irène ve Frédéric Joliot-Curie'nin yapay radyoaktiviteyi keşfetmesine ve nötronun bulunmasına giden deney zincirini mümkün kıldı.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+<li>Curie, Marie. <em>Recherches sur les substances radioactives</em> (Doktora tezi, Paris, 1903).</li>
+<li>Curie, Marie. <em>Traité de radioactivité</em> (Paris: Gauthier-Villars, 1910).</li>
+<li>Curie, Marie. <em>Pierre Curie</em> (New York: Macmillan, 1923).</li>
+<li>Curie, Marie ve Irène Joliot-Curie. "Radium", <em>Encyclopædia Britannica</em>, 13. baskı (1926).</li>
+<li>Nobel Vakfı Resmî Arşivi: 1903 Nobel Fizik Ödülü ve 1911 Nobel Kimya Ödülü biyografik kayıtları.</li>
+<li>Curie Müzesi (Musée Curie, Institut Curie, Paris) arşiv ve koleksiyon kayıtları.</li>
+</ul>
+
+<h2>İleri okuma</h2>
+
+<ul>
+<li>Curie, Ève. <em>Madame Curie</em> (ilk baskı 1937; Türkçe çevirileri çeşitli yayınevlerince basılmıştır).</li>
+<li>Quinn, Susan. <em>Marie Curie: A Life</em> (New York: Simon &amp; Schuster, 1995).</li>
+<li>Goldsmith, Barbara. <em>Obsessive Genius: The Inner World of Marie Curie</em> (New York: W. W. Norton, 2005).</li>
+<li>Pasachoff, Naomi. <em>Marie Curie and the Science of Radioactivity</em> (Oxford University Press, 1996).</li>
+</ul>
         </main>
     </article>
 </body>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>NIST Post-Kuantum Kriptografi Standartları ve Q-Day | Yazı Arşivi</title>
+    <meta name="description" content="NIST FIPS 203, 204 ve 205 standartlarını, Q-Day tehdidini, kafes tabanlı kriptografiyi ve hibrit geçiş mimarilerini teknik olarak inceleyin.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>NIST Post-Kuantum Kriptografi Standartları ve Q-Day</h1>
+            <div class="meta">
+                <time>2026-11-02</time>
+                <span class="badge">Notlar</span>
+                
+            </div>
+        </header>
+        <main>
+            <p>NIST post-kuantum kriptografi standartları ve Q-Day eşiği, kuantum bilgisayarların mevcut açık anahtarlı şifreleme sistemlerini kırma potansiyeline karşı küresel siber güvenlik altyapısının kökten yeniden inşa edilmesini ifade eden teknik bir dönüşüm sürecidir. Amerika Birleşik Devletleri Ulusal Standartlar ve Teknoloji Enstitüsü (NIST) tarafından resmileştirilen FIPS 203, FIPS 204 ve FIPS 205 yönergeleri, modern dünyayı ayakta tutan RSA ve Eliptik Eğri Kriptografisi (ECC) gibi temel algoritmaların yerini alacak kuantum dayanıklı matematiksel mimarileri belirlemiştir. Bu dönüşüm; bankacılık işlemlerinden askeri haberleşmeye, bulut altyapılarından internet protokollerine (TLS/HTTPS) kadar dijital ekosistemin tamamını doğrudan ilgilendiren zorunlu bir güvenlik devrimidir.</p>
+
+<h2>Q-Day Nedir ve Kuantum Bilgisayarlar Klasik Kriptografiyi Nasıl Tehdit Ediyor?</h2>
+<p>Q-Day (Kuantum Günü), hata düzeltmeli ve yeterli kübit kapasitesine sahip bir kuantum bilgisayarın, dünya genelinde kullanılan açık anahtarlı şifreleme sistemlerini (RSA, Diffie-Hellman, ECDSA) pratik süreler içinde kırabildiği kuramsal ve operasyonel kırılma anıdır. Klasik bilgisayarlar için yüz binlerce yıl sürecek matematiksel ayrık logaritma ve tam sayı çarpanlarına ayırma problemleri, kuantum bilgisayarların kuantum üst üste binme (superposition) ve kuantum dolanıklık (entanglement) özellikleriyle saniyeler veya saatler mertebesinde çözülebilir hale gelmektedir. Bu durum, internet üzerindeki tüm güvenli veri iletiminin, kimlik doğrulama mekanizmalarının ve dijital imzaların tek bir teknolojik eşikle tamamen savunmasız kalması anlamına gelir.</p>
+
+<h3>Shor Algoritması ve Açık Anahtarlı Şifrelemenin Matematiksel Çöküşü</h3>
+<p>Kuantum hesaplamanın klasik kriptografi üzerindeki yıkıcı etkisi, matematikçi Peter Shor tarafından 1994 yılında geliştirilen Shor Algoritması'na dayanmaktadır. Shor Algoritması, klasik hesaplama karmaşıklığında alt-üstel (sub-exponential) zaman alan tam sayı çarpanlarına ayırma ve ayrık logaritma problemlerini, kuantum Fourier dönüşümü (QFT) kullanarak polinom zamanlı $O((\log N)^3)$ karmaşıklığına indirmektedir. Günümüzde e-ticaret altyapısını, web sitelerinin SSL/TLS sertifikalarını ve blokzincir ağlarını koruyan RSA-2048 veya 256-bit Eliptik Eğri (ECC) anahtarları, yeterli mantıksal kübite sahip bir kuantum makine karşısında hiçbir matematiksel direnç gösterememektedir.</p>
+<p>Yaklaşık 4.000 ila 10.000 kararlı mantıksal (hata düzeltmeli) kübitten oluşan bir kuantum işlemci, RSA-2048 şifrelemesini birkaç saat içinde kırabilecek kapasiteye ulaşacaktır. Geleneksel açık anahtarlı şifreleme yöntemleri, tek yönlü fonksiyonların (one-way functions) tersine çevrilmesinin zorluğuna dayanır; ancak Shor Algoritması bu matematiksel periyodikliği kuantum girişim desenleriyle doğrudan tespit edebildiği için fonksiyonun tek yönlülük varsayımını temelden çökertmektedir. Bu durum, şifreleme anahtarlarının uzunluğunu artırmanın (örneğin RSA-4096'ya geçmenin) kuantuma karşı koruma sağlamadığını, algoritmanın kendisinin değiştirilmesi gerektiğini ortaya koymaktadır.</p>
+
+<h3>Grover Algoritması ve Simetrik Şifreleme Sistemlerinin Durumu</h3>
+<p>Simetrik şifreleme sistemleri (AES) ve kriptografik özetleme (hash) fonksiyonları (SHA-2, SHA-3) ise Lov Grover tarafından 1996 yılında geliştirilen Grover Algoritması'nın tehdidi altındadır. Grover Algoritması, yapılandırılmamış veri tabanlarında veya anahtar uzaylarında arama yaparken klasik algoritmalara kıyasla karesel bir hızlanma (quadratic speedup) sağlayarak karmaşıklığı $O(N)$ seviyesinden $O(\sqrt{N})$ seviyesine düşürmektedir. Bu matematiksel gerçeklik, klasik kaba kuvvet (brute-force) saldırılarına karşı güvenli kabul edilen sistemlerin efektif güvenlik seviyesini yarı yarıya azaltmaktadır.</p>
+<p>Pratik bir senaryoda AES-128 algoritması, Grover Algoritması karşısında yalnızca 64-bitlik bir güvenlik marjı sunabilmekte ve bu durum günümüz süper bilgisayarları ile kuantum işlemcilerin ortak saldırılarına karşı riskli kabul edilmektedir. Ancak simetrik şifreleme sistemlerinde matematiksel yapıyı bütünüyle terk etmeye gerek yoktur; anahtar uzunluğunu iki katına çıkarmak güvenliği sağlamak için yeterlidir. Örneğin AES-256 algoritması, Grover saldırısı sonrasında bile 128-bitlik bir kuantum sonrası güvenlik derinliği sunduğu için post-kuantum çağında da güvenilirliğini korumayı sürdürmektedir.</p>
+
+<h3>"Şimdi Topla, Sonra Çöz" (Harvest Now, Decrypt Later - HNDL) Stratejisi</h3>
+<p>Q-Day'in gelecekte gerçekleşecek olması, tehdidin bugünden itibaren aktif olmadığı anlamına gelmemektedir; yabancı istihbarat servisleri ve gelişmiş kalıcı tehdit (APT) aktörleri "Şimdi Topla, Sonra Çöz" (HNDL) operasyonlarını küresel ölçekte yürütmektedir. Bu saldırı modelinde siber saldırganlar, devletlerin diplomatik yazışmalarını, kritik altyapı telemetri verilerini, kurumsal fikri mülkiyet dosyalarını ve askeri haberleşme trafiğini bugün şifreli haldeyken kitleler halinde kaydetmekte ve depolamaktadır. Kuantum bilgisayarlar operasyonel olgunluğa ulaştığı gün, geçmişte depolanan bu veriler geriye dönük olarak çözülecektir.</p>
+<p>Ticari sırlar, gizli istihbarat verileri veya vatandaşlık sağlık kayıtları gibi gizlilik ömrü 20 ila 50 yıl arasında değişen stratejik bilgilerin tamamı HNDL saldırısının doğrudan hedefidir. Bir kurumun verilerinin gizliliği on yıl sonra bile kritik önem taşıyorsa, o kurumun kriptografik geçişi Q-Day tarihini beklemeden derhal tamamlaması zorunludur. Dolayısıyla HNDL doktrini, post-kuantum kriptografiye geçişi geleceğin değil, bugünün en acil güvenlik gereksinimi haline getirmiştir.</p>
+
+<h2>NIST Tarafından Yayımlanan FIPS Standartları ve Algoritmik Mimariler Nelerdir?</h2>
+<p>NIST tarafından resmileştirilen FIPS (Federal Information Processing Standards) yönergeleri, kuantum bilgisayarların çözmekte yetersiz kaldığı karmaşık matematiksel problemler üzerine inşa edilmiş üç temel post-kuantum kriptografi standardını içermektedir. 2016 yılında başlatılan ve sekiz yılı aşkın bir süre boyunca dünyanın önde gelen yüzlerce kriptoloğu tarafından yürütülen eleme süreçlerinin ardından FIPS 203, FIPS 204 ve FIPS 205 standartları küresel ölçekte yürürlüğe girmiştir. Bu standartlar, veri şifreleme ve dijital imza süreçlerinin ayrılmaz iki temel sacayağını oluşturmaktadır.</p>
+
+<table class='table-responsive'>
+  <thead>
+    <tr>
+      <th>Standart Kodu</th>
+      <th>Algoritma Adı</th>
+      <th>Matematiksel Aile</th>
+      <th>Temel İşlevi</th>
+      <th>Klasik Eşdeğeri</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>FIPS 203</strong></td>
+      <td>ML-KEM (CRYSTALS-Kyber)</td>
+      <td>Modül Kafesleri (Module-LWE)</td>
+      <td>Genel Anahtar Kapsülleme (KEM)</td>
+      <td>RSA KEM, ECDH Anahtar Değişimi</td>
+    </tr>
+    <tr>
+      <td><strong>FIPS 204</strong></td>
+      <td>ML-DSA (CRYSTALS-Dilithium)</td>
+      <td>Modül Kafesleri (Module-LWE)</td>
+      <td>Birincil Dijital İmza</td>
+      <td>RSA İmzası, ECDSA, Ed25519</td>
+    </tr>
+    <tr>
+      <td><strong>FIPS 205</strong></td>
+      <td>SLH-DSA (SPHINCS+)</td>
+      <td>Durumsuz Özetleme Ağaçları</td>
+      <td>Yedek / Durumsuz Dijital İmza</td>
+      <td>Geleneksel Hash Tabanlı İmzalar</td>
+    </tr>
+    <tr>
+      <td><strong>FIPS 206 (Taslak)</strong></td>
+      <td>FN-DSA (FALCON)</td>
+      <td>NTRU Kafesleri (Hızlı Fourier)</td>
+      <td>Düşük Bant Genişlikli İmza</td>
+      <td>Kompakt ECC İmzaları</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>FIPS 203: ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism)</h3>
+<p>FIPS 203 standardı, daha önce CRYSTALS-Kyber olarak bilinen ve iki tarafın güvensiz bir iletişim kanalı üzerinden ortak bir gizli anahtar oluşturmasını sağlayan modül kafesi tabanlı bir anahtar kapsülleme mekanizmasıdır (KEM). ML-KEM; ML-KEM-512, ML-KEM-768 ve ML-KEM-1024 olmak üzere üç farklı güvenlik parametresi setiyle tanımlanmıştır. İnternet Mühendisliği Görev Gücü (IETF) ve siber güvenlik otoriteleri, genel internet trafiğinde (TLS 1.3) güvenlik ve performans dengesi açısından ML-KEM-768 varyantını birincil tercih olarak konumlandırmaktadır.</p>
+<p>Klasik Diffie-Hellman yaklaşımından farklı olarak KEM sistemlerinde, alıcı taraf bir genel anahtar üretir, gönderici bu genel anahtarı kullanarak hem bir gizli anahtar hem de bu gizli anahtarın şifrelenmiş kapsülünü (ciphertext) oluşturur. Alıcı kendi özel anahtarıyla kapsülü açarak ortak gizli anahtara ulaşır. ML-KEM'in en büyük avantajı, çok düşük işlemci döngüleriyle çalışabilmesi ve şifreleme/çözme işlemlerini klasik RSA sistemlerine kıyasla çok daha hızlı gerçekleştirebilmesidir.</p>
+
+<h3>FIPS 204: ML-DSA (Module-Lattice-Based Digital Signature Algorithm)</h3>
+<p>FIPS 204 standardı, daha önce CRYSTALS-Dilithium adıyla anılan ve belgelerin, yazılım paketlerinin ve web oturumlarının kimlik doğrulamasını sağlayan birincil dijital imza algoritmasıdır. Algoritma, "Fiat-Shamir with Aborts" teknik çerçevesine ve modül kafesleri üzerindeki Hata ile Öğrenme (Module-LWE) problemine dayanmaktadır. Güvenlik seviyelerine göre ML-DSA-44, ML-DSA-65 ve ML-DSA-87 olmak üzere üç temel türe ayrılmaktadır.</p>
+<p>ML-DSA, modern yazılım dağıtım süreçlerinin, işletim sistemi çekirdek doğrulama adımlarının ve bankacılık kimlik denetimlerinin kuantuma dayanıklı hale getirilmesinde standart referanstır. İmza oluşturma ve imza doğrulama adımlarında yüksek matematiksel hız sunmakla birlikte, klasik ECDSA imzalarına kıyasla çok daha büyük veri boyutları üretmektedir. Bu durum, veri tabanlarında ve ağ paketlerinde imza boyutlarına ayrılan bellek alanlarının güncellenmesini zorunlu kılmaktadır.</p>
+
+<h3>FIPS 205: SLH-DSA (Stateless Hash-Based Digital Signature Algorithm)</h3>
+<p>FIPS 205 standardı, SPHINCS+ algoritmasından türetilen ve hiçbir kafes matematiği varsayımına dayanmayan durumsuz özetleme tabanlı bir dijital imza algoritmasıdır. Bu standart, kafes tabanlı kriptografiye (Lattice-based cryptography) karşı gelecekte teorik bir matematiksel açık bulunması ihtimaline karşı geliştirilmiş küresel bir "sigorta poliçesi" veya yedekleme mekanizması niteliğindedir. Güvenliği yalnızca kriptografik özetleme fonksiyonlarının (SHA-256 veya SHAKE-256) ikinci ters görüntü direnci (second preimage resistance) prensibine dayanır.</p>
+<p>Durumsuz (stateless) yapısı, eski hash tabanlı imza şemalarının (LMS veya XMSS gibi) aksine sistemin daha önce kaç imza attığını dahili belleğinde saymasını ve takip etmesini gerektirmez. Bu özellik, sistem çökmesi veya sanal makinelerin önceki durumlarına döndürülmesi (state rollback) durumunda oluşabilecek felaket boyutundaki güvenlik zafiyetlerini tamamen ortadan kaldırır. Ancak SLH-DSA'nın ürettiği imzalar kilobaytlar mertebesinde devasa boyutlara ulaştığı için genel web trafiği yerine, imza boyutunun önemsiz olduğu uzun vadeli belge mühürleme ve donanım yazılımı (firmware) imzalama alanlarında tercih edilmektedir.</p>
+
+<h2>Kafes Tabanlı Kriptografi (Lattice-Based Cryptography) ve Matematiksel Temelleri</h2>
+<p>Kafes tabanlı kriptografi, periyodik dalga yapıları içermeyen çok boyutlu uzaylardaki geometrik kafes noktalarının bulunmasının hesaplama zorluğuna dayanan ve Shor Algoritması'nın kuantum Fourier analizine karşı doğal bağışıklığa sahip olan matematiksel bir şifreleme ailesidir. $n$-boyutlu Öklid uzayında ($\mathbb{R}^n$) bağımsız baz vektörlerinin tam sayı katsayılı doğrusal kombinasyonları tarafından oluşturulan ayrık noktalar kümesine kafes ($\mathcal{L}$) adı verilir:</p>
+
+$$\mathcal{L} = \left\{ \sum_{i=1}^n c_i \mathbf{b}_i \;\middle|\; c_i \in \mathbb{Z} \right\}$$
+
+<p>Kafes kriptografisinin temel güvenlik gücü, yüksek boyutlu uzaylarda (genellikle $n > 500$) En Kısa Vektör Problemi (Shortest Vector Problem - SVP) ve En Yakın Vektör Problemi (Closest Vector Problem - CVP) gibi geometri problemlerinin klasik ve kuantum sistemler için çözülmesinin imkansız derecede zor olmasından kaynaklanmaktadır.</p>
+
+<blockquote>
+Kafes problemleri, kuantum bilgisayarların ustaca kullandığı periyodik simetriyi barındırmaz; yüzlerce boyutlu bir labirentte en kısa rotayı aramak kuantum parçacıklarının olasılık dalgalarını bile çaresiz bırakır.
+</blockquote>
+
+<h3>Hata ile Öğrenme (Learning With Errors - LWE) ve Modül Varyantı</h3>
+<p>Modern post-kuantum algoritmalarının merkezinde, Oded Regev tarafından 2005 yılında ortaya konulan Hata ile Öğrenme (LWE) problemi yer almaktadır. Standart doğrusal cebirde $A\mathbf{s} = \mathbf{b} \pmod q$ denklem sistemi Gauss eliminasyon yöntemiyle saniyeler içinde çözülebilirken; denkleme küçük bir rastgele hata vektörü ($\mathbf{e}$) eklendiğinde sistem $A\mathbf{s} + \mathbf{e} \equiv \mathbf{b} \pmod q$ biçimini alır ve gizli $\mathbf{s}$ vektörünün bulunması hesaplama açısından aşılamaz bir duvara dönüşür.</p>
+<p>Standart LWE algoritmaları aşırı büyük anahtar boyutları gerektirdiğinden, NIST standartlarında Module-LWE (M-LWE) mimarisi benimsenmiştir. M-LWE, polinom halkaları üzerindeki modülleri kullanarak hem kafeslerin rastgeleliğini korumakta hem de matris çarpımlarını Hızlı Sayı Teorik Dönüşümleri (Number Theoretic Transform - NTT) ile optimize ederek anahtar boyutlarını megabaytlardan kilobaytlara indirmektedir.</p>
+
+<pre><code># Basitleştirilmiş Module-LWE Anahtar Kapsülleme (KEM) Prensibi
+import numpy as np
+
+def generate_toy_mlwe_keys(dimension_n, modulus_q):
+    # Genel parametre matrisi A (kamusal bilgi)
+    A = np.random.randint(0, modulus_q, size=(dimension_n, dimension_n))
+    # Gizli anahtar vektörü: s (küçük katsayılı)
+    secret_s = np.random.choice([-1, 0, 1], size=dimension_n)
+    # Hata vektörü: e (küçük gürültü terimi)
+    error_e = np.random.choice([-1, 0, 1], size=dimension_n)
+    
+    # Genel Anahtar: b = A*s + e (mod q)
+    public_b = (np.dot(A, secret_s) + error_e) % modulus_q
+    return {"public": (A, public_b), "secret": secret_s}
+# Bu gürültülü lineer sistem kuantum Fourier analizini engeller.
+</code></pre>
+
+<p>Yukarıdaki basitleştirilmiş mekanizmada görüldüğü gibi, hata vektörü sistemin kesin periyodunu bozarak Shor Algoritması'nın kuantum durumlarını senkronize etmesini engellemektedir. Bir saldırgan genel anahtar olan $A$ ve $b$ değerlerini bilse dahi, aradaki rastgele hata payları kuantum girişimini sönümlendirdiği için gizli anahtar olan $s$ değerini geriye doğru hesaplayamamaktadır.</p>
+
+<h2>Finans, Bulut ve Savunma Sektörlerinde Kripto-Çeviklik (Crypto-Agility) ve Geçiş Stratejileri</h2>
+<p>Kripto-çeviklik, bir kurumun bilgi teknolojisi altyapısını, veri tabanlarını, donanım modüllerini ve yazılım protokollerini operasyonel kesintiye uğratmadan şifreleme algoritmalarını dinamik olarak değiştirebilme ve yenileyebilme kabiliyetidir. NIST standartlarının resmileşmesiyle birlikte statik kriptografik mimariler dönemi sona ermiş; sistemlerin aynı anda birden fazla algoritmayı destekleyebileceği esnek altyapı modelleri zorunlu hale gelmiştir. Başarılı bir post-kuantum geçişi, yazılımların kod seviyesinde sert kodlanmış (hardcoded) anahtar boyutlarından ve sabit imza uzunluklarından arındırılmasını gerektirir.</p>
+
+<h3>Hibrit Anahtar Değişimi (Hybrid Key Exchange) ve TLS 1.3 Entegrasyonu</h3>
+<p>Kurumların post-kuantum algoritmalarına geçerken benimsediği en güvenilir geçiş yöntemi, klasik bir algoritma ile kuantum dayanıklı bir algoritmanın bir arada çalıştırıldığı Hibrit Anahtar Değişimi modelidir. Örneğin modern internet güvenliğini sağlayan TLS 1.3 protokolünde, geleneksel eliptik eğri anahtar değişimi olan X25519 ile FIPS 203 standardı olan ML-KEM-768 birleştirilerek "X25519MLKEM768" hibrit anahtar değişimi mekanizması kullanılmaktadır.</p>
+<p>Bu çift kalkanlı mimaride paylaşılan nihai oturum anahtarı, hem klasik bileşenin hem de kuantum bileşenin ortak çıktısından türetilir. İletişimi dinleyen bir saldırganın şifreyi çözebilmesi için hem klasik eliptik eğriyi hem de yeni nesil kafes şifrelemesini aynı anda kırması gerekir. Böylece yeni onaylanan kuantum algoritmalarında gelecekte öngörülemeyen bir matematiksel zafiyet ortaya çıksa bile, sistem klasik şifreleme katmanı sayesinde korunmaya devam eder.</p>
+
+<h3>Ağ Paketleri, MTU Sınırları ve TCP Parçalanma (Fragmentation) Sorunları</h3>
+<p>Post-kuantum kriptografinin kurumsal ağlardaki en büyük mühendislik sancısı, genel anahtar ve dijital imza boyutlarının klasik sistemlere oranla yüzlerce kat daha büyük olmasıdır. Klasik bir ECDSA-P256 dijital imzası sadece 64 bayt iken, FIPS 204 (ML-DSA-65) imzası 3.309 bayt, FIPS 205 (SLH-DSA) imzası ise 17.088 bayta kadar çıkmaktadır. Benzer şekilde RSA-2048 genel anahtarı 256 bayt iken, ML-KEM-768 genel anahtarı 1.184 bayt yer kaplamaktadır.</p>
+<p>Bu devasa veri paketleri, standart internet ağlarında 1.500 bayt olan Maksimum İletim Birimi (MTU) eşiğini aşarak TCP paket parçalanmalarına (fragmentation) ve paket kayıplarına yol açmaktadır. Özellikle TLS el sıkışma (handshake) süreleri uzamakta, düşük bant genişlikli IoT cihazlarında, otomotiv ağ içi haberleşme protokollerinde (CAN bus) ve uydu iletişiminde ciddi gecikme (latency) sorunları baş göstermektedir. Şirketler, ağ altyapılarını ve güvenlik duvarlarını (firewall) bu büyük paketleri engel veya gecikme yaratmadan işleyecek şekilde yeniden yapılandırmak zorundadır.</p>
+
+<h2>Q-Day Takvimi ve Uluslararası Regülasyonların Zorunlu Kıldığı Yol Haritası</h2>
+<p>Uluslararası siber güvenlik otoriteleri, istihbarat kurumları ve askeri ittifaklar, Q-Day riskini karşılamak adına bağlayıcı geçiş takvimleri ilan ederek özel ve kamu sektörüne katı uyum zorunlulukları getirmiştir. Kuantum bilgisayarların kriptografik sistemleri tehdit edeceği dönemin 2030'lu yılların ilk yarısı olacağı öngörülmektedir. Bu doğrultuda Amerika Birleşik Devletleri Ulusal Güvenlik Ajansı (NSA) ve Beyaz Saray, Ticari Ulusal Güvenlik Algoritması Paketi (CNSA 2.0) direktiflerini yayımlamıştır.</p>
+
+<ul>
+  <li><strong>2025 - 2026 Dönemi:</strong> Kriptografik envanterin çıkarılması, donanım güvenlik modüllerinin (HSM) tespiti ve yazılım ekosisteminde hibrit anahtar değişimlerinin devreye alınması.</li>
+  <li><strong>2030 Eşiği:</strong> Kritik altyapılarda, askeri komuta kontrol sistemlerinde ve bulut hizmet sağlayıcılarında FIPS 203 ve FIPS 204'ün varsayılan şifreleme haline getirilmesi; yeni sistemlerde RSA kullanımının yasaklanması.</li>
+  <li><strong>2033 - 2035 Nihai Hedef:</strong> Eski (legacy) klasik şifreleme algoritmalarının tamamen yürürlükten kaldırılması ve finansal sistemlerde kuantuma dayanıksız tüm sertifikaların iptali.</li>
+</ul>
+
+<p>Avrupa Birliği Siber Güvenlik Ajansı (ENISA) ve NATO Siber Savunma Komutanlığı da benzer yol haritaları benimseyerek müttefik kuvvetlerin askeri kriptografik ağlarını post-kuantum standartlarına geçirmeye başlamıştır. Küresel finans sektörü (SWIFT, Visa, Mastercard), sınır ötesi ödeme kanallarında kuantum kaynaklı sahtecilikleri engellemek adına bankacılık HSM cihazlarının FIPS standartlarıyla sertifikalandırılmasını hızlandırmaktadır. Bu yasal takvimlere uyum sağlamayan kurumlar, yakın gelecekte uluslararası ticaret ağlarından ve dijital finans sistemlerinden dışlanma riskiyle karşı karşıya kalacaktır.</p>
+
+<h2>Sonuç: Kuantum Sonrası Dünyada Siber Güvenliğin Yeniden İnşası</h2>
+<p>NIST post-kuantum kriptografi standartlarının yayımlanması, bilişim güvenliği tarihindeki en büyük altyapı göçünün başlangıç işaretidir. Q-Day, henüz kesinleşmemiş bir gelecekte konumlanmış gibi görünse de HNDL saldırıları bu tehdidin bugünden itibaren aktif olarak yönetilmesini zorunlu kılmaktadır. Klasik şifreleme algoritmalarının yetersiz kaldığı bu yeni çağda, yalnızca güçlü algoritmalara sahip olmak yeterli değildir; kripto-çevik bir kurum kültürünü benimsemek de aynı derecede hayati bir öneme sahiptir.</p>
+<p>Geleceğin siber uzayında hayatta kalacak olanlar, kriptografik altyapılarını tek bir algoritmaya bağımlı kılmadan, modüler ve güncellenebilir tasarlayan kurumlar olacaktır. Matematiksel kafes mimarilerinin sunduğu bu yeni güvenlik kalkanı, kuantum hesaplamanın getireceği bilimsel devrimi güvenli bir dijital zeminde karşılamamıza olanak tanıyacaktır.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Q-Day gerçekleştiğinde mevcut Bitcoin ve blokzincir ağları çökecek mi?</h3>
+<p>Bitcoin ve çoğu blokzincir ağı, adres ve imza doğrulamalarında ECDSA (Eliptik Eğri) algoritmasını kullandığı için kuantum bilgisayarlar açık anahtarı bilinen adreslerin özel anahtarlarını Shor Algoritması ile çözebilir. Blokzincir ekosistemlerinin Q-Day gelmeden önce sert çatallanma (hard fork) ile FIPS 204 (ML-DSA) benzeri post-kuantum imza standartlarına geçiş yapması şarttır.</p>
+
+<h3>Klasik bilgisayarlar NIST post-kuantum algoritmalarını çalıştırmakta zorlanır mı?</h3>
+<p>Hayır, FIPS standartları (ML-KEM ve ML-DSA) klasik bilgisayarların işlemcilerinde son derece hızlı ve optimize biçimde çalışacak şekilde tasarlanmıştır. Donanımsal olarak işlemci yükü oluşturmazlar; temel teknik zorluk işlemci gücünden ziyade üretilen anahtar ve imzaların daha fazla ağ bant genişliği ve bellek alanı talep etmesidir.</p>
+
+<h3>AES-256 şifrelemesi kuantum bilgisayarlar karşısında tamamen güvenli midir?</h3>
+<p>Evet, Grover Algoritması simetrik anahtar arama süresini karesel olarak hızlandırsa da 256-bitlik bir anahtarın efektif kuantum güvenliği 128-bit seviyesinde kalır. 128-bitlik bir güvenlik uzayı, evrendeki tüm atomlar kuantum bilgisayar olsa dahi kaba kuvvet saldırısıyla kırılamayacak kadar devasa bir matematiksel büyüklüğü temsil eder.</p>
+
+<h3>Kripto-çeviklik (Crypto-Agility) neden kurumlar için hayati önem taşır?</h3>
+<p>Yeni onaylanan kuantum algoritmalarında ilerleyen yıllarda kuramsal matematiksel açıkların bulunması ihtimaline karşı sistemlerin sıfırdan yazılmadan güncellenebilmesi gerekir. Kripto-çevik mimariler, kurumların güvenlik algoritmalarını dakikalar içinde sorunsuz bir şekilde değiştirmesine imkan verir.</p>
+
+<h2>Kaynaklar</h2>
+<ul>
+  <li>National Institute of Standards and Technology. (2024). <em>FIPS PUB 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard</em>. U.S. Department of Commerce.</li>
+  <li>National Institute of Standards and Technology. (2024). <em>FIPS PUB 204: Module-Lattice-Based Digital Signature Standard</em>. U.S. Department of Commerce.</li>
+  <li>National Institute of Standards and Technology. (2024). <em>FIPS PUB 205: Stateless Hash-Based Digital Signature Standard</em>. U.S. Department of Commerce.</li>
+  <li>Shor, P. W. (1994). Algorithms for quantum computation: discrete logarithms and factoring. <em>IEEE 35th Annual Symposium on Foundations of Computer Science</em>, 124-134.</li>
+  <li>National Security Agency. (2022). <em>Announcing the Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)</em>. NSA Cybersecurity Advisory.</li>
+  <li>Regev, O. (2009). On lattices, learning with errors, random linear codes, and cryptography. <em>Journal of the ACM</em>, 56(6), 1-40.</li>
+</ul>
+
+<h2>İleri Okuma</h2>
+<ul>
+  <li>Bernstein, D. J., &amp; Lange, T. (2017). <em>Post-Quantum Cryptography</em>. Springer Nature.</li>
+  <li>Nielsen, M. A., &amp; Chuang, I. L. (2010). <em>Quantum Computation and Quantum Information: 10th Anniversary Edition</em>. Cambridge University Press.</li>
+  <li>Peikert, C. (2016). A Decade of Lattice Cryptography. <em>Foundations and Trends in Theoretical Computer Science</em>, 10(4), 283-424.</li>
+</ul>
+        </main>
+    </article>
+</body>
+</html>

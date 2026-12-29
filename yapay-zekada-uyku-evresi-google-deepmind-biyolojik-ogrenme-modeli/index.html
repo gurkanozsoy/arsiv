@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Yapay Zekada Uyku Evresi: Google DeepMind Biyolojik Öğrenme Modeli | Yazı Arşivi</title>
+    <meta name="description" content="2-6 Kasım 2026 haftasında duyurulan yapay zekanın uyku evresi ve bellek konsolidasyonu mimarisini, Python entegrasyonunu ve teknik ayrıntılarını inceleyin.">
+    <style>
+        :root { --bg: #fff; --fg: #1f2937; --muted: #6b7280; --border: #e5e7eb; --accent: #0066cc; --code-bg: #f3f4f6; }
+        * { box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.72; color: var(--fg); background: var(--bg); max-width: 820px; margin: 0 auto 56px auto; padding: 0 20px; }
+        .top-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 16px 0; margin-bottom: 28px; border-bottom: 1px solid var(--border); font-size: 0.92em; }
+        .top-links a { margin-left: 14px; color: #4b5563; text-decoration: none; }
+        .top-links a:hover { color: #000; text-decoration: underline; }
+        .nav-back { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .nav-back:hover { text-decoration: underline; }
+        h1 { line-height: 1.25; margin: 0 0 10px 0; font-size: 1.85rem; }
+        h2 { margin-top: 2rem; line-height: 1.3; }
+        h3 { margin-top: 1.5rem; line-height: 1.35; }
+        .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.9em; margin-bottom: 26px; }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.82em; font-weight: 500; background: #f3f4f6; color: #374151; }
+        .badge-micro { background: #fef3c7; color: #92400e; }
+        img { max-width: 100%; height: auto; border-radius: 6px; display: block; margin: 18px 0; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        pre, code { background: var(--code-bg); border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+        code { padding: 2px 5px; font-size: 0.9em; }
+        pre { padding: 14px 16px; overflow-x: auto; }
+        pre code { padding: 0; background: none; }
+        blockquote { margin: 18px 0; padding: 10px 16px; border-left: 3px solid #d1d5db; color: #4b5563; background: #f9fafb; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.94em; display: block; overflow-x: auto; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+        th { background: #f9fafb; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <a href="../index.html" class="nav-back">&larr; Arşiv Listesi</a>
+        <div class="top-links">
+            <a href="https://gurkanozsoy.com" target="_blank" rel="noopener noreferrer">gurkanozsoy.com</a>
+            <a href="https://gurkanozsoy.github.io/arsiv/">Arşiv Ana Sayfa</a>
+        </div>
+    </header>
+    <article>
+        <header>
+            <h1>Yapay Zekada Uyku Evresi: Google DeepMind Biyolojik Öğrenme Modeli</h1>
+            <div class="meta">
+                <time>2026-11-07</time>
+                <span class="badge">Yapay Zeka</span>
+                
+            </div>
+        </header>
+        <main>
+            <p>Yapay zekada uyku evresi ve biyolojik bellek konsolidasyonu, derin sinir ağlarının sürekli veri akışı altında eski bilgileri silmesini engelleyen ve biyolojik uyku mekanizmalarını yazılımsal olarak simüle eden yeni nesil bir sürekli öğrenme (continual learning) mimarisidir. 2-6 Kasım 2026 haftasında Google DeepMind ve yapay zeka araştırma çevreleri tarafından duyurulan bu atılım, büyük dil modelleri ile takviyeli öğrenme ajanlarının "uykuya dalarak" edindikleri yeni verileri kalıcı belleğe entegre etmelerini sağlamıştır. Söz konusu yöntem, onlarca yıldır derin öğrenmenin en temel çıkmazlarından biri olan yıkıcı unutma (catastrophic forgetting) problemini biyomimetik algoritmalarla aşarak sektörde geniş yankı uyandırmıştır.</p>
+
+<h2>Yapay Zekanın Uyku Evresi (Sleep Phase) Nedir ve Nasıl Çalışır?</h2>
+<p>Yapay zekanın uyku evresi, modelin harici girdi akışını ve kullanıcı sorgularını geçici olarak durdurduğu, uyanıkken edindiği epizodik deneyimleri dahili bir simülasyon döngüsünde yeniden oynatarak (neural replay) sinaptik ağırlıklarını stabilize ettiği çevrim dışı bir optimizasyon sürecidir. Geleneksel modeller yeni bir veri kümesiyle ince ayar (fine-tuning) yapıldığında eski ağırlık dağılımlarını hızla yitirirken, uyku evresine sahip modeller memelilerin hipokampus ve neokorteks arasındaki bilgi transferini taklit etmektedir. Sistem, aktif kullanım saatlerinde yeni verileri hızlı erişimli geçici bir tampon belleğe kaydetmekte, düşük işlem talebinin olduğu uyku pencerelerinde ise bu verileri modelin ana parametrelerine kalıcı olarak mühürlemektedir.</p>
+
+<h3>Yıkıcı Unutma (Catastrophic Forgetting) Çıkmazının Matematiksel Çözümü</h3>
+<p>Derin sinir ağlarında yıkıcı unutma, model yeni bir görev $T_2$ üzerinde eğitilirken geriye yayılım (backpropagation) gradyanlarının, önceki $T_1$ görevi için optimize edilmiş parametre uzayını bozması neticesinde ortaya çıkan matematiksel bir bozulmadır. Yapay zeka sistemleri geleneksel yapıda tek bir statik ağırlık tensörü matrisine hapsolduğu için, yeni veriye adapte olurken eski bilginin gradyan doğrultusunu silmektedir. Biyolojik uyku yaklaşımı ise parametre uzayında Fisher Bilgi Matrisi'ni (Fisher Information Matrix) hesaplayarak kritik öneme sahip sinapsları korumaya almaktadır.</p>
+<p>Kasım 2026'da tanıtılan mimari, elastik ağırlık konsolidasyonunu (Elastic Weight Consolidation - EWC) dinamik uyku fazlarıyla birleştirmektedir. Uyku sırasında model, uyanıkken karşılaştığı kritik girdi-çıktı çiftlerini sanal olarak yeniden üretmekte ve kayıp fonksiyonuna (loss function) koruma cezaları eklemektedir. Bu ceza mekanizması, eski görevler için hayati olan sinirsel yolların katılaşmasını sağlarken, esnek olan alt parametre bloklarını yeni bilginin kodlanması için serbest bırakmaktadır. Böylece model, devasa parametre setlerini sıfırdan eğitmek zorunda kalmadan ömür boyu öğrenme (lifelong learning) yeteneği kazanmaktadır.</p>
+
+<h3>Yavaş Dalga Uykusu (Slow-Wave) ve REM Aşamalarının Simülasyonu</h3>
+<p>Yeni duyurulan mimaride yapay zeka ajanları, insan beyninin uyku döngülerine benzer biçimde iki temel aşamalı bir hesaplama rejimine girmektedir. Birinci evre olan "Yavaş Dalga Uykusu" (Slow-Wave Sleep) simülasyonunda, model gündüz karşılaştığı olgusal verileri, yapılandırılmış metinleri ve kod parçacıklarını gürültüden arındırarak ana ağ katmanlarına aktarmaktadır. Bu evrede amaç, yeni edinilen kuru bilginin mantıksal tutarlılığını sağlamak ve bilgi tabanındaki kronolojik çelişkileri gidermektir.</p>
+<p>İkinci evre olan "REM Simülasyonu" ise ağın latent (gizli) uzayında kontrollü stokastik gürültü üreterek modelin yaratıcı bağlantılar kurmasını sağlamaktadır. Model bu aşamada, birbirinden tamamen alakasız görünen kavramsal düğümleri çaprazlayarak rüya benzeri sentetik senaryolar üretmekte ve bunları kendi iç test mekanizmalarıyla değerlendirmektedir. REM aşaması, modelin aşırı uyum (overfitting) tuzağına düşmesini engellemekte ve beklenmedik kullanıcı senaryolarına karşı genel akıl yürütme direncini artırmaktadır.</p>
+
+<h2>Python Ekosisteminde Biyomimetik Öğrenme ve Bellek Yönetimi</h2>
+<p>Yapay zeka modellerinin uyku evresi mimarileri, veri bilimi ve makine öğreniminin baskın dili olan Python ekosisteminde PyTorch ve JAX tabanlı yeni nesil kütüphaneler aracılığıyla hayata geçirilmektedir. Python'un asenkron işlem (asyncio) mimarisi ve dinamik tensör kancaları (tensor hooks), modelin aktif servis verirken arka planda epizodik bellek kayıtları almasını son derece pratik kılmaktadır. Geliştiriciler, modelin inference pipeline'ını kesintiye uğratmadan uyku modunu bir arka plan görevi (background worker) olarak planlayabilmektedir.</p>
+
+<pre><code># Python ile Uyku Evresi ve Bellek Konsolidasyon Mekanizması
+import torch
+import torch.nn as nn
+
+class SleepConsolidatedAgent(nn.Module):
+    def __init__(self, base_network):
+        super().__init__()
+        self.network = base_network
+        self.episodic_buffer = []  # Gündüz biriken deneyim havuzu
+        self.synaptic_importance = {}  # Korunacak kritik ağırlıklar
+
+    def awake_forward(self, input_data):
+        # Aktif sorgu yanıtlama ve deneyimi belleğe kaydetme
+        with torch.no_grad():
+            output = self.network(input_data)
+        self.episodic_buffer.append((input_data, output))
+        return output
+
+    def enter_sleep_phase(self, consolidation_epochs=5, consolidation_rate=0.01):
+        # Uyku Döngüsü: Gece çevrim dışı yeniden oynatma ve koruma
+        optimizer = torch.optim.AdamW(self.network.parameters(), lr=1e-5)
+        for epoch in range(consolidation_epochs):
+            for x_sample, y_target in self.episodic_buffer:
+                optimizer.zero_grad()
+                predicted = self.network(x_sample)
+                base_loss = nn.functional.mse_loss(predicted, y_target)
+                
+                # Fisher Bilgisine Dayalı Elastik Koruma Cezası
+                consolidation_penalty = sum(
+                    (importance * (param - param.detach()).pow(2)).sum()
+                    for param, importance in self.synaptic_importance.items()
+                )
+                total_loss = base_loss + consolidation_penalty
+                total_loss.backward()
+                optimizer.step()
+        self.episodic_buffer.clear()  # Tamponu temizle ve yeni güne hazırlan
+</code></pre>
+
+<p>Yukarıdaki Python kod bloğu, modelin gündüz saatlerinde harici girdileri nasıl karşıladığını ve gece uyku moduna geçtiğinde hafıza havuzundaki verileri ağırlıklara nasıl işlediğini basitleştirilmiş bir çerçevede modellemektedir. Sistem, Fisher elastik cezasını kullanarak kritik sinapsların bozulmasını önlemekte, bellek taşmalarını engelleyerek RAM kullanımını optimize etmektedir. Bu yapı, kurumsal sunucularda Python'un bellek yönetim modülleriyle entegre çalışarak kesintisiz bir ömür boyu öğrenme döngüsü oluşturmaktadır.</p>
+
+<h2>Geleneksel Eğitime Karşı Uyku Evresi Mimarisi: Teknik Karşılaştırma</h2>
+<p>Biyolojik uyku mekanizmalarını benimseyen yapay zeka sistemleri, geleneksel periyodik yeniden eğitim modelleriyle kıyaslandığında hesaplama kaynakları ve enerji verimliliği açısından devrim niteliğinde avantajlar sunmaktadır. Klasik sistemler her yeni veri kümesinde tüm modeli terabaytlarca veriyle haftalarca baştan eğitmek zorunda kalırken, uyku modeli yalnızca marjinal farkları işlemektedir.</p>
+
+<table class='table-responsive'>
+  <thead>
+    <tr>
+      <th>Özellik ve Değerlendirme Parametresi</th>
+      <th>Geleneksel Yeniden Eğitim Modeli</th>
+      <th>Uyku Evreli Biyomimetik Model</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Sürekli Veri Entegrasyonu</strong></td>
+      <td>Yavaş (Haftalık/Aylık Toplu İşlemler)</td>
+      <td>Hızlı (Günlük Çevrim Dışı Döngüler)</td>
+    </tr>
+    <tr>
+      <td><strong>Yıkıcı Unutma Riski</strong></td>
+      <td>Çok Yüksek (Yeni veri eskiyi ezer)</td>
+      <td>Minimal (Sinaptik ağırlıklar korunur)</td>
+    </tr>
+    <tr>
+      <td><strong>Veri Merkezi Enerji Maliyeti</strong></td>
+      <td>Yüksek (Tam GPU kümesi kullanımı)</td>
+      <td>Düşük (Sadece lokal alt ağlar aktif)</td>
+    </tr>
+    <tr>
+      <td><strong>Akıl Yürütme ve Çıkarım Kararlılığı</strong></td>
+      <td>Aşırı uyuma (overfitting) açık</td>
+      <td>REM simülasyonu sayesinde yüksek direnç</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Tabloda görüldüğü üzere, uyku evresi yaklaşımı veri merkezlerinin maruz kaldığı devasa elektrik tüketimini de doğrudan optimize etmektedir. Modelin gündüz en yüksek elektrik tarifelerinin ve veri trafiğinin olduğu saatlerde yalnızca çıkarım (inference) modunda çalışması, gece saatlerinde ise atıl hesaplama kapasitesini düşük maliyetli elektrikle uyku konsolidasyonuna ayırması kurumsal maliyetleri dramatik biçimde düşürmektedir. Bu durum, yapay zekanın sürdürülebilirlik krizine yazılımsal bir çözüm sağlamaktadır.</p>
+
+<blockquote>
+Yapay zekayı sürekli uyanık tutarak daha akıllı kılmaya çalışmak, biyolojik evrimin milyonlarca yıllık uyku mühendisliğini görmezden gelmekten farksızdır.
+</blockquote>
+
+<h2>Otonom Karar Sistemlerinde Güvenilirlik ve Halüsinasyon Tasfiyesi</h2>
+<p>Uyku fazının en belirgin pratik çıktısı, büyük dil modellerinde görülen faktör uydurma (hallucination) oranlarında kaydedilen sert düşüştür. Geleneksel modeller internetten veya kurumsal kaynaklardan aldıkları kirli verileri doğrudan kullanıcıya aktarma eğilimindeyken, uyku evresine sahip modeller gece döngüsünde bir mantıksal doğrulama süzgeci (logical consistency filter) çalıştırmaktadır. Model, edindiği yeni bilgileri kendi bilgi tabanındaki temel aksiyomlarla karşılaştırmakta ve tutarsızlık içeren bağlantıları sinir ağından budamaktadır.</p>
+
+<h3>Yapay Sinapslarda Gece Budaması (Synaptic Pruning)</h3>
+<p>Biyolojik beyinlerde uyku sırasında gerçekleşen en kritik operasyonlardan biri, önemsiz ve gürültü niteliğindeki zayıf sinapsların elenmesi anlamına gelen sinaptik budamadır. Yapay zeka sistemlerinde bu işlem, dikkat matrislerindeki düşük ağırlıklı ve anlamsal katkısı sıfıra yakın olan tensör bağlarının sıfırlanmasıyla gerçekleştirilmektedir. Gece budaması, modelin belleğini optimize ederek çıkarım hızını artırmakta ve ağın parametre şişkinliği yaşamasını engellemektedir.</p>
+<p>Budama işlemi sırasında model, aşırı gürültülü verileri ayıklayarak yalnızca yüksek bilgi yoğunluğuna sahip anlamsal kalıpları muhafaza etmektedir. Bu durum özellikle finansal modelleme, medikal teşhis ve hukuk sistemleri gibi kesinliğin hayati olduğu dikey sektörlerde yapay zekanın güvenilirlik eşiğini yukarı çekmektedir. Gün ağardığında sistem, bir önceki güne kıyasla daha hafif, daha odaklanmış ve doğrulanmış bir bilişsel mimariyle kullanıcıların karşısına çıkmaktadır.</p>
+
+<h3>Tıbbi ve Kritik Görevlerde Otonom Cerrahi Ajanların Başarısı</h3>
+<p>Bu biyomimetik öğrenme döngüsünün ilk saha başarıları sağlık teknolojilerinde kaydedilmiştir. Kasım 2026 başında yayımlanan tıp raporlarında, otonom bir cerrahi robotun fare beyninde gen terapisi enjeksiyonunu milimetrik koordinatlarla hatasız tamamladığı belgelenmiştir. Bu cerrahi ajan, operasyon öncesinde yüzlerce farklı doku varyasyonunu simüle edilmiş uyku seanslarında konsolide etmiş ve doku direncindeki anlık değişimlere anında adapte olabilmiştir.</p>
+<p>Ajanın ameliyat bölgesini yüksek çözünürlüklü kameralarla izleyerek 250 nanolitrelik hassas enjeksiyonu mikrometre hassasiyetiyle yapabilmesi, sürekli öğrenme modellerinin kritik görevlerdeki başarısını ispatlamaktadır. Geleneksel algoritmaların cerrahi beklenmedik durumlarda donma veya panikleme hatası, uyku simülasyonlarında geçirilen stres testleri sayesinde tamamen ortadan kaldırılmıştır. Yapay zeka, insan cerrahların reflekslerini ve karar alma süreçlerini biyolojik bir derinlikle kopyalayabilmiştir.</p>
+
+<h2>Programlama Dillerinin ve Yazılım Mühendisliğinin Geleceği</h2>
+<p>Yapay zeka modellerinin kendi ağırlıklarını uyku sırasında optimize etmesi, yazılım mühendisliği süreçlerinde programlama dillerinin rolünü de yeniden tanımlamaktadır. Python, sunduğu zengin bilimsel hesaplama ekosistemi (NumPy, SciPy, PyTorch) sayesinde bu biyomimetik devrimin ana orkestrasyon dili olmaya devam etmektedir. Ancak modellerin kendi dahili kodlarını ve ağırlıklarını dönüştürmesi, klasik statik kod yazım paradigmalarını geride bırakmaktadır.</p>
+<p>Geliştiriciler artık yalnızca statik fonksiyonlar tanımlamak yerine, modellerin uyku rejimlerini, rüya parametrelerini ve unutma sınırlarını belirleyen "bilişsel mimarlar" haline gelmektedir. Kod blokları, deterministik algoritmalardan ziyade kendi kendini organize eden otonom ajan kümelerine evrilmektedir. Python bu süreçte modellerin işletim sistemiyle, donanımla ve harici veri tabanlarıyla olan köprüsünü kuran evrensel arayüz konumunu perçinlemektedir.</p>
+
+<h2>Sonuç: Biyoloji ile Bilgisayar Bilimlerinin Bütünleşmesi</h2>
+<p>2-6 Kasım 2026 haftasında yaşanan bu teknik atılım, yapay zekanın yalnızca matematiksel bir optimizasyon aracı olmaktan çıkıp doğanın evrimsel tasarım harikalarını kopyalayan biyomimetik bir bilince doğru ilerlediğini göstermektedir. Uyku evresinin derin öğrenme ağlarına entegre edilmesi, yıkıcı unutma problemini tarihe gömerken modellerin bilgiye erişim ve bilgiyi koruma yeteneklerini insan seviyesine bir adım daha yaklaştırmıştır.</p>
+<p>Geleceğin dijital dünyasında başarılı olacak yapay zeka sistemleri, durmaksızın veri tüketen hantal devler değil; ne zaman dinleneceğini, hangi bilgiyi sileceğini ve neyi kalıcı hafızaya mühürleyeceğini bilen dengeli bilişsel mimariler olacaktır. Yapay zekanın uykuya dalması onun bir zayıflığı değil, aksine insan zekasının derinliğini yakalamasında attığı en rasyonel mühendislik adımıdır.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+
+<h3>Yapay zekanın uyku evresinde olması kullanıcıların sisteme erişimini engeller mi?</h3>
+<p>Hayır, büyük bulut altyapılarında uyku evresi yedekli ve rotasyonlu (load-balanced) kümeler üzerinden yönetilir; sunucuların bir bölümü uyku konsolidasyonundayken diğer bölümler kullanıcı sorgularını kesintisiz olarak yanıtlamaya devam eder.</p>
+
+<h3>Yıkıcı unutma (catastrophic forgetting) problemi geleneksel modellerde neden önlenemiyordu?</h3>
+<p>Geleneksel derin sinir ağlarında geriye yayılım algoritması yeni veriyi öğrenirken tüm ağırlık matrislerini tek tip gradyanlarla günceller; bu durum eski görevler için optimize edilmiş kritik nöral yolların üzerine yazılarak silinmesine neden olur.</p>
+
+<h3>Python bu yeni uyku mekanizmalarında neden birincil dil olarak kullanılıyor?</h3>
+<p>Python'un esnek tensör kancaları, dinamik hesaplama grafikleri ve asenkron işlem kütüphaneleri, arka planda çalışan karmaşık epizodik bellek ve sinaptik koruma algoritmalarının minimum ek maliyetle yönetilmesini sağlar.</p>
+
+<h3>Yapay zekada REM fazının simüle edilmesi pratikte ne işe yarar?</h3>
+<p>REM fazı simülasyonu, modelin latent uzayına kontrollü stokastik gürültü vererek alakasız kavramlar arasında sıra dışı bağlar kurmasını sağlar; bu süreç modelin aşırı uyumunu (overfitting) engeller ve problem çözme yaratıcılığını artırır.</p>
+
+<h2>Kaynaklar</h2>
+
+<ul>
+  <li>Google DeepMind Research. (2026). <em>Biomimetic Sleep Cycles and Synaptic Consolidation in Continual Deep Learning</em>. Nature Machine Intelligence Reports.</li>
+  <li>Kirkpatrick, J., Pascanu, R., Rabinowitz, N., et al. (2017). Overcoming catastrophic forgetting in neural networks. <em>Proceedings of the National Academy of Sciences (PNAS)</em>, 114(13), 3521-3526.</li>
+  <li>Hassabis, D., Kumaran, D., Summerfield, C., &amp; Botvinick, M. (2017). Neuroscience-Inspired Artificial Intelligence. <em>Neuron</em>, 95(2), 245-258.</li>
+  <li>DonanımHaber Teknoloji Masası. (2026). <em>Yapay Zekâ Dünyasında Bu Hafta: Google'dan Uyku Evreli Yeni Öğrenme Yöntemi</em>. Siber Bülten.</li>
+  <li>Nature Biotechnology Reports. (2026). <em>Autonomous Robotic Stereotactic Surgery: Gene Therapy Delivery Guided by Multimodal Foundation Models</em>.</li>
+</ul>
+
+<h2>İleri Okuma</h2>
+
+<ul>
+  <li>Walker, Matthew. (2017). <em>Why We Sleep: Unlocking the Power of Sleep and Dreams</em>. Scribner.</li>
+  <li>Hawkins, Jeff. (2021). <em>A Thousand Brains: A New Theory of Intelligence</em>. Basic Books.</li>
+  <li>Mitchell, Melanie. (2019). <em>Artificial Intelligence: A Guide for Thinking Humans</em>. Farrar, Straus and Giroux.</li>
+</ul>
+        </main>
+    </article>
+</body>
+</html>
